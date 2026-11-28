@@ -78,6 +78,18 @@ def snapshot_commentary(snapshot: dict) -> dict | None:
         if abs(observed - expected) > 0.011:
             paragraphs.append(f"Reconciliation warning: {label} differ from the headline "
                               f"by USD {observed - expected:+,.2f}.")
+    ici = snapshot.get("ici_weekly", [])
+    residuals = []
+    for row in ici:
+        values = [row.get(key) for key in ("bond_total", "bond_taxable", "bond_municipal")]
+        if None not in values:
+            difference = values[0] - values[1] - values[2]
+            if abs(difference) >= 1:
+                residuals.append(f"{row['week_ended']} ({difference / 1e6:+g}M)")
+    if residuals:
+        paragraphs.append("ICI reported bond totals differ from taxable plus municipal "
+                          "components on " + ", ".join(residuals) + " USD. "
+                          "The ICI series is separate from the ETF panel.")
     return {"snapshot_generated_at": snapshot["generated_at"], "text": "\n\n".join(paragraphs)}
 
 
