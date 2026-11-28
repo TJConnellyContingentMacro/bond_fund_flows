@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T00:10:37.215749+00:00",
+  "generated_at": "2026-11-28T18:41:19.572775+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
-    "total_covered_today": 86,
+    "total_covered_today": 87,
     "by_issuer": {
       "iShares": {
         "expected": 32,
@@ -58,7 +58,7 @@
       "Schwab": {
         "expected": 7,
         "covered": 7,
-        "covered_today": 6
+        "covered_today": 7
       },
       "Janus Henderson": {
         "expected": 3,
@@ -102,13 +102,13 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-11-27",
-    "latest_fund_daily_retrieved_at": "2026-11-28T00:09:23.010700"
+    "latest_fund_daily_retrieved_at": "2026-11-28T18:40:04.075878"
   },
   "flows": {
     "available": true,
     "panel_max_gap_days": 4,
     "history_start": "2026-07-28",
-    "history_end": "2026-11-26",
+    "history_end": "2026-11-27",
     "n_funds_weekly": 76,
     "weekly": [
       {
@@ -302,12 +302,12 @@
         "week_start": "2026-11-23",
         "week_end": "2026-11-27",
         "n_funds": 71,
-        "total": 6885586588.89,
-        "ex_bills": 5156319361.0,
-        "ex_bills_ex_muni": 5171818661.56,
-        "credit": 96370535.3,
-        "rates": 6519829867.69,
-        "mixed_other": 269386185.9
+        "total": 8308795225.0,
+        "ex_bills": 5894959867.87,
+        "ex_bills_ex_muni": 5910459168.43,
+        "credit": 433545688.77,
+        "rates": 7538737877.83,
+        "mixed_other": 336511658.4
       }
     ],
     "latest_week": {
@@ -316,54 +316,54 @@
       "headline": [
         {
           "cut": "total",
-          "flow_usd": 6885586588.89,
+          "flow_usd": 8308795225.0,
           "prior_week_flow_usd": 2862240533.56,
-          "dv01_usd_per_bp": 3793182.26,
-          "spread_dv01_usd_per_bp": 250889.5,
+          "dv01_usd_per_bp": 4285951.06,
+          "spread_dv01_usd_per_bp": 552045.89,
           "has_proxied_spread_dv01": true,
           "n_funds": 71
         },
         {
           "cut": "ex_bills",
-          "flow_usd": 5156319361.0,
+          "flow_usd": 5894959867.87,
           "prior_week_flow_usd": -805524568.86,
-          "dv01_usd_per_bp": 3778196.79,
-          "spread_dv01_usd_per_bp": 250889.5,
+          "dv01_usd_per_bp": 4267856.52,
+          "spread_dv01_usd_per_bp": 552045.89,
           "has_proxied_spread_dv01": true,
           "n_funds": 67
         },
         {
           "cut": "ex_bills_ex_muni",
-          "flow_usd": 5171818661.56,
+          "flow_usd": 5910459168.43,
           "prior_week_flow_usd": -263161674.8,
-          "dv01_usd_per_bp": 3786367.13,
-          "spread_dv01_usd_per_bp": 250889.5,
+          "dv01_usd_per_bp": 4276026.86,
+          "spread_dv01_usd_per_bp": 552045.89,
           "has_proxied_spread_dv01": true,
           "n_funds": 59
         },
         {
           "cut": "credit",
-          "flow_usd": 96370535.3,
+          "flow_usd": 433545688.77,
           "prior_week_flow_usd": -1895672079.26,
-          "dv01_usd_per_bp": 237910.68,
-          "spread_dv01_usd_per_bp": 250889.5,
+          "dv01_usd_per_bp": 534728.47,
+          "spread_dv01_usd_per_bp": 552045.89,
           "has_proxied_spread_dv01": true,
           "n_funds": 35
         },
         {
           "cut": "rates",
-          "flow_usd": 6519829867.69,
+          "flow_usd": 7538737877.83,
           "prior_week_flow_usd": 3800722099.22,
-          "dv01_usd_per_bp": 3431503.39,
+          "dv01_usd_per_bp": 3590468.26,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
           "n_funds": 28
         },
         {
           "cut": "mixed_other",
-          "flow_usd": 269386185.9,
+          "flow_usd": 336511658.4,
           "prior_week_flow_usd": 957190513.6,
-          "dv01_usd_per_bp": 123768.19,
+          "dv01_usd_per_bp": 160754.33,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
           "n_funds": 8
@@ -374,23 +374,23 @@
           "ticker": "IEF",
           "issuer": "iShares",
           "sleeve": "ust_intermediate",
-          "flow_usd": 2255738270.7,
-          "days": 3,
+          "flow_usd": 2264900746.5,
+          "days": 4,
           "start_tna": 43246773168.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.05215968974002227
+          "to_date": "2026-11-27",
+          "ogr": 0.05237155469846452
         },
         {
           "ticker": "SGOV",
           "issuer": "iShares",
           "sleeve": "ust_ultrashort",
-          "flow_usd": 1142448167.05,
-          "days": 3,
+          "flow_usd": 2079040295.35,
+          "days": 4,
           "start_tna": 119485556601.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.009561391347616978
+          "to_date": "2026-11-27",
+          "ogr": 0.017399929786430773
         },
         {
           "ticker": "SPTI",
@@ -418,45 +418,67 @@
           "ticker": "SCHP",
           "issuer": "Schwab",
           "sleeve": "tips",
-          "flow_usd": 724157000.0,
-          "days": 3,
+          "flow_usd": 739415000.0,
+          "days": 4,
           "start_tna": 17746699122.41,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.04080516579477905
+          "to_date": "2026-11-27",
+          "ogr": 0.041664931314820616
         },
         {
           "ticker": "TLT",
           "issuer": "iShares",
           "sleeve": "ust_long",
-          "flow_usd": 645024432.8,
-          "days": 3,
+          "flow_usd": 726342918.8,
+          "days": 4,
           "start_tna": 48399461972.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.013327099238689032
+          "to_date": "2026-11-27",
+          "ogr": 0.015007251924002854
         },
         {
-          "ticker": "USHY",
+          "ticker": "LQD",
           "issuer": "iShares",
-          "sleeve": "hy_corp",
-          "flow_usd": 321048061.4,
-          "days": 3,
-          "start_tna": 27080159725.0,
+          "sleeve": "ig_corp",
+          "flow_usd": 507953178.1,
+          "days": 4,
+          "start_tna": 32983520741.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.011855471483929736
+          "to_date": "2026-11-27",
+          "ogr": 0.015400210974706268
         },
         {
           "ticker": "HYG",
           "issuer": "iShares",
           "sleeve": "hy_corp",
-          "flow_usd": 305619058.3,
-          "days": 3,
+          "flow_usd": 489324060.7,
+          "days": 4,
           "start_tna": 16641773658.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.018364572465692886
+          "to_date": "2026-11-27",
+          "ogr": 0.029403359927610426
+        },
+        {
+          "ticker": "SHV",
+          "issuer": "iShares",
+          "sleeve": "ust_ultrashort",
+          "flow_usd": -452283448.35,
+          "days": 4,
+          "start_tna": 21467892312.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": -0.021067901859056055
+        },
+        {
+          "ticker": "SHY",
+          "issuer": "iShares",
+          "sleeve": "ust_short",
+          "flow_usd": 383357089.8,
+          "days": 4,
+          "start_tna": 26703230610.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": 0.014356206385621293
         },
         {
           "ticker": "PYLD",
@@ -468,6 +490,28 @@
           "from_date": "2026-11-20",
           "to_date": "2026-11-26",
           "ogr": 0.016738994617569395
+        },
+        {
+          "ticker": "JPST",
+          "issuer": "JPMorgan",
+          "sleeve": "ultrashort_credit",
+          "flow_usd": -271918391.55,
+          "days": 4,
+          "start_tna": 42228366895.13,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": -0.0064392353184124455
+        },
+        {
+          "ticker": "USHY",
+          "issuer": "iShares",
+          "sleeve": "hy_corp",
+          "flow_usd": 266322546.2,
+          "days": 4,
+          "start_tna": 27080159725.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": 0.009834600272100131
         },
         {
           "ticker": "SRLN",
@@ -492,92 +536,103 @@
           "ogr": -0.0350793302865778
         },
         {
-          "ticker": "JPST",
-          "issuer": "JPMorgan",
-          "sleeve": "ultrashort_credit",
-          "flow_usd": -198888542.7,
-          "days": 3,
-          "start_tna": 42228366895.13,
+          "ticker": "USIG",
+          "issuer": "iShares",
+          "sleeve": "ig_corp",
+          "flow_usd": -167657444.8,
+          "days": 4,
+          "start_tna": 17997928371.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": -0.004709832686495316
+          "to_date": "2026-11-27",
+          "ogr": -0.009315374600009292
         },
         {
-          "ticker": "SHV",
+          "ticker": "GOVT",
           "issuer": "iShares",
-          "sleeve": "ust_ultrashort",
-          "flow_usd": -195193829.99,
-          "days": 3,
-          "start_tna": 21467892312.0,
+          "sleeve": "ust_broad",
+          "flow_usd": -151467435.7,
+          "days": 4,
+          "start_tna": 38565499872.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": -0.009092361148136172
+          "to_date": "2026-11-27",
+          "ogr": -0.003927537208197087
         },
         {
-          "ticker": "SHY",
+          "ticker": "IGIB",
           "issuer": "iShares",
-          "sleeve": "ust_short",
-          "flow_usd": 122394472.2,
-          "days": 3,
-          "start_tna": 26703230610.0,
+          "sleeve": "ig_corp",
+          "flow_usd": 142877248.0,
+          "days": 4,
+          "start_tna": 19775685794.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.004583508040190647
+          "to_date": "2026-11-27",
+          "ogr": 0.0072248947261970235
+        },
+        {
+          "ticker": "IEI",
+          "issuer": "iShares",
+          "sleeve": "ust_intermediate",
+          "flow_usd": 138145320.0,
+          "days": 4,
+          "start_tna": 17271059698.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": 0.007998659168319435
+        },
+        {
+          "ticker": "IGLB",
+          "issuer": "iShares",
+          "sleeve": "ig_corp",
+          "flow_usd": 107684894.5,
+          "days": 4,
+          "start_tna": 2757570932.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": 0.039050634473398196
+        },
+        {
+          "ticker": "IGSB",
+          "issuer": "iShares",
+          "sleeve": "ig_corp",
+          "flow_usd": -105590346.4,
+          "days": 4,
+          "start_tna": 23839933734.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": -0.004429137579749617
+        },
+        {
+          "ticker": "IUSB",
+          "issuer": "iShares",
+          "sleeve": "aggregate",
+          "flow_usd": 89558321.0,
+          "days": 4,
+          "start_tna": 49495473920.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": 0.0018094244565625122
         },
         {
           "ticker": "MUB",
           "issuer": "iShares",
           "sleeve": "muni",
           "flow_usd": -83284053.6,
-          "days": 3,
+          "days": 4,
           "start_tna": 53550673799.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -0.001555238201345568
         },
         {
-          "ticker": "LQD",
-          "issuer": "iShares",
-          "sleeve": "ig_corp",
-          "flow_usd": 82162876.8,
-          "days": 3,
-          "start_tna": 32983520741.0,
+          "ticker": "EMLC",
+          "issuer": "VanEck",
+          "sleeve": "em_debt",
+          "flow_usd": -75408774.5,
+          "days": 4,
+          "start_tna": 4710000000.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.0024910280938525717
-        },
-        {
-          "ticker": "IGIB",
-          "issuer": "iShares",
-          "sleeve": "ig_corp",
-          "flow_usd": 81622279.6,
-          "days": 3,
-          "start_tna": 19775685794.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.004127405767377455
-        },
-        {
-          "ticker": "IGSB",
-          "issuer": "iShares",
-          "sleeve": "ig_corp",
-          "flow_usd": -79851052.4,
-          "days": 3,
-          "start_tna": 23839933734.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": -0.0033494662061966285
-        },
-        {
-          "ticker": "IGLB",
-          "issuer": "iShares",
-          "sleeve": "ig_corp",
-          "flow_usd": 75050184.0,
-          "days": 3,
-          "start_tna": 2757570932.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.027216048417499056
+          "to_date": "2026-11-27",
+          "ogr": -0.016010355520169852
         },
         {
           "ticker": "SJNK",
@@ -602,28 +657,6 @@
           "ogr": 0.003812412632347565
         },
         {
-          "ticker": "SCHR",
-          "issuer": "Schwab",
-          "sleeve": "ust_intermediate",
-          "flow_usd": 67564000.0,
-          "days": 3,
-          "start_tna": 13791404971.5,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.004898993259905086
-        },
-        {
-          "ticker": "EMLC",
-          "issuer": "VanEck",
-          "sleeve": "em_debt",
-          "flow_usd": -66844489.38,
-          "days": 3,
-          "start_tna": 4710000000.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": -0.01419203596178344
-        },
-        {
           "ticker": "SPSB",
           "issuer": "SSGA",
           "sleeve": "ig_corp",
@@ -639,43 +672,21 @@
           "issuer": "JPMorgan",
           "sleeve": "muni",
           "flow_usd": 60915987.6,
-          "days": 3,
+          "days": 4,
           "start_tna": 9156629986.65,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.006652664538024696
-        },
-        {
-          "ticker": "GOVT",
-          "issuer": "iShares",
-          "sleeve": "ust_broad",
-          "flow_usd": -60224231.7,
-          "days": 3,
-          "start_tna": 38565499872.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": -0.0015616090002693068
-        },
-        {
-          "ticker": "IEI",
-          "issuer": "iShares",
-          "sleeve": "ust_intermediate",
-          "flow_usd": 57555814.5,
-          "days": 3,
-          "start_tna": 17271059698.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.003332500466469061
         },
         {
           "ticker": "ICSH",
           "issuer": "iShares",
           "sleeve": "ultrashort_credit",
           "flow_usd": 50407574.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 8905589097.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.005660217808272858
         },
         {
@@ -690,14 +701,25 @@
           "ogr": -0.004466361965092571
         },
         {
+          "ticker": "SCHR",
+          "issuer": "Schwab",
+          "sleeve": "ust_intermediate",
+          "flow_usd": 45856000.0,
+          "days": 4,
+          "start_tna": 13791404971.5,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": 0.0033249694352940565
+        },
+        {
           "ticker": "STIP",
           "issuer": "iShares",
           "sleeve": "tips",
           "flow_usd": 40144748.5,
-          "days": 3,
+          "days": 4,
           "start_tna": 16913823725.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0023734874592941874
         },
         {
@@ -705,10 +727,10 @@
           "issuer": "iShares",
           "sleeve": "agency_mbs",
           "flow_usd": -36714290.8,
-          "days": 3,
+          "days": 4,
           "start_tna": 35572192516.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -0.0010321064911443481
         },
         {
@@ -716,10 +738,10 @@
           "issuer": "JPMorgan",
           "sleeve": "active_multisector",
           "flow_usd": 36315575.6,
-          "days": 3,
+          "days": 4,
           "start_tna": 17971878409.24,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.002020688921494641
         },
         {
@@ -745,25 +767,25 @@
           "ogr": -0.008163041257395635
         },
         {
-          "ticker": "ANGL",
-          "issuer": "VanEck",
-          "sleeve": "hy_corp",
-          "flow_usd": -29015669.8,
-          "days": 3,
-          "start_tna": 2760000000.0,
+          "ticker": "TFLO",
+          "issuer": "iShares",
+          "sleeve": "ust_ultrashort",
+          "flow_usd": 30386628.6,
+          "days": 4,
+          "start_tna": 7745304585.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": -0.01051292384057971
+          "to_date": "2026-11-27",
+          "ogr": 0.003923232232706314
         },
         {
           "ticker": "TLH",
           "issuer": "iShares",
           "sleeve": "ust_long",
           "flow_usd": -28890319.5,
-          "days": 3,
+          "days": 4,
           "start_tna": 14300290494.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -0.002020261022817793
         },
         {
@@ -771,10 +793,10 @@
           "issuer": "Schwab",
           "sleeve": "ust_short",
           "flow_usd": -28742000.0,
-          "days": 2,
+          "days": 3,
           "start_tna": 15173572670.52,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -0.0018942144097573962
         },
         {
@@ -800,15 +822,15 @@
           "ogr": 0.009123311555633022
         },
         {
-          "ticker": "TFLO",
-          "issuer": "iShares",
-          "sleeve": "ust_ultrashort",
-          "flow_usd": 25321009.3,
-          "days": 3,
-          "start_tna": 7745304585.0,
+          "ticker": "ANGL",
+          "issuer": "VanEck",
+          "sleeve": "hy_corp",
+          "flow_usd": -23048185.0,
+          "days": 4,
+          "start_tna": 2760000000.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.0032692076886218415
+          "to_date": "2026-11-27",
+          "ogr": -0.008350791666666666
         },
         {
           "ticker": "SPTS",
@@ -820,17 +842,6 @@
           "from_date": "2026-11-20",
           "to_date": "2026-11-25",
           "ogr": 0.0031684326439863474
-        },
-        {
-          "ticker": "IUSB",
-          "issuer": "iShares",
-          "sleeve": "aggregate",
-          "flow_usd": 22432848.5,
-          "days": 3,
-          "start_tna": 49495473920.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.00045323030013326925
         },
         {
           "ticker": "SPTL",
@@ -866,25 +877,36 @@
           "ogr": -0.01626996739674812
         },
         {
+          "ticker": "EMB",
+          "issuer": "iShares",
+          "sleeve": "em_debt",
+          "flow_usd": -18282294.2,
+          "days": 4,
+          "start_tna": 13229678226.0,
+          "from_date": "2026-11-20",
+          "to_date": "2026-11-27",
+          "ogr": -0.00138191525808014
+        },
+        {
           "ticker": "CLOI",
           "issuer": "VanEck",
           "sleeve": "loans_clo",
-          "flow_usd": 18491588.19,
-          "days": 3,
+          "flow_usd": 18111796.63,
+          "days": 4,
           "start_tna": 1990000000.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.009292255371859296
+          "to_date": "2026-11-27",
+          "ogr": 0.009101405341708543
         },
         {
           "ticker": "SCHI",
           "issuer": "Schwab",
           "sleeve": "ig_corp",
           "flow_usd": 17384000.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 11325792931.84,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0015349035696325217
         },
         {
@@ -899,25 +921,14 @@
           "ogr": -0.014021599474413298
         },
         {
-          "ticker": "USIG",
-          "issuer": "iShares",
-          "sleeve": "ig_corp",
-          "flow_usd": 14787442.5,
-          "days": 3,
-          "start_tna": 17997928371.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.0008216191438914133
-        },
-        {
           "ticker": "QLTA",
           "issuer": "iShares",
           "sleeve": "ig_corp",
           "flow_usd": 13707467.7,
-          "days": 3,
+          "days": 4,
           "start_tna": 1157798146.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.011839255182224138
         },
         {
@@ -925,10 +936,10 @@
           "issuer": "iShares",
           "sleeve": "ultrashort_credit",
           "flow_usd": 9990287.4,
-          "days": 3,
+          "days": 4,
           "start_tna": 5289331708.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0018887617475171592
         },
         {
@@ -936,10 +947,10 @@
           "issuer": "iShares",
           "sleeve": "intl_bond",
           "flow_usd": -9970626.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 12972803414.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -0.0007685791329605667
         },
         {
@@ -976,25 +987,14 @@
           "ogr": -0.0042339537815291465
         },
         {
-          "ticker": "EMB",
-          "issuer": "iShares",
-          "sleeve": "em_debt",
-          "flow_usd": 9011397.7,
-          "days": 3,
-          "start_tna": 13229678226.0,
-          "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
-          "ogr": 0.0006811501796234239
-        },
-        {
           "ticker": "SCHQ",
           "issuer": "Schwab",
           "sleeve": "ust_long",
           "flow_usd": 8898000.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 920304568.71,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.00966853833233971
         },
         {
@@ -1002,10 +1002,10 @@
           "issuer": "iShares",
           "sleeve": "hy_corp",
           "flow_usd": -8128654.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 7649615539.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -0.0010626225538470163
         },
         {
@@ -1013,10 +1013,10 @@
           "issuer": "iShares",
           "sleeve": "ust_long",
           "flow_usd": -6718990.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 367440985.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -0.018285902428658032
         },
         {
@@ -1024,10 +1024,10 @@
           "issuer": "Schwab",
           "sleeve": "ig_corp",
           "flow_usd": 2425000.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 918486648.37,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.002640212576093018
         },
         {
@@ -1035,10 +1035,10 @@
           "issuer": "VanEck",
           "sleeve": "muni",
           "flow_usd": -235468.16,
-          "days": 3,
+          "days": 4,
           "start_tna": 4770000000.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": -4.936439412997904e-05
         },
         {
@@ -1046,10 +1046,10 @@
           "issuer": "iShares",
           "sleeve": "agency_mbs",
           "flow_usd": 0.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 421343442.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0
         },
         {
@@ -1057,10 +1057,10 @@
           "issuer": "iShares",
           "sleeve": "tips",
           "flow_usd": 0.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 14264347281.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0
         },
         {
@@ -1068,10 +1068,10 @@
           "issuer": "iShares",
           "sleeve": "hy_corp",
           "flow_usd": 0.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 1653642559.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0
         },
         {
@@ -1079,10 +1079,10 @@
           "issuer": "iShares",
           "sleeve": "muni",
           "flow_usd": 0.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 13156295426.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0
         },
         {
@@ -1090,10 +1090,10 @@
           "issuer": "iShares",
           "sleeve": "aggregate",
           "flow_usd": 0.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 138890459370.0,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0
         },
         {
@@ -1134,10 +1134,10 @@
           "issuer": "Schwab",
           "sleeve": "aggregate",
           "flow_usd": 0.0,
-          "days": 3,
+          "days": 4,
           "start_tna": 10850718512.18,
           "from_date": "2026-11-20",
-          "to_date": "2026-11-25",
+          "to_date": "2026-11-27",
           "ogr": 0.0
         },
         {
@@ -1153,17 +1153,17 @@
         }
       ],
       "last_date_by_issuer": {
-        "Schwab": "2026-11-25",
-        "PIMCO": "2026-11-26",
-        "VanEck": "2026-11-25",
-        "iShares": "2026-11-25",
         "SSGA": "2026-11-25",
-        "JPMorgan": "2026-11-25"
+        "iShares": "2026-11-27",
+        "PIMCO": "2026-11-26",
+        "JPMorgan": "2026-11-27",
+        "Schwab": "2026-11-27",
+        "VanEck": "2026-11-27"
       },
       "largest_contributor": {
         "ticker": "IEF",
-        "flow_usd": 2255738270.7,
-        "total_ex_largest": 4629848318.19
+        "flow_usd": 2264900746.5,
+        "total_ex_largest": 6043894478.5
       }
     },
     "sleeves_recent": {
@@ -1172,27 +1172,27 @@
       "by_sleeve": [
         {
           "cut": "ust_ultrashort",
-          "flow_usd": 7499376168.15,
+          "flow_usd": 8183944297.39,
           "n_funds": 4
         },
         {
           "cut": "ust_long",
-          "flow_usd": 4326982065.0,
+          "flow_usd": 4408300551.0,
           "n_funds": 6
         },
         {
           "cut": "ust_intermediate",
-          "flow_usd": 3338903838.3,
+          "flow_usd": 3406947819.6,
           "n_funds": 4
         },
         {
           "cut": "ig_corp",
-          "flow_usd": 1768622640.1,
+          "flow_usd": 2080118439.0,
           "n_funds": 11
         },
         {
           "cut": "tips",
-          "flow_usd": 812352736.95,
+          "flow_usd": 827610736.95,
           "n_funds": 6
         },
         {
@@ -1202,7 +1202,7 @@
         },
         {
           "cut": "hy_corp",
-          "flow_usd": 476456035.82,
+          "flow_usd": 611403007.82,
           "n_funds": 7
         },
         {
@@ -1212,12 +1212,12 @@
         },
         {
           "cut": "ultrashort_credit",
-          "flow_usd": 63599224.2,
+          "flow_usd": -9430624.65,
           "n_funds": 5
         },
         {
           "cut": "em_debt",
-          "flow_usd": -158313160.11,
+          "flow_usd": -194171137.13,
           "n_funds": 4
         },
         {
@@ -1227,12 +1227,12 @@
         },
         {
           "cut": "loans_clo",
-          "flow_usd": -251414817.23,
+          "flow_usd": -251794608.79,
           "n_funds": 4
         },
         {
           "cut": "ust_short",
-          "flow_usd": -607076815.3,
+          "flow_usd": -346114197.7,
           "n_funds": 3
         },
         {
@@ -1242,12 +1242,12 @@
         },
         {
           "cut": "aggregate",
-          "flow_usd": -820881276.9,
+          "flow_usd": -753755804.4,
           "n_funds": 4
         },
         {
           "cut": "ust_broad",
-          "flow_usd": -4521071138.5,
+          "flow_usd": -4612314342.5,
           "n_funds": 1
         }
       ]
@@ -1264,6 +1264,14 @@
         "weight_date": "2026-11-24"
       },
       {
+        "ticker": "IUSB",
+        "flow_date": "2026-11-27",
+        "implied_mbs_flow_usd": 13089467.14,
+        "flow_usd": 67125472.5,
+        "mbs_weight_pct": 19.5,
+        "weight_date": "2026-11-25"
+      },
+      {
         "ticker": "SPAB",
         "flow_date": "2026-11-25",
         "implied_mbs_flow_usd": -12288158.18,
@@ -1272,39 +1280,31 @@
         "weight_date": "2026-11-24"
       },
       {
-        "ticker": "IUSB",
-        "flow_date": "2026-11-25",
-        "implied_mbs_flow_usd": 4383378.6,
-        "flow_usd": 22432848.5,
-        "mbs_weight_pct": 19.54,
-        "weight_date": "2026-11-24"
+        "ticker": "AGG",
+        "flow_date": "2026-11-27",
+        "implied_mbs_flow_usd": 0.0,
+        "flow_usd": 0.0,
+        "mbs_weight_pct": 22.0,
+        "weight_date": "2026-11-25"
       },
       {
         "ticker": "GNMA",
-        "flow_date": "2026-11-25",
+        "flow_date": "2026-11-27",
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
         "mbs_weight_pct": 98.76,
-        "weight_date": "2026-11-24"
-      },
-      {
-        "ticker": "AGG",
-        "flow_date": "2026-11-25",
-        "implied_mbs_flow_usd": 0.0,
-        "flow_usd": 0.0,
-        "mbs_weight_pct": 22.01,
-        "weight_date": "2026-11-24"
+        "weight_date": "2026-11-25"
       },
       {
         "ticker": "MBB",
-        "flow_date": "2026-11-25",
+        "flow_date": "2026-11-27",
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
-        "mbs_weight_pct": 94.43,
-        "weight_date": "2026-11-24"
+        "mbs_weight_pct": 94.47,
+        "weight_date": "2026-11-25"
       }
     ],
-    "implied_mbs_total": 7130932.03,
+    "implied_mbs_total": 15837020.57,
     "missing": [
       {
         "issuer": "Vanguard",
@@ -1489,6 +1489,6 @@
     }
   ],
   "notable": [
-    "Today's coverage 86/106 (81.1%) is below the 90.0% threshold"
+    "Today's coverage 87/106 (82.1%) is below the 90.0% threshold"
   ]
 }
