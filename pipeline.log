@@ -1,8 +1,8 @@
-bondflows pipeline run — 2026-11-28T00:00:32.762360+00:00
+bondflows pipeline run — 2026-11-28T18:31:43.876777+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 5746/7587 business-days (75.7%)
+Historical coverage: 5747/7587 business-days (75.7%)
   - AGG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-27
   - ANGL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - BIL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-27
@@ -100,7 +100,7 @@ Historical coverage: 5746/7587 business-days (75.7%)
   - VGSH: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - VMBS: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - VTEB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - VTES: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VTES: 38 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+33 more)
   - VTIP: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - VUSB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VWOB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
@@ -108,7 +108,7 @@ Historical coverage: 5746/7587 business-days (75.7%)
 
 ===== daily — OK =====
 
-Coverage: 96/124 (77.4%)
+Coverage: 97/124 (78.2%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -147,8 +147,7 @@ Coverage: 96/124 (77.4%)
     - TBT: no adapter built yet
     - UBT: no adapter built yet
   SSGA             21/21 (100%)
-  Schwab           6/7 (86%)
-    - SCHO: could not locate NAV/as-of-date on page
+  Schwab           7/7 (100%)
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
@@ -214,10 +213,10 @@ requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https:/
 History since 2026-11-18: 0 rows inserted, 126 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 5476 fund_flows rows.
+Wrote 5530 fund_flows rows.
 
 ===== compute_analytics — OK =====
-Wrote 1903 flow_aggregates rows.
+Wrote 1925 flow_aggregates rows.
 
 ===== fetch_overlay_holdings — OK =====
 Wrote 3/3 overlay_holdings rows.
@@ -226,7 +225,7 @@ Wrote 3/3 overlay_holdings rows.
 Wrote 6/6 mbs_weights rows.
 
 ===== compute_mbs_flows — OK =====
-Wrote 264 mbs_implied_flows rows.
+Wrote 268 mbs_implied_flows rows.
 
 ===== fetch_ici_weekly — OK =====
 Wrote 7 ici_weekly_flows rows.
@@ -236,4 +235,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   fc89113..05dfb3c  master -> master
+   6d58d02..ab71f09  master -> master
