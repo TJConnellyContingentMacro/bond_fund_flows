@@ -1,4 +1,4 @@
 {
-  "snapshot_generated_at": "2026-09-27T00:33:46.654797+00:00",
-  "text": "Over the last four weeks, the 51 core funds with daily history rotated out of credit. IG corporate funds lost $3.88B, high yield $1.95B, EM debt $1.56B and agency MBS $1.48B, while bills and ultrashort Treasuries took in $7.92B, aggregate funds $6.47B and munis $2.38B.\n\nThe week of Sep 21 shows +$4.66B, but IUSB alone is $4.35B of it and the other 50 funds netted +$309M. Rates funds lost $387M, their first weekly outflow since the week of Aug 24, and credit took in money for a second straight week (+$262M after +$585M). The week is still partial for SSGA, which reports a day behind iShares."
+  "snapshot_generated_at": "2026-11-28T00:10:37.215749+00:00",
+  "text": "For the partial week ending 2026-11-27, 71 funds reported net flows of USD +6.89B. Rates contributed +6.52B, credit +0.10B and mixed funds +0.27B. The latest flow observation is dated 2026-11-26.\n\nIEF contributed USD +2.26B. The remaining funds netted +4.63B.\n\nWeekly participation ranged from 51 to 73 funds. On the snapshot UTC date, 86 of 106 core funds had retrievals. 92 have observations on record. Missing observations are excluded from the flow totals.\n\nInvesco had no retrievals on the snapshot date (5 core funds).\n\nVanguard: 16 funds lack a flow (no shares outstanding published on two dates yet)."
 }

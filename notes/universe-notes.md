@@ -31,3 +31,19 @@
 ## MBS look-through targets
 
 AGG, BND, SPAB, SCHZ, IUSB — plus the active multisector funds (BINC, PYLD, BOND, FBND, JCPB), which carry meaningful and *variable* MBS weight. Those are the interesting ones: weight changes there are an active manager's agency MBS view, separate from the flow.
+
+## November 28, 2026 coverage review
+
+The persisted database has no observations for GBIL, CLIP, XHLF, USFR,
+JMBS, MTBA, HYLB, JAAA, JBBB, CLOA, FTSL, FBND, BINC or DFCF. Keep these
+14 in the expected universe. None has a registered daily adapter under its
+configured issuer. The database therefore cannot establish that any of them
+is small. Removing them would raise measured coverage without recovering flows.
+
+Two single-fund issuers illustrate the problem. BondBloxx reported $2.01B
+of XHLF net assets on September 10, and Simplify reported $888M for MTBA
+on November 27. MTBA also provides distinct mortgage exposure. Neither
+case supports dropping the fund on the available size evidence.
+
+Sources: https://bondbloxxetf.com/bondbloxx-bloomberg-six-month-target-duration-us-treasury-etf/
+and https://www.simplify.us/etfs/fixed-income

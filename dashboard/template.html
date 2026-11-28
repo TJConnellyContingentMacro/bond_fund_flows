@@ -347,10 +347,10 @@
     }
     document.getElementById('week-title').textContent = 'Week of ' + day(LW.week_start);
     var lags = Object.keys(LW.last_date_by_issuer).sort().map(function(k){ return k + ' through ' + day(LW.last_date_by_issuer[k]); });
-    document.getElementById('week-sub').textContent = F.n_funds_weekly + ' core funds with daily history (' + lags.join(', ') + ').';
+    document.getElementById('week-sub').textContent = LW.by_fund.length + ' contributing funds (' + lags.join(', ') + ').';
     var ends = Object.keys(LW.last_date_by_issuer).map(function(k){ return LW.last_date_by_issuer[k]; });
-    var partial = ends.some(function(d){ return d < LW.week_end; });
-    document.getElementById('week-chip').append(partial ? chip('warn', 'week in progress') : chip('ok', 'full week'));
+    var partial = LW.by_fund.some(function(f){ return f.to_date < LW.week_end; });
+    document.getElementById('week-chip').append(partial ? chip('warn', 'partial observations') : chip('ok', 'all contributors through Friday'));
     var tiles = el('div', {'class':'tiles'});
     LW.headline.forEach(function(t){
       tiles.append(el('div', {'class':'tile'},
@@ -494,7 +494,7 @@
   (function(){
     var box = document.getElementById('catch-up');
     var rows = F.catch_up || [];
-    if (!rows.length){ empty(box, 'Every fund with a flow is in the weekly series.'); return; }
+    if (!rows.length){ empty(box, 'No latest flow exceeds the four-day gap limit.'); return; }
     var tbody = el('tbody');
     rows.forEach(function(r){
       tbody.append(el('tr', null,
@@ -516,12 +516,12 @@
     var issuers = Object.keys(by);
     var live = issuers.filter(function(k){ return by[k].covered > 0; });
     var todayPct = cov.total_expected ? 100 * cov.total_covered_today / cov.total_expected : 0;
-    document.getElementById('coverage-chip').append(todayPct >= 90 ? chip('ok', 'coverage OK') : chip('warn', 'latest run below 90%'));
+    document.getElementById('coverage-chip').append(todayPct >= 90 ? chip('ok', 'coverage OK') : chip('warn', 'UTC day below 90%'));
     var tiles = el('div', {'class':'tiles'});
     function tile(label, value, foot){ tiles.append(el('div', {'class':'tile'}, el('span', {'class':'label'}, label), el('span', {'class':'value num'}, value), el('span', {'class':'foot'}, foot))); }
     tile('Weekly series', (F.n_funds_weekly || 0) + ' / ' + cov.total_expected, 'core funds with daily history');
-    tile('Latest run', cov.total_covered_today + ' / ' + cov.total_expected, todayPct.toFixed(0) + '% fetched');
-    tile('Ever fetched', cov.total_covered + ' / ' + cov.total_expected, 'have a working adapter');
+    tile('Snapshot UTC day', cov.total_covered_today + ' / ' + cov.total_expected, todayPct.toFixed(0) + '% fetched');
+    tile('Ever fetched', cov.total_covered + ' / ' + cov.total_expected, 'have stored observations');
     tile('Issuers live', live.length + ' / ' + issuers.length, 'core-universe issuers');
     document.getElementById('coverage-tiles').append(tiles);
 
@@ -530,7 +530,7 @@
     live.sort(function(a, b){ return by[b].expected - by[a].expected; }).forEach(function(k){
       var r = by[k];
       var status = r.covered_today === r.expected ? el('span', {'class':'badge ok'}, 'live')
-        : el('span', {'class':'badge partial'}, r.covered_today + ' fetched on latest run');
+        : el('span', {'class':'badge partial'}, r.covered_today + ' retrieved on snapshot UTC day');
       tbody.append(el('tr', null, el('td', null, k), el('td', {'class':'num r'}, r.covered + ' / ' + r.expected), el('td', null, status)));
     });
     var dark = issuers.filter(function(k){ return by[k].covered === 0; });

@@ -40,3 +40,16 @@ def test_main_renders_without_commentary(tmp_path):
 
     html = (tmp_path / "index.html").read_text(encoding="utf-8")
     assert '<script type="application/json" id="commentary-data">null</script>' in html
+
+
+def test_commentary_rebuilt_on_revised_fund_rows(tmp_path):
+    snapshot = json.loads((DASHBOARD_DIR / "snapshot.json").read_text())
+    snapshot["flows"]["latest_week"]["by_fund"][0]["flow_usd"] += 12345
+    (tmp_path / "template.html").write_text(TEMPLATE)
+    (tmp_path / "snapshot.json").write_text(json.dumps(snapshot))
+    (tmp_path / "commentary.json").write_text('{"text":"stale outlook"}')
+    main(tmp_path)
+    commentary = json.loads((tmp_path / "commentary.json").read_text())
+    assert commentary["snapshot_generated_at"] == snapshot["generated_at"]
+    assert "+12,345.00" in commentary["text"]
+    assert "stale outlook" not in (tmp_path / "index.html").read_text()

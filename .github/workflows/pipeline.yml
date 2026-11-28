@@ -79,6 +79,8 @@ jobs:
           BACKFILL_DAYS: ${{ inputs.backfill_days }}
 
       - name: Run pipeline
+        id: collect
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -114,10 +116,14 @@ jobs:
           retention-days: 30
 
       - name: Save database and state
-        if: ${{ !cancelled() && steps.restore.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.collect.outcome == 'success' }}
         run: |
           python -c "import duckdb; duckdb.connect('data/bondflows.duckdb', read_only=True).execute('SELECT count(*) FROM fund_daily').fetchone()"
-          tar czf "$RUNNER_TEMP/state.tar.gz" data/bondflows.duckdb* data/.state
+          files=(data/bondflows.duckdb*)
+          if [[ -f data/.state/vanguard_shares_seen.json ]]; then
+            files+=(data/.state/vanguard_shares_seen.json)
+          fi
+          tar czf "$RUNNER_TEMP/state.tar.gz" "${files[@]}"
           dated="$RUNNER_TEMP/state-$(date -u +%F).tar.gz"
           cp "$RUNNER_TEMP/state.tar.gz" "$dated"
           gh release upload "$STATE_TAG" "$RUNNER_TEMP/state.tar.gz" "$dated" --clobber

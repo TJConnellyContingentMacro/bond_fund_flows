@@ -7,6 +7,10 @@ on:
       - 'dashboard/**'
       - 'scripts/build_dashboard.py'
       - '.github/workflows/deploy-dashboard.yml'
+  workflow_run:
+    workflows: ["Daily pipeline"]
+    types: [completed]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -26,6 +30,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: master
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
