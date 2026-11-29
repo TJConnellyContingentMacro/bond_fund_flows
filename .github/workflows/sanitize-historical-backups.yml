@@ -1,0 +1,88 @@
+name: Sanitize historical pipeline backups
+on:
+  push:
+    branches: [master]
+    paths: ['.github/workflows/sanitize-historical-backups.yml']
+permissions:
+  contents: write
+concurrency:
+  group: sanitize-historical-pipeline-backups
+  cancel-in-progress: false
+jobs:
+  sanitize:
+    if: github.event.deleted == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Replace only the 12 confirmed legacy backup assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          cd "$work"
+          cat > sanitize.py <<'PY'
+          import hashlib, io, pathlib, sys, tarfile
+          source, target = map(pathlib.Path, sys.argv[1:])
+          keep = {"data/bondflows.duckdb", "data/.state/vanguard_shares_seen.json"}
+          omit = "data/.state/PIMCO_storage_state.json"
+          def entries(archive):
+              result = {}
+              for member in archive.getmembers():
+                  if member.name in result:
+                      raise ValueError("duplicate archive member")
+                  result[member.name] = member
+              return result
+          def digest(data):
+              return hashlib.sha256(data).digest()
+          with tarfile.open(source, "r:gz") as original:
+              members = entries(original)
+              if not set(members) <= keep | {omit, "data/.state"} or not keep <= set(members):
+                  raise ValueError("unexpected archive layout")
+              if omit not in members:
+                  sys.exit(3)
+              if not members[omit].isfile() or not all(members[k].isfile() for k in keep):
+                  raise ValueError("unexpected archive entry type")
+              digests = {}
+              with tarfile.open(target, "w:gz", format=tarfile.USTAR_FORMAT) as clean:
+                  for name in sorted(keep):
+                      payload = original.extractfile(members[name]).read()
+                      digests[name] = digest(payload)
+                      entry = tarfile.TarInfo(name)
+                      entry.size = len(payload)
+                      entry.mode = 0o644
+                      clean.addfile(entry, io.BytesIO(payload))
+          with tarfile.open(target, "r:gz") as clean:
+              assert set(entries(clean)) == keep
+              for name in keep:
+                  assert digest(clean.extractfile(name).read()) == digests[name]
+          PY
+          repo="$GITHUB_REPOSITORY"
+          tag=pipeline-state
+          api="repos/$repo/releases"
+          for date in 14 16 17 18 19 20 21 23 24 25 26 27; do
+            name="state-2026-11-$date.tar.gz"
+            stage="state-2026-11-$date-clean.tar.gz"
+            mkdir -p original verification
+            gh release download "$tag" --repo "$repo" --pattern "$name" --dir original --clobber
+            rc=0
+            python sanitize.py "original/$name" "$stage" || rc=$?
+            if [ "$rc" -eq 3 ]; then echo "$name: already clean"; continue; fi
+            test "$rc" -eq 0
+            old_id="$(gh api "$api/tags/$tag" --jq ".assets[] | select(.name == \"$name\") | .id")"
+            test -n "$old_id"
+            gh release upload "$tag" "$stage" --repo "$repo" --clobber
+            gh release download "$tag" --repo "$repo" --pattern "$stage" --dir verification --clobber
+            cmp "$stage" "verification/$stage"
+            new_id="$(gh api "$api/tags/$tag" --jq ".assets[] | select(.name == \"$stage\") | .id")"
+            test -n "$new_id"
+            test "$old_id" != "$new_id"
+            gh api --method DELETE "$api/assets/$old_id" --silent
+            gh api --method PATCH "$api/assets/$new_id" -f "name=$name" --silent
+            gh release download "$tag" --repo "$repo" --pattern "$name" --dir verification --clobber
+            cmp "$stage" "verification/$name"
+            echo "$name: replaced and verified"
+          done
