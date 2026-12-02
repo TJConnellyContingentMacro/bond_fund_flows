@@ -103,6 +103,14 @@ CREATE TABLE IF NOT EXISTS ici_weekly_flows (
     PRIMARY KEY (week_ended)
 );
 
+-- First-party weekly ETF-only benchmark; keep separate from combined flows.
+CREATE TABLE IF NOT EXISTS ici_etf_bond_weekly (
+    week_ended DATE PRIMARY KEY,
+    bond_total DECIMAL(20,2) NOT NULL,
+    retrieved_at TIMESTAMP NOT NULL,
+    source_file VARCHAR NOT NULL
+);
+
 -- SPEC.md §6.6, narrowly scoped (see mbs.py): agency-MBS share of portfolio
 -- market value, for the 6 tickers with a confirmed full daily holdings file
 -- with real market values (iShares: MBB/GNMA/AGG/IUSB; SSGA: SPMB/SPAB).

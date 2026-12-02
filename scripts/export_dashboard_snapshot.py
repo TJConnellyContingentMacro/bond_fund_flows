@@ -25,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from bondflows import db  # noqa: E402
 from bondflows.analytics import _build_ticker_cuts  # noqa: E402
 from bondflows.universe import load_universe  # noqa: E402
+from weekly_ici_comparison import build_ici_comparison  # noqa: E402
 
 HEADLINE_CUTS = ("total", "ex_bills", "ex_bills_ex_muni", "credit", "rates", "mixed_other")
 # Longest ordinary gap between trading days: a weekend plus a Monday or Friday holiday.
@@ -55,7 +56,33 @@ def _sum(rows, key) -> Decimal:
     return sum((r[key] or 0 for r in rows), Decimal(0))
 
 
-def _flow_views(con, funds, covered_tickers: set[str]) -> dict:
+def _starting_aum(rows: list[dict], total_flow: Decimal) -> dict:
+    """Use each contributor's prior TNA exactly once, before its first flow.
+
+    Do not substitute later TNA when the starting observation is missing.
+    The first included flow can be later than the beginning of the week;
+    show starting observation dates rather than claiming a common valuation date.
+    """
+    first: dict[str, dict] = {}
+    for r in sorted(rows, key=lambda row: row["flow_date"]):
+        first.setdefault(r["ticker"], r)
+    known = {
+        ticker: r for ticker, r in first.items()
+        if r["prior_tna"] is not None and r["prior_tna"] > 0
+    }
+    aum = _sum(known.values(), "prior_tna") if known else None
+    dates = [r["prior_date"] for r in known.values()]
+    return {
+        "starting_aum_usd": aum,
+        "n_funds_with_starting_aum": len(known),
+        "missing_starting_aum_tickers": sorted(first.keys() - known.keys()),
+        "starting_aum_asof_min": min(dates, default=None),
+        "starting_aum_asof_max": max(dates, default=None),
+        "flow_bps_of_starting_aum": total_flow / aum * 10000 if aum and len(known) == len(first) else None,
+    }
+
+
+def _flow_views(con, funds, covered_tickers: set[str]) -> tuple[dict, list[dict]]:
     """Weekly view over in-core funds. A flow spanning more than
     PANEL_MAX_GAP_DAYS is a catch-up across missed observations: it's listed
     separately rather than landing in one week's bar."""
@@ -107,6 +134,7 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> dict:
         entry = {"week_start": ws, "week_end": ws + timedelta(days=4), "n_funds": len({r["ticker"] for r in week_rows})}
         for cut in HEADLINE_CUTS:
             entry[cut] = _sum((r for r in week_rows if cut in cuts_by_ticker.get(r["ticker"], ())), "flow_usd")
+        entry.update(_starting_aum(week_rows, entry["total"]))
         weekly.append(entry)
 
     latest_week = None
@@ -126,6 +154,7 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> dict:
                     "spread_dv01_usd_per_bp": _sum(members, "spread_dv01_usd_per_bp"),
                     "has_proxied_spread_dv01": any(bool(r["spread_dv01_is_proxied"]) for r in members),
                     "n_funds": len({r["ticker"] for r in members}),
+                    **_starting_aum(members, _sum(members, "flow_usd")),
                 })
         per_fund: dict[str, dict] = {}
         for r in lw:
@@ -144,6 +173,7 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> dict:
             "week_start": ws,
             "week_end": ws + timedelta(days=4),
             "headline": headline,
+            **_starting_aum(lw, total),
             "by_fund": by_fund,
             "last_date_by_issuer": {
                 issuer: max(r["flow_date"] for r in lw if r["issuer"] == issuer) for issuer in {r["issuer"] for r in lw}
@@ -236,7 +266,7 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> dict:
             {"issuer": issuer, "reason": reason, "tickers": tickers}
             for (issuer, reason), tickers in sorted(missing.items(), key=lambda kv: -len(kv[1]))
         ],
-    }
+    }, panel
 
 
 def build_snapshot(con) -> dict:
@@ -270,7 +300,7 @@ def build_snapshot(con) -> dict:
 
     latest_fund_daily = con.execute("SELECT MAX(asof_date), MAX(retrieved_at) FROM fund_daily").fetchone()
 
-    flows = _flow_views(con, funds, covered_tickers)
+    flows, panel = _flow_views(con, funds, covered_tickers)
 
     ici_weekly = [
         dict(zip(
@@ -347,6 +377,7 @@ def build_snapshot(con) -> dict:
         },
         "flows": flows,
         "ici_weekly": ici_weekly,
+        "ici_comparison": build_ici_comparison(panel, ici_weekly, funds, con=con),
         "overlay_holdings": overlay_holdings,
         "mbs_weights": mbs_weights,
         "notable": notable,

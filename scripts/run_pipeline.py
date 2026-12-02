@@ -55,6 +55,7 @@ STEPS: list[tuple[str, str]] = [
     ("fetch_mbs_weights", "scripts/fetch_mbs_weights.py"),
     ("compute_mbs_flows", "scripts/compute_mbs_flows.py"),
     ("fetch_ici_weekly", "scripts/fetch_ici_weekly.py"),
+    ("fetch_ici_bond_releases", "scripts/fetch_ici_bond_releases.py"),
     ("export_dashboard_snapshot", "scripts/export_dashboard_snapshot.py"),
 ]
 

@@ -53,3 +53,61 @@ def test_commentary_rebuilt_on_revised_fund_rows(tmp_path):
     assert commentary["snapshot_generated_at"] == snapshot["generated_at"]
     assert "+12,345.00" in commentary["text"]
     assert "stale outlook" not in (tmp_path / "index.html").read_text()
+
+
+def test_browser_script_renders_aum_and_matched_ici_windows():
+    """Execute the same page script served on Pages with a lightweight DOM."""
+    import re
+    import shutil
+    import subprocess
+
+    node = shutil.which("node")
+    if not node:
+        pytest.skip("Node is required for the dashboard JavaScript smoke test")
+    snapshot = json.loads((DASHBOARD_DIR / "snapshot.json").read_text())
+    latest = snapshot["flows"]["weekly"][-1]
+    latest.update(starting_aum_usd=1211653619608.62, n_funds_with_starting_aum=70, n_funds=70,
+                  starting_aum_asof_min="2026-11-27", starting_aum_asof_max="2026-11-27",
+                  flow_bps_of_starting_aum=-19.06)
+    snapshot["flows"]["weekly"][-2].update(starting_aum_usd=1200000000000, n_funds_with_starting_aum=1)
+    snapshot["ici_comparison"] = [
+        {"week_start": "2026-11-19", "week_end": "2026-11-24", "panel_n_funds": 70,
+         "panel_total": 3000000000, "panel_ex_bills": 1200000000, "ici_etf_bond": 11430000000,
+         "ici_combined_bond": -4219000000, "direction_etf": "same", "direction_combined": "opposite"},
+        {"week_start": "2026-11-25", "week_end": "2026-12-02", "panel_n_funds": 70,
+         "panel_total": 0, "ici_etf_bond": 0, "direction_etf": None, "coverage_note": "Partial observations"},
+    ]
+    html = render(TEMPLATE, snapshot, None)
+    scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, re.S)
+    fixture = """
+    class Node {
+      constructor() { this.children = []; this.own = ''; }
+      setAttribute() {}
+      append(...children) { this.children.push(...children); }
+      set textContent(v) { this.own = v; }
+      get textContent() { return this.own + this.children.map(x => typeof x === 'string' ? x : x.textContent).join(' '); }
+    }
+    const fixtures = {};
+    global.document = {
+      documentElement: new Node(), createElement: () => new Node(), createElementNS: () => new Node(),
+      createTextNode: String, getElementById: (id) => fixtures[id] ||= new Node()
+    };
+    global.getComputedStyle = () => ({getPropertyValue: () => ''});
+    const assert = require('node:assert/strict');
+    """
+    code = (
+        fixture
+        + f"document.getElementById('snapshot-data').textContent = {json.dumps(scripts[0])};\n"
+        + f"document.getElementById('commentary-data').textContent = {json.dumps(scripts[1])};\n"
+        + scripts[2]
+        + r"""
+        assert.match(fixtures['week-tiles'].textContent, /Starting ETF assets.*\$1\.212T/);
+        assert.match(fixtures['weekly-aum'].textContent, /Starting AUM.*2026-11-27.*-19.1 bp/);
+        assert.match(fixtures['weekly-aum'].textContent, /Incomplete/);
+        assert.match(fixtures['ici-comparison'].textContent, /2026-11-19 to 2026-11-24.*Agree.*Diverge/);
+        assert.match(fixtures['ici-comparison'].textContent, /2026-11-25 to 2026-12-02.*Not scored.*Partial observations/);
+        assert.match(fixtures['ici-chart'].textContent, /Nov/);
+        """
+    )
+    result = subprocess.run([node], input=code, text=True, capture_output=True)
+    assert result.returncode == 0, result.stderr

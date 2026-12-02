@@ -5,6 +5,7 @@ routine's alerting."""
 
 from __future__ import annotations
 
+import json
 import sys
 from datetime import date, timedelta
 from decimal import Decimal
@@ -12,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from export_dashboard_snapshot import build_snapshot  # noqa: E402
+from export_dashboard_snapshot import build_snapshot, main  # noqa: E402
 
 from bondflows import db
 from bondflows.universe import Fund
@@ -181,3 +182,80 @@ def test_large_ogr_and_suspect_flows_are_flagged_notable(tmp_path, monkeypatch):
 
     assert any("AAA" in n and "OGR" in n for n in snapshot["notable"])
     assert any("suspect" in n.lower() or "review" in n.lower() for n in snapshot["notable"])
+
+
+def test_weekly_starting_aum_uses_exact_constituents_once(tmp_path, monkeypatch):
+    con = db.connect(tmp_path / "db.duckdb")
+    funds = [
+        _fund("AAA", "issuer_a", "ig_corp"),
+        _fund("BBB", "issuer_b", "ust_long"),
+        _fund("CCC", "issuer_c", "ig_corp"),
+        _fund("DDD", "issuer_d", "muni"),
+    ]
+    monkeypatch.setattr("export_dashboard_snapshot.load_universe", lambda: funds)
+    for ticker, aum_by_date in {
+        "AAA": {"2026-11-20": 1000, "2026-11-23": 1200, "2026-11-24": 1500,
+                "2026-11-27": 1550, "2026-11-30": 1600},
+        "BBB": {"2026-11-23": 4000, "2026-11-24": 4200},
+        "CCC": {"2026-11-20": 9000, "2026-11-27": 9900},
+        "DDD": {"2026-11-27": None, "2026-11-30": 800, "2026-12-01": 900},
+    }.items():
+        for asof, aum in aum_by_date.items():
+            _seed_daily(con, ticker, asof, 100)
+            con.execute(
+                "UPDATE fund_daily SET total_net_assets = ? WHERE ticker = ? AND asof_date = ?",
+                [aum, ticker, asof],
+            )
+
+    con.execute(
+        "INSERT INTO fund_flows (ticker, flow_date, flow_usd, flag) VALUES "
+        "('AAA','2026-11-23',10,'clean'),('AAA','2026-11-24',20,'clean'),"
+        "('BBB','2026-11-24',-5,'clean'),('CCC','2026-11-27',50,'imputed'),"
+        "('AAA','2026-11-30',-5,'clean'),('DDD','2026-11-30',10,'clean'),"
+        "('DDD','2026-12-01',5,'clean')"
+    )
+    flows = build_snapshot(con)["flows"]
+    con.close()
+
+    first, latest = flows["weekly"]
+    assert first["n_funds"] == first["n_funds_with_starting_aum"] == 2
+    assert first["starting_aum_usd"] == 5000  # AAA's second day and CCC's catch-up excluded
+    assert first["starting_aum_asof_min"] == date(2026, 11, 20)
+    assert first["starting_aum_asof_max"] == date(2026, 11, 23)
+    assert first["flow_bps_of_starting_aum"] == 50
+    assert first["missing_starting_aum_tickers"] == []
+
+    assert latest["n_funds"] == 2
+    assert latest["n_funds_with_starting_aum"] == 1
+    assert latest["starting_aum_usd"] == 1550  # do not fill DDD from its second eligible day
+    assert latest["missing_starting_aum_tickers"] == ["DDD"]
+    assert latest["flow_bps_of_starting_aum"] is None
+    assert flows["latest_week"]["starting_aum_usd"] == latest["starting_aum_usd"]
+    total = next(h for h in flows["latest_week"]["headline"] if h["cut"] == "total")
+    assert total["starting_aum_usd"] == latest["starting_aum_usd"]
+    ex_muni = next(h for h in flows["latest_week"]["headline"] if h["cut"] == "ex_bills_ex_muni")
+    assert ex_muni["missing_starting_aum_tickers"] == []
+    assert ex_muni["flow_bps_of_starting_aum"] == Decimal("-5") / Decimal("1550") * 10000
+
+
+def test_export_entry_serializes_starting_aum(tmp_path, monkeypatch):
+    con = db.connect(tmp_path / "db.duckdb")
+    _seed_daily(con, "AAA", "2026-11-27", 1_000_000)
+    _seed_daily(con, "AAA", "2026-11-30", 1_005_000)
+    con.execute("UPDATE fund_daily SET total_net_assets = 100000000 WHERE asof_date = '2026-11-27'")
+    con.execute(
+        "INSERT INTO fund_flows (ticker, flow_date, flow_usd, flag) VALUES ('AAA','2026-11-30',500000,'clean')"
+    )
+    output = tmp_path / "snapshot.json"
+    monkeypatch.setattr("export_dashboard_snapshot.db.connect", lambda: con)
+    monkeypatch.setattr("export_dashboard_snapshot.load_universe", lambda: [_fund("AAA", "issuer_a", "ig_corp")])
+    monkeypatch.setattr("export_dashboard_snapshot.OUTPUT_PATH", output)
+
+    main()
+
+    snapshot = json.loads(output.read_text(encoding="utf-8"))
+    latest = snapshot["flows"]["latest_week"]
+    assert latest["starting_aum_usd"] == 100_000_000
+    assert latest["starting_aum_asof_min"] == latest["starting_aum_asof_max"] == "2026-11-27"
+    assert latest["n_funds_with_starting_aum"] == 1
+    assert latest["flow_bps_of_starting_aum"] == 50

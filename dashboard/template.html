@@ -149,6 +149,16 @@
     </div>
   </section>
 
+  <section>
+    <div class="section-head">
+      <div>
+        <div class="section-title">Weekly ETF assets covered</div>
+        <div class="section-sub">Starting net assets of the ETFs that contribute to each week's flow estimate. Each ETF is counted once; this is not total market AUM.</div>
+      </div>
+    </div>
+    <div class="card table-wrap" id="weekly-aum"></div>
+  </section>
+
   <div class="grid-2">
     <section>
       <div class="section-head">
@@ -213,12 +223,22 @@
     <div class="card" id="coverage-body"></div>
   </section>
 
+  <section>
+    <div class="section-head">
+      <div>
+        <div class="section-title">Our flows vs. ICI</div>
+        <div class="section-sub">The dashboard panel is recalculated for ICI's exact reporting window. ICI bond ETF net issuance is the primary benchmark; its combined bond fund estimate also includes mutual funds. Use direction as a cross-check, not as a dollar reconciliation.</div>
+      </div>
+    </div>
+    <div class="card table-wrap" id="ici-comparison"></div>
+  </section>
+
   <div class="grid-2">
     <section>
       <div class="section-head">
         <div>
           <div class="section-title">ICI weekly estimate</div>
-          <div class="section-sub">Long-term mutual fund plus ETF bond flows: the only free read on the far larger mutual fund complex.</div>
+          <div class="section-sub">Industry estimate for long-term mutual funds and bond ETFs combined.</div>
         </div>
       </div>
       <div class="card">
@@ -288,6 +308,20 @@
     if (a >= 1e8) return sign(v) + '$' + Math.round(a/1e6) + 'M';
     if (a >= 1e6) return sign(v) + '$' + (a/1e6).toFixed(1) + 'M';
     return sign(v) + '$' + Math.round(a/1e3) + 'K';
+  }
+  function assets(v){
+    if (v == null) return DASH;
+    if (v >= 1e12) return '$' + (v/1e12).toFixed(3) + 'T';
+    return usd(v).replace(/^\+/, '');
+  }
+  function dateSpan(from, through){
+    if (!from || !through) return DASH;
+    return from === through ? from : from + ' to ' + through;
+  }
+  function dataTable(headings, tbody){
+    return el('table', null, el('thead', null, el('tr', null, headings.map(function(h){
+      return el('th', {'scope':'col', 'class':h[1] ? 'r' : ''}, h[0]);
+    }))), tbody);
   }
   function dv01(v){
     if (v == null) return DASH;
@@ -359,6 +393,14 @@
         el('span', {'class':'foot'}, 'prior week ', el('span', {'class':'num'}, usd(t.prior_week_flow_usd)))));
     });
     tilesBox.append(tiles);
+    var recent = F.weekly && F.weekly[F.weekly.length - 1];
+    if (recent && recent.starting_aum_usd != null){
+      var currentAum = el('div', {'class':'tile'},
+        el('span', {'class':'label'}, 'Starting ETF assets'),
+        el('span', {'class':'value num'}, assets(recent.starting_aum_usd)),
+        el('span', {'class':'foot'}, recent.n_funds_with_starting_aum + ' of ' + recent.n_funds + ' contributors with assets'));
+      tiles.append(currentAum);
+    }
     var L = LW.largest_contributor;
     var total = LW.headline.filter(function(t){ return t.cut === 'total'; })[0];
     if (L && total && Math.abs(L.flow_usd) > 0.5 * Math.abs(total.flow_usd)){
@@ -558,6 +600,64 @@
     }
   })();
 
+  // Weekly fund asset coverage
+  (function(){
+    var box = document.getElementById('weekly-aum');
+    var weeks = (F.weekly || []).slice().reverse();
+    if (!weeks.some(function(w){ return w.starting_aum_usd != null; })){
+      empty(box, 'Weekly assets have not been published for this snapshot.');
+      return;
+    }
+    var tbody = el('tbody');
+    weeks.forEach(function(w){
+      tbody.append(el('tr', null,
+        el('td', {'class':'num'}, w.week_end),
+        el('td', {'class':'num r'}, w.n_funds),
+        el('td', {'class':'num r'}, w.n_funds_with_starting_aum == null ? DASH : w.n_funds_with_starting_aum),
+        el('td', {'class':'num r'}, assets(w.starting_aum_usd),
+          w.starting_aum_usd != null && w.n_funds_with_starting_aum < w.n_funds ?
+            [' ', el('span', {'class':'badge partial'}, 'Incomplete')] : null),
+        el('td', {'class':'num'}, dateSpan(w.starting_aum_asof_min, w.starting_aum_asof_max)),
+        el('td', {'class':'num r'}, w.flow_bps_of_starting_aum == null ? DASH :
+          String(Number(w.flow_bps_of_starting_aum.toFixed(1))) + ' bp')));
+    });
+    box.append(dataTable([['Week ending (Friday)'], ['Flow funds', true], ['With assets', true], ['Starting AUM', true], ['Asset dates'], ['Flow / AUM', true]], tbody));
+  })();
+
+  // Exact-window comparison to ICI
+  (function(){
+    var box = document.getElementById('ici-comparison');
+    var rows = (S.ici_comparison || []).slice().sort(function(a,b){
+      return (b.week_end || '').localeCompare(a.week_end || '');
+    });
+    if (!rows.length){ empty(box, 'No matched reporting windows are available in this snapshot.'); return; }
+    function agreement(value){
+      var key = value == null ? '' : String(value).toLowerCase().replace(/[_-]/g, ' ');
+      if (key === 'same' || key === 'match' || key === 'agree' || key === 'same direction') return el('span', {'class':'badge ok'}, 'Agree');
+      if (key === 'opposite' || key === 'mismatch' || key === 'disagree' || key === 'opposite direction') return el('span', {'class':'badge gap'}, 'Diverge');
+      return el('span', {'class':'muted'}, key ? key.charAt(0).toUpperCase() + key.slice(1) : 'Not scored');
+    }
+    var tbody = el('tbody');
+    rows.forEach(function(r){
+      tbody.append(el('tr', null,
+        el('td', {'class':'num'}, dateSpan(r.week_start, r.week_end)),
+        el('td', {'class':'num r'}, r.panel_n_funds == null ? DASH : r.panel_n_funds),
+        el('td', {'class':'num r ' + tone(r.panel_total)}, usd(r.panel_total)),
+        el('td', {'class':'num r ' + tone(r.panel_ex_bills)}, usd(r.panel_ex_bills)),
+        el('td', {'class':'num r ' + tone(r.ici_etf_bond)}, usd(r.ici_etf_bond)),
+        el('td', null, agreement(r.direction_etf)),
+        el('td', {'class':'num r ' + tone(r.ici_combined_bond)}, usd(r.ici_combined_bond)),
+        el('td', null, agreement(r.direction_combined)),
+        el('td', null, r.coverage_note || DASH)));
+    });
+    box.append(dataTable([['ICI window'], ['Our ETF count', true], ['Our ETF flows', true], ['Ours ex-bills', true],
+      ['ICI bond ETFs', true], ['ETF direction'], ['ICI combined bonds', true], ['Combined direction'], ['Timing / coverage']], tbody));
+    box.append(el('p', {'class':'note', 'style':'margin-top:12px'},
+      'Direction uses our all-bond total, including bills. ',
+      el('a', {href:'https://www.ici.org/research/stats/etf_flows'}, 'ICI ETF release'), ' / ',
+      el('a', {href:'https://www.ici.org/research/stats/combined_flows'}, 'ICI combined release')));
+  })();
+
   // ICI weekly chart
   (function(){
     var weeks = S.ici_weekly || [];
@@ -589,7 +689,7 @@
     document.getElementById('ici-callout').append(el('span', null,
       el('b', null, 'An estimate, and it lags. '),
       'Latest week ended ' + day(last.week_ended) + ': taxable ' + usd(last.bond_taxable) + ', municipal ' + usd(last.bond_municipal) +
-      '. ICI publishes six to twelve days after week end, so compare it with ETF flows week against week.'));
+      '. The comparison above uses ICI\'s reporting dates rather than the Monday-to-Friday bins.'));
   })();
 
   document.getElementById('footer').append('Source: issuer websites and ICI, via the bondflows pipeline. The summary and charts use the same snapshot. Snapshot ' + gen + '.');
