@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T19:50:44.290787+00:00",
+  "generated_at": "2026-12-04T23:20:50.972866+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
-    "total_covered_today": 86,
+    "total_covered_today": 87,
     "by_issuer": {
       "iShares": {
         "expected": 32,
@@ -58,7 +58,7 @@
       "Schwab": {
         "expected": 7,
         "covered": 7,
-        "covered_today": 6
+        "covered_today": 7
       },
       "Janus Henderson": {
         "expected": 3,
@@ -101,8 +101,8 @@
         "covered_today": 0
       }
     },
-    "latest_fund_daily_asof_date": "2026-12-03",
-    "latest_fund_daily_retrieved_at": "2026-12-04T19:49:36.593429"
+    "latest_fund_daily_asof_date": "2026-12-04",
+    "latest_fund_daily_retrieved_at": "2026-12-04T23:19:39.834752"
   },
   "flows": {
     "available": true,
@@ -1312,11 +1312,11 @@
       ],
       "last_date_by_issuer": {
         "Schwab": "2026-12-03",
-        "iShares": "2026-12-03",
         "JPMorgan": "2026-12-03",
         "SSGA": "2026-12-03",
         "VanEck": "2026-12-03",
-        "PIMCO": "2026-12-03"
+        "PIMCO": "2026-12-03",
+        "iShares": "2026-12-03"
       },
       "largest_contributor": {
         "ticker": "TLT",
@@ -1436,6 +1436,19 @@
         "flag": "imputed",
         "issuer": "Vanguard",
         "sleeve": "muni"
+      },
+      {
+        "ticker": "SCHO",
+        "prior_date": "2026-11-27",
+        "flow_date": "2026-12-03",
+        "flow_usd": 33362000.0,
+        "organic_growth_rate": 0.002204,
+        "dv01_usd_per_bp": 6005.16,
+        "spread_dv01_usd_per_bp": null,
+        "spread_dv01_is_proxied": null,
+        "flag": "imputed",
+        "issuer": "Schwab",
+        "sleeve": "ust_short"
       }
     ],
     "large_ogr": [],
@@ -1473,19 +1486,19 @@
         "weight_date": "2026-12-02"
       },
       {
-        "ticker": "MBB",
-        "flow_date": "2026-12-03",
-        "implied_mbs_flow_usd": 0.0,
-        "flow_usd": 0.0,
-        "mbs_weight_pct": 95.16,
-        "weight_date": "2026-12-02"
-      },
-      {
         "ticker": "SPAB",
         "flow_date": "2026-12-03",
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
         "mbs_weight_pct": 23.6012,
+        "weight_date": "2026-12-02"
+      },
+      {
+        "ticker": "MBB",
+        "flow_date": "2026-12-03",
+        "implied_mbs_flow_usd": 0.0,
+        "flow_usd": 0.0,
+        "mbs_weight_pct": 95.16,
         "weight_date": "2026-12-02"
       }
     ],
@@ -1819,15 +1832,15 @@
     },
     {
       "ticker": "GNMA",
-      "asof_date": "2026-12-02",
+      "asof_date": "2026-12-03",
       "source": "iShares",
-      "mbs_weight_pct": 99.47
+      "mbs_weight_pct": 99.49
     },
     {
       "ticker": "MBB",
-      "asof_date": "2026-12-02",
+      "asof_date": "2026-12-03",
       "source": "iShares",
-      "mbs_weight_pct": 95.16
+      "mbs_weight_pct": 95.35
     },
     {
       "ticker": "SPAB",
@@ -1849,6 +1862,6 @@
     }
   ],
   "notable": [
-    "Today's coverage 86/106 (81.1%) is below the 90.0% threshold"
+    "Today's coverage 87/106 (82.1%) is below the 90.0% threshold"
   ]
 }
