@@ -1,114 +1,114 @@
-bondflows pipeline run — 2026-12-04T19:41:06.660933+00:00
+bondflows pipeline run — 2026-12-04T23:09:49.030552+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 6129/8097 business-days (75.7%)
-  - AGG: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-04
-  - ANGL: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - BIL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
+Historical coverage: 6225/8097 business-days (76.9%)
+  - AGG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-04
+  - ANGL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - BIL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
   - BKLN: 53 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+48 more)
-  - BND: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - BNDX: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - BOND: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
-  - BWX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - CLOI: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - CMF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - CWB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - EBND: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - EDV: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - EMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - EMLC: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - FALN: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - GNMA: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - GOVT: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - GOVZ: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
+  - BND: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - BNDX: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - BOND: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
+  - BWX: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - CLOI: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - CMF: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - CWB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - EBND: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - EDV: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - EMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - EMLC: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - FALN: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - GNMA: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - GOVT: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - GOVZ: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
   - GSY: 53 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+48 more)
-  - HYD: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - HYG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - HYGW: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - HYMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IAGG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
+  - HYD: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - HYG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - HYGW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - HYMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IAGG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
   - ICLO: 53 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+48 more)
-  - ICSH: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - ICVT: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IEF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IEI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IGIB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IGLB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IGOV: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IGSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - IUSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - JCPB: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - JMUB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - JNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - JPST: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - LQD: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - LQDW: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - LTPZ: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
-  - MBB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - MINT: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
-  - MUB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - MUNI: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
-  - NEAR: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - NYF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
+  - ICSH: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - ICVT: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IEF: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IEI: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IGIB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IGLB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IGOV: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IGSB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - IUSB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - JCPB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - JMUB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - JNK: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - JPST: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - LQD: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - LQDW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - LTPZ: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
+  - MBB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - MINT: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
+  - MUB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - MUNI: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
+  - NEAR: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - NYF: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
   - PCY: 53 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+48 more)
-  - PFF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - PYLD: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
+  - PFF: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - PYLD: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
   - PZA: 53 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+48 more)
-  - QLTA: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SCHI: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHJ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - QLTA: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SCHI: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHJ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - SCHO: 47 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+42 more)
-  - SCHP: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHQ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHR: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHZ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SGOV: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-04
-  - SHM: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SHV: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SHY: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SHYG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SJNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPAB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPIB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPLB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPTI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SPTS: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SRLN: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - STIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - SUB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TFI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TFLO: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TIPX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TLH: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TLT: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TLTW: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - TOTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - USHY: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - USIG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-03, 2026-12-04
-  - VBIL: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VCIT: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VCLT: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VCSH: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VGIT: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VGLT: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VGSH: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VMBS: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VTEB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VTES: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VTIP: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VUSB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VWOB: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - ZROZ: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
+  - SCHP: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHQ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHR: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHZ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SGOV: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-04
+  - SHM: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SHV: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SHY: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SHYG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SJNK: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPAB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPIB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPLB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPSB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPTI: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPTL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SPTS: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SRLN: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - STIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - SUB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TFI: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TFLO: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TIPX: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TLH: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TLT: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TLTW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - TOTL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - USHY: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - USIG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
+  - VBIL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VCIT: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - VCLT: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VCSH: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - VGIT: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VGLT: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VGSH: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - VMBS: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - VTEB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VTES: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VTIP: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - VUSB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - VWOB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - ZROZ: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
 
 ===== daily — OK =====
 
-Coverage: 96/124 (77.4%)
+Coverage: 93/124 (75.0%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -147,8 +147,23 @@ Coverage: 96/124 (77.4%)
     - TBT: no adapter built yet
     - UBT: no adapter built yet
   SSGA             21/21 (100%)
-  Schwab           6/7 (86%)
-    - SCHO: could not locate NAV/as-of-date on page
+  Schwab           3/7 (43%)
+    - SCHJ: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schj", waiting until "load"
+
+    - SCHP: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schp", waiting until "load"
+
+    - SCHQ: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schq", waiting until "load"
+
+    - SCHR: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schr", waiting until "load"
+
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
@@ -209,12 +224,195 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
+ERROR bondflows.sources.base: Schwab: SCHR failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
+    page.goto(url, timeout=30000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        )
+        ^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        url=url, timeout=timeout, wait_until=wait_until, referer=referer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
+    await self._channel.goto(
+    ...<4 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schr", waiting until "load"
+
+ERROR bondflows.sources.base: Schwab: SCHQ failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
+    page.goto(url, timeout=30000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        )
+        ^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        url=url, timeout=timeout, wait_until=wait_until, referer=referer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
+    await self._channel.goto(
+    ...<4 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schq", waiting until "load"
+
+ERROR bondflows.sources.base: Schwab: SCHP failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
+    page.goto(url, timeout=30000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        )
+        ^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        url=url, timeout=timeout, wait_until=wait_until, referer=referer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
+    await self._channel.goto(
+    ...<4 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schp", waiting until "load"
+
+ERROR bondflows.sources.base: Schwab: SCHJ failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
+    page.goto(url, timeout=30000)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        )
+        ^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        url=url, timeout=timeout, wait_until=wait_until, referer=referer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
+    await self._channel.goto(
+    ...<4 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
+    raise e from None
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.schwabassetmanagement.com/products/schj", waiting until "load"
 
 ===== ssga_history — OK =====
 History since 2026-11-24: 0 rows inserted, 147 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 5875 fund_flows rows.
+Wrote 5876 fund_flows rows.
 
 ===== compute_analytics — OK =====
 Wrote 2013 flow_aggregates rows.
@@ -240,4 +438,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   b83b0c6..e4b9853  master -> master
+   e4b9853..5fa1796  master -> master
