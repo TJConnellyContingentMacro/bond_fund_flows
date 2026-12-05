@@ -1,8 +1,8 @@
-bondflows pipeline run — 2026-12-04T23:09:49.030552+00:00
+bondflows pipeline run — 2026-12-05T19:11:53.265623+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 6225/8097 business-days (76.9%)
+Historical coverage: 6228/8097 business-days (76.9%)
   - AGG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-04
   - ANGL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - BIL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
@@ -58,7 +58,7 @@ Historical coverage: 6225/8097 business-days (76.9%)
   - QLTA: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-04
   - SCHI: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - SCHJ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - SCHO: 47 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+42 more)
+  - SCHO: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
   - SCHP: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - SCHQ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - SCHR: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
@@ -94,21 +94,21 @@ Historical coverage: 6225/8097 business-days (76.9%)
   - VBIL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VCIT: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - VCLT: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - VCSH: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - VCSH: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VGIT: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VGLT: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VGSH: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - VMBS: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - VTEB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VTES: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - VTIP: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - VTIP: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VUSB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - VWOB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - ZROZ: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
 
 ===== daily — OK =====
 
-Coverage: 93/124 (75.0%)
+Coverage: 97/124 (78.2%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -147,23 +147,7 @@ Coverage: 93/124 (75.0%)
     - TBT: no adapter built yet
     - UBT: no adapter built yet
   SSGA             21/21 (100%)
-  Schwab           3/7 (43%)
-    - SCHJ: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schj", waiting until "load"
-
-    - SCHP: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schp", waiting until "load"
-
-    - SCHQ: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schq", waiting until "load"
-
-    - SCHR: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schr", waiting until "load"
-
+  Schwab           7/7 (100%)
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
@@ -224,198 +208,15 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
-ERROR bondflows.sources.base: Schwab: SCHR failed
-Traceback (most recent call last):
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
-    result = self.fetch_one(ticker, identifiers.get(ticker))
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
-    page.goto(url, timeout=30000)
-    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
-    self._sync(
-    ~~~~~~~~~~^
-        self._impl_obj.goto(
-        ^^^^^^^^^^^^^^^^^^^^
-    ...<4 lines>...
-        )
-        ^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
-    return task.result()
-           ~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
-    return await self._main_frame.goto(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-        url=url, timeout=timeout, wait_until=wait_until, referer=referer
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
-    await self._channel.goto(
-    ...<4 lines>...
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
-    return mapper(await awaitable)
-                  ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
-    raise e from None
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
-    result = await zone.run_async(lambda: awaitable)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schr", waiting until "load"
-
-ERROR bondflows.sources.base: Schwab: SCHQ failed
-Traceback (most recent call last):
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
-    result = self.fetch_one(ticker, identifiers.get(ticker))
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
-    page.goto(url, timeout=30000)
-    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
-    self._sync(
-    ~~~~~~~~~~^
-        self._impl_obj.goto(
-        ^^^^^^^^^^^^^^^^^^^^
-    ...<4 lines>...
-        )
-        ^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
-    return task.result()
-           ~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
-    return await self._main_frame.goto(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-        url=url, timeout=timeout, wait_until=wait_until, referer=referer
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
-    await self._channel.goto(
-    ...<4 lines>...
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
-    return mapper(await awaitable)
-                  ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
-    raise e from None
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
-    result = await zone.run_async(lambda: awaitable)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schq", waiting until "load"
-
-ERROR bondflows.sources.base: Schwab: SCHP failed
-Traceback (most recent call last):
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
-    result = self.fetch_one(ticker, identifiers.get(ticker))
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
-    page.goto(url, timeout=30000)
-    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
-    self._sync(
-    ~~~~~~~~~~^
-        self._impl_obj.goto(
-        ^^^^^^^^^^^^^^^^^^^^
-    ...<4 lines>...
-        )
-        ^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
-    return task.result()
-           ~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
-    return await self._main_frame.goto(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-        url=url, timeout=timeout, wait_until=wait_until, referer=referer
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
-    await self._channel.goto(
-    ...<4 lines>...
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
-    return mapper(await awaitable)
-                  ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
-    raise e from None
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
-    result = await zone.run_async(lambda: awaitable)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schp", waiting until "load"
-
-ERROR bondflows.sources.base: Schwab: SCHJ failed
-Traceback (most recent call last):
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
-    result = self.fetch_one(ticker, identifiers.get(ticker))
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/schwab.py", line 49, in fetch_one
-    page.goto(url, timeout=30000)
-    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 18561, in goto
-    self._sync(
-    ~~~~~~~~~~^
-        self._impl_obj.goto(
-        ^^^^^^^^^^^^^^^^^^^^
-    ...<4 lines>...
-        )
-        ^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
-    return task.result()
-           ~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/page.py", line 600, in goto
-    return await self._main_frame.goto(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-        url=url, timeout=timeout, wait_until=wait_until, referer=referer
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/frame.py", line 217, in goto
-    await self._channel.goto(
-    ...<4 lines>...
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
-    return mapper(await awaitable)
-                  ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
-    raise e from None
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
-    result = await zone.run_async(lambda: awaitable)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
-Call log:
-  - navigating to "https://www.schwabassetmanagement.com/products/schj", waiting until "load"
 
 ===== ssga_history — OK =====
-History since 2026-11-24: 0 rows inserted, 147 existing rows updated, 21/21 funds loaded.
+History since 2026-11-25: 0 rows inserted, 126 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 5876 fund_flows rows.
+Wrote 5930 fund_flows rows.
 
 ===== compute_analytics — OK =====
-Wrote 2013 flow_aggregates rows.
+Wrote 2035 flow_aggregates rows.
 
 ===== fetch_overlay_holdings — OK =====
 Wrote 3/3 overlay_holdings rows.
@@ -424,7 +225,7 @@ Wrote 3/3 overlay_holdings rows.
 Wrote 6/6 mbs_weights rows.
 
 ===== compute_mbs_flows — OK =====
-Wrote 293 mbs_implied_flows rows.
+Wrote 297 mbs_implied_flows rows.
 
 ===== fetch_ici_weekly — OK =====
 Wrote 4 ici_weekly_flows rows.
@@ -438,4 +239,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   e4b9853..5fa1796  master -> master
+   5fa1796..144bfaa  master -> master
