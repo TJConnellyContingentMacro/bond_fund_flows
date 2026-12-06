@@ -126,7 +126,77 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-07-27",
         "starting_aum_asof_max": "2026-07-27",
-        "flow_bps_of_starting_aum": 10.184311497599372
+        "flow_bps_of_starting_aum": 10.184311497599372,
+        "session_coverage": {
+          "status": "partial",
+          "expected_flow_dates": [
+            "2026-07-27",
+            "2026-07-28",
+            "2026-07-29",
+            "2026-07-30",
+            "2026-07-31"
+          ],
+          "expected_starting_close": "2026-07-24",
+          "full_session_n_funds": 0,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [
+            "AGG",
+            "BIL",
+            "EBND",
+            "EMB",
+            "FALN",
+            "GNMA",
+            "GOVT",
+            "GOVZ",
+            "HYG",
+            "HYMB",
+            "IAGG",
+            "ICSH",
+            "IEF",
+            "IEI",
+            "IGIB",
+            "IGLB",
+            "IGSB",
+            "IUSB",
+            "JNK",
+            "LQD",
+            "MBB",
+            "MUB",
+            "NEAR",
+            "QLTA",
+            "SGOV",
+            "SHM",
+            "SHV",
+            "SHY",
+            "SHYG",
+            "SJNK",
+            "SPAB",
+            "SPIB",
+            "SPIP",
+            "SPLB",
+            "SPMB",
+            "SPSB",
+            "SPTI",
+            "SPTL",
+            "SPTS",
+            "SRLN",
+            "STIP",
+            "SUB",
+            "TFI",
+            "TFLO",
+            "TIP",
+            "TIPX",
+            "TLH",
+            "TLT",
+            "TOTL",
+            "USHY",
+            "USIG"
+          ],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-08-03",
@@ -143,7 +213,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-07-31",
         "starting_aum_asof_max": "2026-07-31",
-        "flow_bps_of_starting_aum": 48.843936416149624
+        "flow_bps_of_starting_aum": 48.843936416149624,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-08-03",
+            "2026-08-04",
+            "2026-08-05",
+            "2026-08-06",
+            "2026-08-07"
+          ],
+          "expected_starting_close": "2026-07-31",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-08-10",
@@ -160,7 +248,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-08-07",
         "starting_aum_asof_max": "2026-08-07",
-        "flow_bps_of_starting_aum": 41.978423784841716
+        "flow_bps_of_starting_aum": 41.978423784841716,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-08-10",
+            "2026-08-11",
+            "2026-08-12",
+            "2026-08-13",
+            "2026-08-14"
+          ],
+          "expected_starting_close": "2026-08-07",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-08-17",
@@ -177,7 +283,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-08-14",
         "starting_aum_asof_max": "2026-08-14",
-        "flow_bps_of_starting_aum": 38.963038566520645
+        "flow_bps_of_starting_aum": 38.963038566520645,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-08-17",
+            "2026-08-18",
+            "2026-08-19",
+            "2026-08-20",
+            "2026-08-21"
+          ],
+          "expected_starting_close": "2026-08-14",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-08-24",
@@ -194,7 +318,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-08-21",
         "starting_aum_asof_max": "2026-08-21",
-        "flow_bps_of_starting_aum": -3.088795723925629
+        "flow_bps_of_starting_aum": -3.088795723925629,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-08-24",
+            "2026-08-25",
+            "2026-08-26",
+            "2026-08-27",
+            "2026-08-28"
+          ],
+          "expected_starting_close": "2026-08-21",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-08-31",
@@ -211,7 +353,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-08-28",
         "starting_aum_asof_max": "2026-08-28",
-        "flow_bps_of_starting_aum": 26.4157223462862
+        "flow_bps_of_starting_aum": 26.4157223462862,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-08-31",
+            "2026-09-01",
+            "2026-09-02",
+            "2026-09-03",
+            "2026-09-04"
+          ],
+          "expected_starting_close": "2026-08-28",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-09-07",
@@ -228,7 +388,24 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-09-04",
         "starting_aum_asof_max": "2026-09-04",
-        "flow_bps_of_starting_aum": 13.93560858885821
+        "flow_bps_of_starting_aum": 13.93560858885821,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-09-08",
+            "2026-09-09",
+            "2026-09-10",
+            "2026-09-11"
+          ],
+          "expected_starting_close": "2026-09-04",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-09-14",
@@ -245,7 +422,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-09-11",
         "starting_aum_asof_max": "2026-09-11",
-        "flow_bps_of_starting_aum": 36.81366584055059
+        "flow_bps_of_starting_aum": 36.81366584055059,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-09-14",
+            "2026-09-15",
+            "2026-09-16",
+            "2026-09-17",
+            "2026-09-18"
+          ],
+          "expected_starting_close": "2026-09-11",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-09-21",
@@ -262,7 +457,46 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-09-18",
         "starting_aum_asof_max": "2026-09-18",
-        "flow_bps_of_starting_aum": 47.360573259703244
+        "flow_bps_of_starting_aum": 47.360573259703244,
+        "session_coverage": {
+          "status": "partial",
+          "expected_flow_dates": [
+            "2026-09-21",
+            "2026-09-22",
+            "2026-09-23",
+            "2026-09-24",
+            "2026-09-25"
+          ],
+          "expected_starting_close": "2026-09-18",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": [
+            "ANGL",
+            "BOND",
+            "CLOI",
+            "EMLC",
+            "HYD",
+            "JCPB",
+            "JMUB",
+            "JPST",
+            "LTPZ",
+            "MINT",
+            "MUNI",
+            "PYLD",
+            "SCHI",
+            "SCHJ",
+            "SCHO",
+            "SCHP",
+            "SCHQ",
+            "SCHR",
+            "SCHZ",
+            "ZROZ"
+          ]
+        }
       },
       {
         "week_start": "2026-09-28",
@@ -279,7 +513,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-09-25",
         "starting_aum_asof_max": "2026-09-25",
-        "flow_bps_of_starting_aum": 163.4868677757866
+        "flow_bps_of_starting_aum": 163.4868677757866,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-09-28",
+            "2026-09-29",
+            "2026-09-30",
+            "2026-10-01",
+            "2026-10-02"
+          ],
+          "expected_starting_close": "2026-09-25",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-10-05",
@@ -296,7 +548,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-10-02",
         "starting_aum_asof_max": "2026-10-02",
-        "flow_bps_of_starting_aum": 81.84631849800171
+        "flow_bps_of_starting_aum": 81.84631849800171,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-10-05",
+            "2026-10-06",
+            "2026-10-07",
+            "2026-10-08",
+            "2026-10-09"
+          ],
+          "expected_starting_close": "2026-10-02",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-10-12",
@@ -313,7 +583,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-10-09",
         "starting_aum_asof_max": "2026-10-09",
-        "flow_bps_of_starting_aum": 4.658074633856913
+        "flow_bps_of_starting_aum": 4.658074633856913,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-10-12",
+            "2026-10-13",
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16"
+          ],
+          "expected_starting_close": "2026-10-09",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-10-19",
@@ -330,7 +618,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-10-16",
         "starting_aum_asof_max": "2026-10-16",
-        "flow_bps_of_starting_aum": 67.11055287945993
+        "flow_bps_of_starting_aum": 67.11055287945993,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-10-19",
+            "2026-10-20",
+            "2026-10-21",
+            "2026-10-22",
+            "2026-10-23"
+          ],
+          "expected_starting_close": "2026-10-16",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-10-26",
@@ -347,7 +653,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-10-23",
         "starting_aum_asof_max": "2026-10-23",
-        "flow_bps_of_starting_aum": 22.184683469730548
+        "flow_bps_of_starting_aum": 22.184683469730548,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-10-26",
+            "2026-10-27",
+            "2026-10-28",
+            "2026-10-29",
+            "2026-10-30"
+          ],
+          "expected_starting_close": "2026-10-23",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-11-02",
@@ -364,7 +688,25 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-10-30",
         "starting_aum_asof_max": "2026-10-30",
-        "flow_bps_of_starting_aum": 53.14780905664097
+        "flow_bps_of_starting_aum": 53.14780905664097,
+        "session_coverage": {
+          "status": "full_included_panel",
+          "expected_flow_dates": [
+            "2026-11-02",
+            "2026-11-03",
+            "2026-11-04",
+            "2026-11-05",
+            "2026-11-06"
+          ],
+          "expected_starting_close": "2026-10-30",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-11-09",
@@ -383,7 +725,74 @@
         ],
         "starting_aum_asof_min": "2026-11-06",
         "starting_aum_asof_max": "2026-11-12",
-        "flow_bps_of_starting_aum": null
+        "flow_bps_of_starting_aum": null,
+        "session_coverage": {
+          "status": "partial",
+          "expected_flow_dates": [
+            "2026-11-09",
+            "2026-11-10",
+            "2026-11-11",
+            "2026-11-12",
+            "2026-11-13"
+          ],
+          "expected_starting_close": "2026-11-06",
+          "full_session_n_funds": 51,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [
+            "ANGL",
+            "BKLN",
+            "BOND",
+            "CLOI",
+            "EMLC",
+            "GSY",
+            "HYD",
+            "ICLO",
+            "JMUB",
+            "LTPZ",
+            "MINT",
+            "MUNI",
+            "PCY",
+            "PYLD",
+            "PZA",
+            "SCHI",
+            "SCHJ",
+            "SCHP",
+            "SCHQ",
+            "SCHR",
+            "SCHZ",
+            "ZROZ"
+          ],
+          "internal_gap_tickers": [],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": [
+            "ANGL",
+            "BKLN",
+            "BOND",
+            "CLOI",
+            "EMLC",
+            "GSY",
+            "HYD",
+            "ICLO",
+            "JCPB",
+            "JMUB",
+            "JPST",
+            "LTPZ",
+            "MINT",
+            "MUNI",
+            "PCY",
+            "PYLD",
+            "PZA",
+            "SCHI",
+            "SCHJ",
+            "SCHO",
+            "SCHP",
+            "SCHQ",
+            "SCHR",
+            "SCHZ",
+            "ZROZ"
+          ]
+        }
       },
       {
         "week_start": "2026-11-16",
@@ -400,7 +809,27 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-11-13",
         "starting_aum_asof_max": "2026-11-13",
-        "flow_bps_of_starting_aum": 23.74173977219403
+        "flow_bps_of_starting_aum": 23.74173977219403,
+        "session_coverage": {
+          "status": "partial",
+          "expected_flow_dates": [
+            "2026-11-16",
+            "2026-11-17",
+            "2026-11-18",
+            "2026-11-19",
+            "2026-11-20"
+          ],
+          "expected_starting_close": "2026-11-13",
+          "full_session_n_funds": 70,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [
+            "SCHO"
+          ],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-11-23",
@@ -417,7 +846,33 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-11-20",
         "starting_aum_asof_max": "2026-11-20",
-        "flow_bps_of_starting_aum": 73.42195618917364
+        "flow_bps_of_starting_aum": 73.42195618917364,
+        "session_coverage": {
+          "status": "partial",
+          "expected_flow_dates": [
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-27"
+          ],
+          "expected_starting_close": "2026-11-20",
+          "full_session_n_funds": 64,
+          "ending_lag_tickers": [],
+          "late_start_tickers": [],
+          "internal_gap_tickers": [
+            "SCHO"
+          ],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [
+            "BOND",
+            "LTPZ",
+            "MINT",
+            "MUNI",
+            "PYLD",
+            "ZROZ"
+          ],
+          "excluded_catchup_tickers": []
+        }
       },
       {
         "week_start": "2026-11-30",
@@ -434,7 +889,60 @@
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-11-27",
         "starting_aum_asof_max": "2026-12-03",
-        "flow_bps_of_starting_aum": 11.671968755216623
+        "flow_bps_of_starting_aum": 11.671968755216623,
+        "session_coverage": {
+          "status": "partial",
+          "expected_flow_dates": [
+            "2026-11-30",
+            "2026-12-01",
+            "2026-12-02",
+            "2026-12-03",
+            "2026-12-04"
+          ],
+          "expected_starting_close": "2026-11-27",
+          "full_session_n_funds": 43,
+          "ending_lag_tickers": [
+            "BIL",
+            "BOND",
+            "EBND",
+            "HYMB",
+            "JNK",
+            "LTPZ",
+            "MINT",
+            "MUNI",
+            "PYLD",
+            "SHM",
+            "SJNK",
+            "SPAB",
+            "SPIB",
+            "SPIP",
+            "SPLB",
+            "SPMB",
+            "SPSB",
+            "SPTI",
+            "SPTL",
+            "SPTS",
+            "SRLN",
+            "TFI",
+            "TIPX",
+            "TOTL",
+            "ZROZ"
+          ],
+          "late_start_tickers": [
+            "SCHO"
+          ],
+          "internal_gap_tickers": [
+            "AGG",
+            "SGOV"
+          ],
+          "nonstandard_baseline_tickers": [],
+          "off_session_tickers": [],
+          "excluded_catchup_tickers": [
+            "SCHO",
+            "VTEB",
+            "VUSB"
+          ]
+        }
       }
     ],
     "latest_week": {
@@ -1333,6 +1841,59 @@
         "ticker": "TLT",
         "flow_usd": 1137269456.1,
         "total_ex_largest": 294574839.79
+      },
+      "session_coverage": {
+        "status": "partial",
+        "expected_flow_dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04"
+        ],
+        "expected_starting_close": "2026-11-27",
+        "full_session_n_funds": 43,
+        "ending_lag_tickers": [
+          "BIL",
+          "BOND",
+          "EBND",
+          "HYMB",
+          "JNK",
+          "LTPZ",
+          "MINT",
+          "MUNI",
+          "PYLD",
+          "SHM",
+          "SJNK",
+          "SPAB",
+          "SPIB",
+          "SPIP",
+          "SPLB",
+          "SPMB",
+          "SPSB",
+          "SPTI",
+          "SPTL",
+          "SPTS",
+          "SRLN",
+          "TFI",
+          "TIPX",
+          "TOTL",
+          "ZROZ"
+        ],
+        "late_start_tickers": [
+          "SCHO"
+        ],
+        "internal_gap_tickers": [
+          "AGG",
+          "SGOV"
+        ],
+        "nonstandard_baseline_tickers": [],
+        "off_session_tickers": [],
+        "excluded_catchup_tickers": [
+          "SCHO",
+          "VTEB",
+          "VUSB"
+        ]
       }
     },
     "sleeves_recent": {
@@ -1447,6 +2008,19 @@
         "flag": "imputed",
         "issuer": "Vanguard",
         "sleeve": "muni"
+      },
+      {
+        "ticker": "SCHO",
+        "prior_date": "2026-11-27",
+        "flow_date": "2026-12-03",
+        "flow_usd": 33362000.0,
+        "organic_growth_rate": 0.002204,
+        "dv01_usd_per_bp": 6005.16,
+        "spread_dv01_usd_per_bp": null,
+        "spread_dv01_is_proxied": null,
+        "flag": "imputed",
+        "issuer": "Schwab",
+        "sleeve": "ust_short"
       }
     ],
     "large_ogr": [],

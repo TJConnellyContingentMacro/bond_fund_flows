@@ -70,6 +70,11 @@ def test_browser_script_renders_aum_and_matched_ici_windows():
                   starting_aum_asof_min="2026-11-27", starting_aum_asof_max="2026-11-27",
                   flow_bps_of_starting_aum=-19.06)
     snapshot["flows"]["weekly"][-2].update(starting_aum_usd=1200000000000, n_funds_with_starting_aum=1)
+    lw = snapshot["flows"]["latest_week"]
+    for f in lw["by_fund"]:
+        f["to_date"] = lw["week_end"]  # Friday endpoints alone must not earn a green chip.
+    lw["session_coverage"] = {"status": "partial", "full_session_n_funds": 43,
+                              "expected_flow_dates": ["Mon", "Tue", "Wed", "Thu", "Fri"]}
     snapshot["ici_comparison"] = [
         {"week_start": "2026-11-19", "week_end": "2026-11-24", "panel_n_funds": 70,
          "panel_total": 3000000000, "panel_ex_bills": 1200000000, "ici_etf_bond": 11430000000,
@@ -101,6 +106,8 @@ def test_browser_script_renders_aum_and_matched_ici_windows():
         + f"document.getElementById('commentary-data').textContent = {json.dumps(scripts[1])};\n"
         + scripts[2]
         + r"""
+        assert.match(fixtures['week-chip'].textContent, /partial observations/);
+        assert.match(fixtures['week-sub'].textContent, /43 of .* have all 5/);
         assert.match(fixtures['week-tiles'].textContent, /Starting ETF assets.*\$1\.212T/);
         assert.match(fixtures['weekly-aum'].textContent, /Starting AUM.*2026-11-27.*-19.1 bp/);
         assert.match(fixtures['weekly-aum'].textContent, /Incomplete/);

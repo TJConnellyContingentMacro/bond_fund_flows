@@ -26,6 +26,7 @@ from bondflows import db  # noqa: E402
 from bondflows.analytics import _build_ticker_cuts  # noqa: E402
 from bondflows.universe import load_universe  # noqa: E402
 from weekly_ici_comparison import build_ici_comparison  # noqa: E402
+from weekly_session_coverage import weekly_session_coverage  # noqa: E402
 
 HEADLINE_CUTS = ("total", "ex_bills", "ex_bills_ex_muni", "credit", "rates", "mixed_other")
 # Longest ordinary gap between trading days: a weekend plus a Monday or Friday holiday.
@@ -115,6 +116,7 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> tuple[dict, list[dict]
 
     panel: list[dict] = []
     latest_by_ticker: dict[str, dict] = {}
+    excluded_by_week: dict[date, list[dict]] = {}
     for values in rows:
         r = dict(zip(cols, values))
         fund = in_core.get(r["ticker"])
@@ -122,9 +124,11 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> tuple[dict, list[dict]
             continue
         r["issuer"], r["sleeve"] = fund.issuer, fund.sleeve
         r["in_panel"] = r["prior_date"] is not None and (r["flow_date"] - r["prior_date"]).days <= PANEL_MAX_GAP_DAYS
+        r["week_start"] = r["flow_date"] - timedelta(days=r["flow_date"].weekday())
         if r["in_panel"]:
-            r["week_start"] = r["flow_date"] - timedelta(days=r["flow_date"].weekday())
             panel.append(r)
+        else:
+            excluded_by_week.setdefault(r["week_start"], []).append(r)
         latest_by_ticker[r["ticker"]] = r
 
     week_starts = sorted({r["week_start"] for r in panel})
@@ -135,6 +139,9 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> tuple[dict, list[dict]
         for cut in HEADLINE_CUTS:
             entry[cut] = _sum((r for r in week_rows if cut in cuts_by_ticker.get(r["ticker"], ())), "flow_usd")
         entry.update(_starting_aum(week_rows, entry["total"]))
+        entry["session_coverage"] = weekly_session_coverage(
+            week_rows, excluded_by_week.get(ws, []), ws, entry["week_end"]
+        )
         weekly.append(entry)
 
     latest_week = None
@@ -173,6 +180,7 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> tuple[dict, list[dict]
             "week_start": ws,
             "week_end": ws + timedelta(days=4),
             "headline": headline,
+            "session_coverage": weekly[-1]["session_coverage"],
             **_starting_aum(lw, total),
             "by_fund": by_fund,
             "last_date_by_issuer": {
@@ -196,11 +204,16 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> tuple[dict, list[dict]
         key=lambda t: t["flow_usd"], reverse=True,
     )
 
-    catch_up = sorted(
-        (r for r in latest_by_ticker.values() if not r["in_panel"]),
-        key=lambda r: abs(r["flow_usd"]), reverse=True,
-    )
     latest_ws = week_starts[-1] if week_starts else None
+    catch_up_rows = {
+        (r["ticker"], r["flow_date"]): r
+        for r in latest_by_ticker.values() if not r["in_panel"]
+    }
+    # Preserve current-week excluded intervals even when the same ticker later
+    # posts an eligible interval. An exclusion is not a zero flow.
+    for r in excluded_by_week.get(latest_ws, []):
+        catch_up_rows[(r["ticker"], r["flow_date"])] = r
+    catch_up = sorted(catch_up_rows.values(), key=lambda r: abs(r["flow_usd"]), reverse=True)
     large_ogr = [
         r for r in panel + catch_up
         if r["organic_growth_rate"] is not None and abs(r["organic_growth_rate"]) > OGR_ALERT_THRESHOLD

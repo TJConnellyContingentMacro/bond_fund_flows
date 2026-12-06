@@ -127,7 +127,8 @@ def test_weekly_view_separates_catch_ups_and_sums_each_week(tmp_path, monkeypatc
     assert headline["total"]["prior_week_flow_usd"] == Decimal("20")
     bbb = next(f for f in lw["by_fund"] if f["ticker"] == "BBB")
     assert (bbb["flow_usd"], bbb["days"]) == (Decimal("-12"), 2)
-    assert [c["ticker"] for c in flows["catch_up"]] == ["CCC"]
+    assert [c["ticker"] for c in flows["catch_up"]] == ["CCC", "AAA"]
+    assert lw["session_coverage"]["excluded_catchup_tickers"] == ["AAA", "CCC"]
 
     reasons = {m["reason"]: m["tickers"] for m in flows["missing"]}
     assert reasons["no shares outstanding published on two dates yet"] == ["DDD"]

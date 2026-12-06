@@ -205,7 +205,7 @@
     <div class="section-head">
       <div>
         <div class="section-title">Not yet in the weekly series</div>
-        <div class="section-sub">These issuers publish no daily history, so their funds entered the pipeline with a single multi-day catch-up flow. They join the weekly series as daily observations accumulate.</div>
+        <div class="section-sub">These excluded intervals are not zero flows. A fund can have a catch-up interval and a later eligible interval in the same week.</div>
       </div>
     </div>
     <div class="card table-wrap" id="catch-up"></div>
@@ -381,10 +381,18 @@
     }
     document.getElementById('week-title').textContent = 'Week of ' + day(LW.week_start);
     var lags = Object.keys(LW.last_date_by_issuer).sort().map(function(k){ return k + ' through ' + day(LW.last_date_by_issuer[k]); });
-    document.getElementById('week-sub').textContent = LW.by_fund.length + ' contributing funds (' + lags.join(', ') + ').';
-    var ends = Object.keys(LW.last_date_by_issuer).map(function(k){ return LW.last_date_by_issuer[k]; });
-    var partial = LW.by_fund.some(function(f){ return f.to_date < LW.week_end; });
-    document.getElementById('week-chip').append(partial ? chip('warn', 'partial observations') : chip('ok', 'all contributors through Friday'));
+    var coverage = LW.session_coverage || {};
+    var summary = LW.by_fund.length + ' contributing funds (' + lags.join(', ') + ').';
+    if (coverage.full_session_n_funds != null){
+      summary += ' ' + coverage.full_session_n_funds + ' of ' + LW.by_fund.length +
+        ' have all ' + coverage.expected_flow_dates.length + ' scheduled flow observations.';
+    }
+    document.getElementById('week-sub').textContent = summary;
+    var oldEndpointLag = !LW.session_coverage && LW.by_fund.some(function(f){ return f.to_date < LW.week_end; });
+    var full = coverage.status === 'full_included_panel';
+    var label = full ? 'included panel fully observed' :
+      (coverage.status === 'partial' || oldEndpointLag ? 'partial observations' : 'coverage unverified');
+    document.getElementById('week-chip').append(chip(full ? 'ok' : 'warn', label));
     var tiles = el('div', {'class':'tiles'});
     LW.headline.forEach(function(t){
       tiles.append(el('div', {'class':'tile'},

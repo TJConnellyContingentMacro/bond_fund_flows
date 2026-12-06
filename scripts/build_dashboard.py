@@ -41,13 +41,34 @@ def snapshot_commentary(snapshot: dict) -> dict | None:
         return f"{value / 1e9:+.2f}B"
 
     observations = [f["to_date"] for f in funds]
-    status = "partial" if min(observations) < week["week_end"] else "reported"
+    session = week.get("session_coverage") or {}
+    status = "partial" if session.get("status") == "partial" or (not session and min(observations) < week["week_end"]) else (
+        "fully observed included-panel" if session.get("status") == "full_included_panel"
+        else "coverage-unverified"
+    )
     paragraphs = [
         f"For the {status} week ending {week['week_end']}, {len(funds)} funds reported "
         f"net flows of USD {amount(total)}. Rates contributed {amount(week['rates'])}, "
         f"credit {amount(week['credit'])} and mixed funds {amount(week['mixed_other'])}. "
         f"The latest flow observation is dated {max(observations)}.",
     ]
+    if session.get("full_session_n_funds") is not None:
+        labels = (
+            ("ending_lag_tickers", "ended before the last scheduled session"),
+            ("late_start_tickers", "started after the prior-week close"),
+            ("internal_gap_tickers", "missed an internal session"),
+            ("nonstandard_baseline_tickers", "started before the prior-week close"),
+            ("off_session_tickers", "used a non-trading date in an observation pair"),
+        )
+        notes = [f"{len(session[key])} {label}" for key, label in labels if session.get(key)]
+        line = (f"{session['full_session_n_funds']} of {len(funds)} included funds have "
+                f"all {len(session['expected_flow_dates'])} scheduled NYSE flow observations.")
+        if notes:
+            line += " Incomplete observations: " + "; ".join(notes) + " (counts can overlap)."
+        paragraphs.append(line)
+    if session.get("excluded_catchup_tickers"):
+        paragraphs.append(f"Excluded catch-up intervals for "
+                          f"{len(session['excluded_catchup_tickers'])} fund(s) from the weekly flow totals.")
     largest = max(funds, key=lambda f: abs(f["flow_usd"]))
     value = largest["flow_usd"]
     paragraphs.append(f"{largest['ticker']} contributed USD {amount(value)}. "
