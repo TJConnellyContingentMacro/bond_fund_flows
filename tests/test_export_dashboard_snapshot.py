@@ -64,6 +64,40 @@ def test_flows_not_available_when_fund_flows_empty(tmp_path, monkeypatch):
     assert snapshot["flows"]["available"] is False
     assert snapshot["flows"]["weekly"] == []
     assert snapshot["flows"]["latest_week"] is None
+    assert snapshot["flows"]["implied_mbs_by_date"] == []
+
+
+def test_implied_mbs_subtotals_keep_flow_dates_separate(tmp_path, monkeypatch):
+    con = db.connect(tmp_path / "db.duckdb")
+    monkeypatch.setattr("export_dashboard_snapshot.load_universe", lambda: [])
+    records = [
+        ("MBB", "2026-12-04", 40000000),  # Not the latest row for MBB.
+        ("MBB", "2026-12-07", Decimal("-25901913.61")),
+        ("IUSB", "2026-12-07", Decimal("9479017.89")),
+        ("AGG", "2026-12-07", 0),
+        ("GNMA", "2026-12-07", 0),
+        ("SPAB", "2026-12-04", Decimal("8707595.34")),
+        ("SPMB", "2026-12-04", 0),
+        ("MISSING", "2026-12-07", None),  # Missing is not a zero or a contributor.
+    ]
+    for ticker in {r[0] for r in records}:
+        con.execute("INSERT INTO mbs_weights VALUES (?, '2026-12-03', 100, 'test')", [ticker])
+    for ticker, day, value in records:
+        con.execute("INSERT INTO fund_flows (ticker, flow_date, flow_usd, flag) VALUES (?, ?, ?, 'clean')",
+                    [ticker, day, value])
+    con.executemany("INSERT INTO mbs_implied_flows VALUES (?, ?, ?)", records)
+
+    flows = build_snapshot(con)["flows"]
+    con.close()
+
+    assert len(flows["implied_mbs"]) == 7
+    assert flows["implied_mbs_by_date"] == [
+        {"flow_date": date(2026, 12, 7), "n_funds": 4,
+         "implied_mbs_flow_usd": Decimal("-16422895.72")},
+        {"flow_date": date(2026, 12, 4), "n_funds": 2,
+         "implied_mbs_flow_usd": Decimal("8707595.34")},
+    ]
+    assert flows["implied_mbs_total"] == Decimal("-7715300.38")  # Compatibility only.
 
 
 def _seed_daily(con, ticker: str, asof: str, shares: int | None, nav: str = "100") -> None:

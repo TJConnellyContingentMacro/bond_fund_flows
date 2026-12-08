@@ -57,6 +57,19 @@ def _sum(rows, key) -> Decimal:
     return sum((r[key] or 0 for r in rows), Decimal(0))
 
 
+def _implied_mbs_by_date(rows: list[dict]) -> list[dict]:
+    """Subtotal only the displayed, nonmissing estimates ending on each date."""
+    groups: dict[date, list[dict]] = {}
+    for row in rows:
+        if row["implied_mbs_flow_usd"] is not None:
+            groups.setdefault(row["flow_date"], []).append(row)
+    return [
+        {"flow_date": day, "n_funds": len({r["ticker"] for r in groups[day]}),
+         "implied_mbs_flow_usd": _sum(groups[day], "implied_mbs_flow_usd")}
+        for day in sorted(groups, reverse=True)
+    ]
+
+
 def _starting_aum(rows: list[dict], total_flow: Decimal) -> dict:
     """Use each contributor's prior TNA exactly once, before its first flow.
 
@@ -274,6 +287,8 @@ def _flow_views(con, funds, covered_tickers: set[str]) -> tuple[dict, list[dict]
             for r in large_ogr
         ],
         "implied_mbs": implied_mbs,
+        "implied_mbs_by_date": _implied_mbs_by_date(implied_mbs),
+        # Backward compatibility only: this can combine different flow dates.
         "implied_mbs_total": _sum(implied_mbs, "implied_mbs_flow_usd"),
         "missing": [
             {"issuer": issuer, "reason": reason, "tickers": tickers}

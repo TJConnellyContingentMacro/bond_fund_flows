@@ -3,6 +3,7 @@ from datetime import timedelta
 from decimal import Decimal
 
 from bondflows.analytics import BILL_LIKE_SUBSLEEVES
+from weekly_session_coverage import expected_nyse_sessions
 
 
 def _direction(panel, ici):
@@ -29,8 +30,12 @@ def build_ici_comparison(panel, ici_weekly, funds, *, con):
     for previous, end in zip(dates, dates[1:]):
         if end < earliest:
             continue
+        start = previous + timedelta(days=1)
+        prior_session, sessions = expected_nyse_sessions(start, end)
+        expected_pairs = tuple(zip((previous, *sessions[:-1]), sessions)) if prior_session == previous else ()
         members = {}
         candidate_count = 0
+        complete_sessions = 0
         for ticker, series in by_ticker.items():
             window = sorted((r for r in series if previous < r["flow_date"] <= end),
                             key=lambda r: r["flow_date"])
@@ -46,6 +51,7 @@ def build_ici_comparison(panel, ici_weekly, funds, *, con):
             if any(r["flag"] == "suspect" for r in window):
                 continue
             members[ticker] = sum((r["flow_usd"] for r in window), Decimal(0))
+            complete_sessions += tuple((r["prior_date"], r["flow_date"]) for r in window) == expected_pairs
 
         if not 6 <= (end - previous).days <= 8:
             status = "Missing adjacent ICI reporting period"
@@ -60,8 +66,10 @@ def build_ici_comparison(panel, ici_weekly, funds, *, con):
         notes = [] if status is None else [status]
         if not status and len(members) != candidate_count:
             notes.append(f"{candidate_count - len(members)} of {candidate_count} participating funds lacked a clean, continuous interval")
+        if not status and expected_pairs and complete_sessions < len(members):
+            notes.append(f"{len(members) - complete_sessions} of {len(members)} included funds lacked at least one scheduled session pair")
         output.append({
-            "week_start": previous + timedelta(days=1), "week_end": end,
+            "week_start": start, "week_end": end,
             "panel_total": amount,
             "panel_ex_bills": sum(non_bills.values(), Decimal(0)) if not status and non_bills else None,
             "panel_n_funds": len(members) if not status else 0,

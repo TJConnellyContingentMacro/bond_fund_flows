@@ -55,7 +55,8 @@ def test_commentary_rebuilt_on_revised_fund_rows(tmp_path):
     assert "stale outlook" not in (tmp_path / "index.html").read_text()
 
 
-def test_browser_script_renders_aum_and_matched_ici_windows():
+@pytest.mark.parametrize("exported_mbs_subtotals", [False, True])
+def test_browser_script_renders_aum_matched_ici_and_dated_mbs(exported_mbs_subtotals):
     """Execute the same page script served on Pages with a lightweight DOM."""
     import re
     import shutil
@@ -65,6 +66,23 @@ def test_browser_script_renders_aum_and_matched_ici_windows():
     if not node:
         pytest.skip("Node is required for the dashboard JavaScript smoke test")
     snapshot = json.loads((DASHBOARD_DIR / "snapshot.json").read_text())
+    snapshot["flows"]["implied_mbs"] = [
+        {"ticker": ticker, "flow_date": day, "flow_usd": amount, "mbs_weight_pct": 100,
+         "implied_mbs_flow_usd": amount}
+        for ticker, day, amount in [
+            ("SPAB", "2026-12-04", 8_707_595.34), ("MBB", "2026-12-07", -25_901_913.61),
+            ("IUSB", "2026-12-07", 9_479_017.89), ("SPMB", "2026-12-04", 0),
+            ("AGG", "2026-12-07", 0), ("GNMA", "2026-12-07", 0),
+            ("MISSING", "2026-12-07", None),
+        ]
+    ]
+    snapshot["flows"]["implied_mbs_total"] = -7_715_300.38
+    snapshot["flows"].pop("implied_mbs_by_date", None)
+    if exported_mbs_subtotals:
+        snapshot["flows"]["implied_mbs_by_date"] = [
+            {"flow_date": "2026-12-07", "n_funds": 4, "implied_mbs_flow_usd": -16_422_895.72},
+            {"flow_date": "2026-12-04", "n_funds": 2, "implied_mbs_flow_usd": 8_707_595.34},
+        ]
     latest = snapshot["flows"]["weekly"][-1]
     latest.update(starting_aum_usd=1211653619608.62, n_funds_with_starting_aum=70, n_funds=70,
                   starting_aum_asof_min="2026-11-27", starting_aum_asof_max="2026-11-27",
@@ -114,6 +132,9 @@ def test_browser_script_renders_aum_and_matched_ici_windows():
         assert.match(fixtures['ici-comparison'].textContent, /2026-11-19 to 2026-11-24.*Agree.*Diverge/);
         assert.match(fixtures['ici-comparison'].textContent, /2026-11-25 to 2026-12-02.*Not scored.*Partial observations/);
         assert.match(fixtures['ici-chart'].textContent, /Nov/);
+        const mbs = fixtures['mbs'].textContent;
+        assert.match(mbs, /Latest subtotal \(4 funds\) Dec 7.*\u2212\$16\.4M.*MBB.*Earlier subtotal \(2 funds\) Dec 4.*\+\$8\.7M.*SPAB/);
+        assert.doesNotMatch(mbs, /\$7\.7M/);
         """
     )
     result = subprocess.run([node], input=code, text=True, capture_output=True)

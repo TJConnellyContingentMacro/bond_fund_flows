@@ -524,20 +524,38 @@
     var rows = F.implied_mbs || [];
     if (!rows.length){ empty(box, 'No look-through flows yet: each needs a holdings file dated before the flow.'); return; }
     var tbody = el('tbody');
+    var byDate = new Map();
     rows.forEach(function(r){
-      tbody.append(el('tr', null,
-        el('td', {'class':'num'}, el('b', null, r.ticker)),
-        el('td', {'class':'num muted'}, day(r.flow_date)),
-        el('td', {'class':'num r ' + tone(r.flow_usd)}, usd(r.flow_usd)),
-        el('td', {'class':'num r muted'}, (+r.mbs_weight_pct).toFixed(1) + '%'),
-        el('td', {'class':'num r ' + tone(r.implied_mbs_flow_usd)}, usd(r.implied_mbs_flow_usd))));
+      if (!byDate.has(r.flow_date)) byDate.set(r.flow_date, []);
+      byDate.get(r.flow_date).push(r);
     });
-    tbody.append(el('tr', {'class':'total'}, el('td', null, 'Total'), el('td'), el('td'), el('td'),
-      el('td', {'class':'num r ' + tone(F.implied_mbs_total)}, usd(F.implied_mbs_total))));
+    var subtotals = new Map((F.implied_mbs_by_date || []).map(function(s){ return [s.flow_date, s]; }));
+    var dates = Array.from(byDate.keys()).sort().reverse();
+    dates.forEach(function(date, i){
+      var group = byDate.get(date);
+      var subtotal = subtotals.get(date);
+      if (!subtotal){ // Older snapshots have per-fund rows but no dated subtotals.
+        var observed = group.filter(function(r){ return r.implied_mbs_flow_usd != null; });
+        subtotal = {n_funds: new Set(observed.map(function(r){ return r.ticker; })).size,
+          implied_mbs_flow_usd: observed.length ? observed.reduce(function(total, r){ return total + r.implied_mbs_flow_usd; }, 0) : null};
+      }
+      tbody.append(el('tr', {'class':'total'},
+        el('th', {'scope':'row'}, (i ? 'Earlier subtotal' : 'Latest subtotal') + ' (' + subtotal.n_funds + (subtotal.n_funds === 1 ? ' fund)' : ' funds)')),
+        el('td', {'class':'num'}, day(date)), el('td'), el('td'),
+        el('td', {'class':'num r ' + tone(subtotal.implied_mbs_flow_usd)}, usd(subtotal.implied_mbs_flow_usd))));
+      group.forEach(function(r){
+        tbody.append(el('tr', null,
+          el('td', {'class':'num'}, el('b', null, r.ticker)),
+          el('td', {'class':'num muted'}, day(r.flow_date)),
+          el('td', {'class':'num r ' + tone(r.flow_usd)}, usd(r.flow_usd)),
+          el('td', {'class':'num r muted'}, (+r.mbs_weight_pct).toFixed(1) + '%'),
+          el('td', {'class':'num r ' + tone(r.implied_mbs_flow_usd)}, usd(r.implied_mbs_flow_usd))));
+      });
+    });
     box.append(el('table', null,
-      el('thead', null, el('tr', null, el('th', null, 'Fund'), el('th', null, 'Day'), el('th', {'class':'r'}, 'Flow'), el('th', {'class':'r'}, 'MBS weight'), el('th', {'class':'r'}, 'Implied MBS'))),
+      el('thead', null, el('tr', null, el('th', null, 'Fund'), el('th', null, 'Flow through'), el('th', {'class':'r'}, 'Flow'), el('th', {'class':'r'}, 'MBS weight'), el('th', {'class':'r'}, 'Implied MBS'))),
       tbody));
-    box.append(el('p', {'class':'note', 'style':'margin-top:10px'}, 'iShares and SSGA funds only. Vanguard, PIMCO, JPMorgan and Schwab funds are not looked through.'));
+    box.append(el('p', {'class':'note', 'style':'margin-top:10px'}, 'Latest available estimate per covered iShares or State Street fund. Earlier rows are excluded from the latest subtotal; missing estimates do not count as zero. Flow intervals can span multiple sessions. Earlier holdings weights estimate MBS exposure, not actual MBS trades or market-wide flows.'));
   })();
 
   // Catch-ups

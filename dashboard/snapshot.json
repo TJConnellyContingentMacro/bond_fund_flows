@@ -1861,6 +1861,18 @@
           "VWOB"
         ]
       }
+    ],
+    "implied_mbs_by_date": [
+      {
+        "flow_date": "2026-12-07",
+        "n_funds": 4,
+        "implied_mbs_flow_usd": -16422895.72
+      },
+      {
+        "flow_date": "2026-12-04",
+        "n_funds": 2,
+        "implied_mbs_flow_usd": 8707595.34
+      }
     ]
   },
   "ici_weekly": [
@@ -2121,7 +2133,7 @@
       "panel_total": -4835526704.55,
       "panel_ex_bills": -7061351605.3,
       "panel_n_funds": 51,
-      "ici_etf_bond": 1741000000.0,
+      "ici_etf_bond": 1848000000.0,
       "ici_combined_bond": -5115000000.0,
       "direction_etf": "opposite",
       "direction_combined": "same",
@@ -2137,7 +2149,19 @@
       "ici_combined_bond": -4219000000.0,
       "direction_etf": "same",
       "direction_combined": "opposite",
-      "coverage_note": null
+      "coverage_note": "1 of 71 included funds lacked at least one scheduled session pair"
+    },
+    {
+      "week_start": "2026-11-25",
+      "week_end": "2026-12-02",
+      "panel_total": 4493939579.24,
+      "panel_ex_bills": 3115787931.56,
+      "panel_n_funds": 70,
+      "ici_etf_bond": 8152000000.0,
+      "ici_combined_bond": null,
+      "direction_etf": "same",
+      "direction_combined": null,
+      "coverage_note": "1 of 71 participating funds lacked a clean, continuous interval; 8 of 70 included funds lacked at least one scheduled session pair"
     }
   ],
   "overlay_holdings": [

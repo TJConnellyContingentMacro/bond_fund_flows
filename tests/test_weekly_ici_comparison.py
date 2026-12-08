@@ -39,6 +39,23 @@ def test_holiday_window_alignment_and_scope(tmp_path):
     assert result["panel_n_funds"] == 2
     assert result["direction_etf"] == "same" and result["direction_combined"] == "opposite"
     assert "2 of 4" in result["coverage_note"]
+    assert "2 of 2 included funds lacked at least one scheduled session pair" in result["coverage_note"]
+
+
+def test_eight_day_window_counts_only_trading_sessions_in_coverage(tmp_path):
+    start, end = date(2026, 11, 24), date(2026, 12, 2)
+    days = ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02"]
+    rows = [_row("COMPLETE", a, b, 10) for a, b in zip(days, days[1:])]
+    # Nov. 26 was closed; Nov. 27 was a session, despite the early close.
+    missing = [d for d in days if d != "2026-11-27"]
+    rows += [_row("GAP", a, b, 10) for a, b in zip(missing, missing[1:])]
+    with db.connect(tmp_path / "db") as con:
+        upsert_etf(con, dict(week_ended=end, bond_total=8152), end, "fixture")
+        result, = build_ici_comparison(rows, [dict(week_ended=start, bond_total=5)], [], con=con)
+    assert result["week_start"] == date(2026, 11, 25)
+    assert result["panel_total"] == 90 and result["panel_n_funds"] == 2
+    assert result["ici_combined_bond"] is None and result["direction_etf"] == "same"
+    assert result["coverage_note"] == "1 of 2 included funds lacked at least one scheduled session pair"
 
 
 def test_does_not_compare_partial_panel_period(tmp_path):
