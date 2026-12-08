@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:08:08.252530+00:00",
+  "generated_at": "2026-12-08T22:29:26.387331+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-07",
-    "latest_fund_daily_retrieved_at": "2026-12-08T05:06:54.998452"
+    "latest_fund_daily_retrieved_at": "2026-12-08T22:28:11.108619"
   },
   "flows": {
     "available": true,
@@ -921,19 +921,19 @@
       {
         "week_start": "2026-12-07",
         "week_end": "2026-12-11",
-        "n_funds": 45,
-        "total": 769824029.84,
-        "ex_bills": 111725906.04,
-        "ex_bills_ex_muni": -889134.56,
-        "credit": 467734216.04,
-        "rates": 172054169.5,
-        "mixed_other": 130035644.3,
-        "starting_aum_usd": 994512392478.98,
-        "n_funds_with_starting_aum": 45,
+        "n_funds": 71,
+        "total": 1604195319.32,
+        "ex_bills": 404746886.24,
+        "ex_bills_ex_muni": 209048114.74,
+        "credit": 569603531.14,
+        "rates": 739435367.18,
+        "mixed_other": 295156421.0,
+        "starting_aum_usd": 1221280339989.74,
+        "n_funds_with_starting_aum": 71,
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-12-04",
         "starting_aum_asof_max": "2026-12-04",
-        "flow_bps_of_starting_aum": 7.740718322484564,
+        "flow_bps_of_starting_aum": 13.135356942972463,
         "session_coverage": {
           "status": "partial",
           "expected_flow_dates": [
@@ -948,7 +948,10 @@
           "ending_lag_tickers": [
             "AGG",
             "ANGL",
+            "BIL",
+            "BOND",
             "CLOI",
+            "EBND",
             "EMB",
             "EMLC",
             "FALN",
@@ -957,6 +960,7 @@
             "GOVZ",
             "HYD",
             "HYG",
+            "HYMB",
             "IAGG",
             "ICSH",
             "IEF",
@@ -967,30 +971,52 @@
             "IUSB",
             "JCPB",
             "JMUB",
+            "JNK",
             "JPST",
             "LQD",
+            "LTPZ",
             "MBB",
+            "MINT",
             "MUB",
+            "MUNI",
             "NEAR",
+            "PYLD",
             "QLTA",
             "SCHI",
             "SCHJ",
+            "SCHO",
             "SCHP",
             "SCHQ",
             "SCHR",
             "SCHZ",
             "SGOV",
+            "SHM",
             "SHV",
             "SHY",
             "SHYG",
+            "SJNK",
+            "SPAB",
+            "SPIB",
+            "SPIP",
+            "SPLB",
+            "SPMB",
+            "SPSB",
+            "SPTI",
+            "SPTL",
+            "SPTS",
+            "SRLN",
             "STIP",
             "SUB",
+            "TFI",
             "TFLO",
             "TIP",
+            "TIPX",
             "TLH",
             "TLT",
+            "TOTL",
             "USHY",
-            "USIG"
+            "USIG",
+            "ZROZ"
           ],
           "late_start_tickers": [],
           "internal_gap_tickers": [],
@@ -1006,93 +1032,93 @@
       "headline": [
         {
           "cut": "total",
-          "flow_usd": 769824029.84,
+          "flow_usd": 1604195319.32,
           "prior_week_flow_usd": 1875206819.79,
-          "dv01_usd_per_bp": -250678.84,
-          "spread_dv01_usd_per_bp": 12354.91,
+          "dv01_usd_per_bp": -91725.7,
+          "spread_dv01_usd_per_bp": 1164.69,
           "has_proxied_spread_dv01": true,
-          "n_funds": 45,
-          "starting_aum_usd": 994512392478.98,
-          "n_funds_with_starting_aum": 45,
+          "n_funds": 71,
+          "starting_aum_usd": 1221280339989.74,
+          "n_funds_with_starting_aum": 71,
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-04",
           "starting_aum_asof_max": "2026-12-04",
-          "flow_bps_of_starting_aum": 7.740718322484564
+          "flow_bps_of_starting_aum": 13.135356942972463
         },
         {
           "cut": "ex_bills",
-          "flow_usd": 111725906.04,
+          "flow_usd": 404746886.24,
           "prior_week_flow_usd": 1927320872.81,
-          "dv01_usd_per_bp": -257259.82,
-          "spread_dv01_usd_per_bp": 12354.91,
+          "dv01_usd_per_bp": -106543.68,
+          "spread_dv01_usd_per_bp": 1164.69,
           "has_proxied_spread_dv01": true,
-          "n_funds": 42,
-          "starting_aum_usd": 844082067627.98,
-          "n_funds_with_starting_aum": 42,
+          "n_funds": 67,
+          "starting_aum_usd": 1019228232294.07,
+          "n_funds_with_starting_aum": 67,
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-04",
           "starting_aum_asof_max": "2026-12-04",
-          "flow_bps_of_starting_aum": 1.3236379532853906
+          "flow_bps_of_starting_aum": 3.971111409747739
         },
         {
           "cut": "ex_bills_ex_muni",
-          "flow_usd": -889134.56,
+          "flow_usd": 209048114.74,
           "prior_week_flow_usd": 2785304950.07,
-          "dv01_usd_per_bp": -307278.59,
-          "spread_dv01_usd_per_bp": 12354.91,
+          "dv01_usd_per_bp": -219013.34,
+          "spread_dv01_usd_per_bp": 1164.69,
           "has_proxied_spread_dv01": true,
-          "n_funds": 38,
-          "starting_aum_usd": 764430095538.75,
-          "n_funds_with_starting_aum": 38,
+          "n_funds": 59,
+          "starting_aum_usd": 925665125137.4,
+          "n_funds_with_starting_aum": 59,
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-04",
           "starting_aum_asof_max": "2026-12-04",
-          "flow_bps_of_starting_aum": -0.011631339022221012
+          "flow_bps_of_starting_aum": 2.258355738625998
         },
         {
           "cut": "credit",
-          "flow_usd": 467734216.04,
+          "flow_usd": 569603531.14,
           "prior_week_flow_usd": -111187232.84,
-          "dv01_usd_per_bp": 67645.83,
-          "spread_dv01_usd_per_bp": 12354.91,
+          "dv01_usd_per_bp": 118904.44,
+          "spread_dv01_usd_per_bp": 1164.69,
           "has_proxied_spread_dv01": true,
-          "n_funds": 23,
-          "starting_aum_usd": 323448714307.27,
-          "n_funds_with_starting_aum": 23,
+          "n_funds": 35,
+          "starting_aum_usd": 396735379414.21,
+          "n_funds_with_starting_aum": 35,
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-04",
           "starting_aum_asof_max": "2026-12-04",
-          "flow_bps_of_starting_aum": 14.460846352156514
+          "flow_bps_of_starting_aum": 14.357265842563228
         },
         {
           "cut": "rates",
-          "flow_usd": 172054169.5,
+          "flow_usd": 739435367.18,
           "prior_week_flow_usd": 1465767266.13,
-          "dv01_usd_per_bp": -393510.51,
+          "dv01_usd_per_bp": -376128.51,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
-          "n_funds": 18,
-          "starting_aum_usd": 454862789842.46,
-          "n_funds_with_starting_aum": 18,
+          "n_funds": 28,
+          "starting_aum_usd": 567166617706.7,
+          "n_funds_with_starting_aum": 28,
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-04",
           "starting_aum_asof_max": "2026-12-04",
-          "flow_bps_of_starting_aum": 3.782550987729515
+          "flow_bps_of_starting_aum": 13.037356996958973
         },
         {
           "cut": "mixed_other",
-          "flow_usd": 130035644.3,
+          "flow_usd": 295156421.0,
           "prior_week_flow_usd": 520626786.5,
-          "dv01_usd_per_bp": 75185.84,
+          "dv01_usd_per_bp": 165498.37,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
-          "n_funds": 4,
-          "starting_aum_usd": 216200888329.25,
-          "n_funds_with_starting_aum": 4,
+          "n_funds": 8,
+          "starting_aum_usd": 257378342868.83,
+          "n_funds_with_starting_aum": 8,
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-04",
           "starting_aum_asof_max": "2026-12-04",
-          "flow_bps_of_starting_aum": 6.0145749309767
+          "flow_bps_of_starting_aum": 11.467803301166764
         }
       ],
       "session_coverage": {
@@ -1109,7 +1135,10 @@
         "ending_lag_tickers": [
           "AGG",
           "ANGL",
+          "BIL",
+          "BOND",
           "CLOI",
+          "EBND",
           "EMB",
           "EMLC",
           "FALN",
@@ -1118,6 +1147,7 @@
           "GOVZ",
           "HYD",
           "HYG",
+          "HYMB",
           "IAGG",
           "ICSH",
           "IEF",
@@ -1128,30 +1158,52 @@
           "IUSB",
           "JCPB",
           "JMUB",
+          "JNK",
           "JPST",
           "LQD",
+          "LTPZ",
           "MBB",
+          "MINT",
           "MUB",
+          "MUNI",
           "NEAR",
+          "PYLD",
           "QLTA",
           "SCHI",
           "SCHJ",
+          "SCHO",
           "SCHP",
           "SCHQ",
           "SCHR",
           "SCHZ",
           "SGOV",
+          "SHM",
           "SHV",
           "SHY",
           "SHYG",
+          "SJNK",
+          "SPAB",
+          "SPIB",
+          "SPIP",
+          "SPLB",
+          "SPMB",
+          "SPSB",
+          "SPTI",
+          "SPTL",
+          "SPTS",
+          "SRLN",
           "STIP",
           "SUB",
+          "TFI",
           "TFLO",
           "TIP",
+          "TIPX",
           "TLH",
           "TLT",
+          "TOTL",
           "USHY",
-          "USIG"
+          "USIG",
+          "ZROZ"
         ],
         "late_start_tickers": [],
         "internal_gap_tickers": [],
@@ -1159,12 +1211,12 @@
         "off_session_tickers": [],
         "excluded_catchup_tickers": []
       },
-      "starting_aum_usd": 994512392478.98,
-      "n_funds_with_starting_aum": 45,
+      "starting_aum_usd": 1221280339989.74,
+      "n_funds_with_starting_aum": 71,
       "missing_starting_aum_tickers": [],
       "starting_aum_asof_min": "2026-12-04",
       "starting_aum_asof_max": "2026-12-04",
-      "flow_bps_of_starting_aum": 7.740718322484564,
+      "flow_bps_of_starting_aum": 13.135356942972463,
       "by_fund": [
         {
           "ticker": "SGOV",
@@ -1176,6 +1228,17 @@
           "from_date": "2026-12-04",
           "to_date": "2026-12-07",
           "ogr": 0.005395313973464723
+        },
+        {
+          "ticker": "BIL",
+          "issuer": "SSGA",
+          "sleeve": "ust_ultrashort",
+          "flow_usd": 541350309.28,
+          "days": 1,
+          "start_tna": 51621782844.67,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.010486858055811897
         },
         {
           "ticker": "HYG",
@@ -1277,6 +1340,39 @@
           "ogr": 0.004489634263449319
         },
         {
+          "ticker": "PYLD",
+          "issuer": "PIMCO",
+          "sleeve": "active_multisector",
+          "flow_usd": 66897600.0,
+          "days": 1,
+          "start_tna": 17712920908.95,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0037767684022231435
+        },
+        {
+          "ticker": "SPAB",
+          "issuer": "SSGA",
+          "sleeve": "aggregate",
+          "flow_usd": 66521576.7,
+          "days": 1,
+          "start_tna": 10503766875.59,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.006333116251331831
+        },
+        {
+          "ticker": "SPIB",
+          "issuer": "SSGA",
+          "sleeve": "ig_corp",
+          "flow_usd": -64798460.0,
+          "days": 1,
+          "start_tna": 11281440830.66,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": -0.0057438106508429995
+        },
+        {
           "ticker": "IEF",
           "issuer": "iShares",
           "sleeve": "ust_intermediate",
@@ -1299,6 +1395,39 @@
           "ogr": 0.0044109198039708605
         },
         {
+          "ticker": "SRLN",
+          "issuer": "SSGA",
+          "sleeve": "loans_clo",
+          "flow_usd": 55956062.4,
+          "days": 1,
+          "start_tna": 4845898187.96,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.011547098232279635
+        },
+        {
+          "ticker": "JNK",
+          "issuer": "SSGA",
+          "sleeve": "hy_corp",
+          "flow_usd": 54773166.0,
+          "days": 1,
+          "start_tna": 5985083484.08,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.009151612696079123
+        },
+        {
+          "ticker": "HYMB",
+          "issuer": "SSGA",
+          "sleeve": "muni",
+          "flow_usd": 52383826.0,
+          "days": 1,
+          "start_tna": 3682175559.46,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.014226324941356738
+        },
+        {
           "ticker": "IUSB",
           "issuer": "iShares",
           "sleeve": "aggregate",
@@ -1319,6 +1448,17 @@
           "from_date": "2026-12-04",
           "to_date": "2026-12-07",
           "ogr": -0.0029602941448753977
+        },
+        {
+          "ticker": "SPSB",
+          "issuer": "SSGA",
+          "sleeve": "ig_corp",
+          "flow_usd": -41373064.6,
+          "days": 1,
+          "start_tna": 11019649415.27,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": -0.0037544810221157377
         },
         {
           "ticker": "SHY",
@@ -1354,6 +1494,17 @@
           "ogr": 0.002377400724723748
         },
         {
+          "ticker": "BOND",
+          "issuer": "PIMCO",
+          "sleeve": "active_multisector",
+          "flow_usd": 31701600.0,
+          "days": 1,
+          "start_tna": 9294493947.39,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.003410793549325208
+        },
+        {
           "ticker": "MUB",
           "issuer": "iShares",
           "sleeve": "muni",
@@ -1363,6 +1514,17 @@
           "from_date": "2026-12-04",
           "to_date": "2026-12-07",
           "ogr": 0.0005897456908005748
+        },
+        {
+          "ticker": "TFI",
+          "issuer": "SSGA",
+          "sleeve": "muni",
+          "flow_usd": 30699904.9,
+          "days": 1,
+          "start_tna": 2947312522.86,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.010416236711202096
         },
         {
           "ticker": "MBB",
@@ -1387,6 +1549,17 @@
           "ogr": 0.001241824148075481
         },
         {
+          "ticker": "SPTI",
+          "issuer": "SSGA",
+          "sleeve": "ust_intermediate",
+          "flow_usd": -22060828.8,
+          "days": 1,
+          "start_tna": 13035942189.74,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": -0.0016923079650785105
+        },
+        {
           "ticker": "JMUB",
           "issuer": "JPMorgan",
           "sleeve": "muni",
@@ -1396,6 +1569,39 @@
           "from_date": "2026-12-04",
           "to_date": "2026-12-07",
           "ogr": 0.0021313193300426764
+        },
+        {
+          "ticker": "SCHP",
+          "issuer": "Schwab",
+          "sleeve": "tips",
+          "flow_usd": 15108000.0,
+          "days": 1,
+          "start_tna": 18363083506.07,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0008227376407130089
+        },
+        {
+          "ticker": "SPTS",
+          "issuer": "SSGA",
+          "sleeve": "ust_short",
+          "flow_usd": 14340186.5,
+          "days": 1,
+          "start_tna": 7311147362.58,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0019614139599204512
+        },
+        {
+          "ticker": "SJNK",
+          "issuer": "SSGA",
+          "sleeve": "hy_corp",
+          "flow_usd": 14227880.4,
+          "days": 1,
+          "start_tna": 4225300373.93,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.003367306260114825
         },
         {
           "ticker": "EMLC",
@@ -1409,6 +1615,39 @@
           "ogr": -0.002017197608695652
         },
         {
+          "ticker": "SCHO",
+          "issuer": "Schwab",
+          "sleeve": "ust_short",
+          "flow_usd": 7164000.0,
+          "days": 1,
+          "start_tna": 15113357340.61,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0004740177737179639
+        },
+        {
+          "ticker": "SPIP",
+          "issuer": "SSGA",
+          "sleeve": "tips",
+          "flow_usd": 4871240.2,
+          "days": 1,
+          "start_tna": 1089514432.32,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0044710194335170345
+        },
+        {
+          "ticker": "SCHR",
+          "issuer": "Schwab",
+          "sleeve": "ust_intermediate",
+          "flow_usd": 4792000.0,
+          "days": 1,
+          "start_tna": 13772973397.44,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0003479277757764852
+        },
+        {
           "ticker": "HYD",
           "issuer": "VanEck",
           "sleeve": "muni",
@@ -1418,6 +1657,17 @@
           "from_date": "2026-12-04",
           "to_date": "2026-12-07",
           "ogr": 0.0008729842105263158
+        },
+        {
+          "ticker": "TIPX",
+          "issuer": "SSGA",
+          "sleeve": "tips",
+          "flow_usd": 1816290.5,
+          "days": 1,
+          "start_tna": 2134106684.8,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.00085107764899308
         },
         {
           "ticker": "ANGL",
@@ -1640,23 +1890,111 @@
           "ogr": 0.0
         },
         {
-          "ticker": "SCHR",
-          "issuer": "Schwab",
-          "sleeve": "ust_intermediate",
+          "ticker": "SHM",
+          "issuer": "SSGA",
+          "sleeve": "muni",
           "flow_usd": 0.0,
           "days": 1,
-          "start_tna": 13772973397.44,
+          "start_tna": 3450774258.61,
           "from_date": "2026-12-04",
           "to_date": "2026-12-07",
           "ogr": 0.0
         },
         {
-          "ticker": "SCHP",
-          "issuer": "Schwab",
+          "ticker": "MUNI",
+          "issuer": "PIMCO",
+          "sleeve": "muni",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 3830872726.51,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "SPTL",
+          "issuer": "SSGA",
+          "sleeve": "ust_long",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 11975085212.92,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "SPMB",
+          "issuer": "SSGA",
+          "sleeve": "agency_mbs",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 6999729086.32,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "TOTL",
+          "issuer": "SSGA",
+          "sleeve": "active_multisector",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 3666272807.65,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "MINT",
+          "issuer": "PIMCO",
+          "sleeve": "ultrashort_credit",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 18609921296.03,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "ZROZ",
+          "issuer": "PIMCO",
+          "sleeve": "ust_long",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 1918131828.86,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "LTPZ",
+          "issuer": "PIMCO",
           "sleeve": "tips",
           "flow_usd": 0.0,
           "days": 1,
-          "start_tna": 18363083506.07,
+          "start_tna": 1105030881.42,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "SPLB",
+          "issuer": "SSGA",
+          "sleeve": "ig_corp",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 1189888645.15,
+          "from_date": "2026-12-04",
+          "to_date": "2026-12-07",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "EBND",
+          "issuer": "SSGA",
+          "sleeve": "em_debt",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 2218347806.42,
           "from_date": "2026-12-04",
           "to_date": "2026-12-07",
           "ogr": 0.0
@@ -1664,14 +2002,16 @@
       ],
       "last_date_by_issuer": {
         "VanEck": "2026-12-07",
-        "iShares": "2026-12-07",
+        "Schwab": "2026-12-07",
+        "SSGA": "2026-12-07",
         "JPMorgan": "2026-12-07",
-        "Schwab": "2026-12-07"
+        "iShares": "2026-12-07",
+        "PIMCO": "2026-12-07"
       },
       "largest_contributor": {
         "ticker": "SGOV",
         "flow_usd": 658098123.8,
-        "total_ex_largest": 111725906.04
+        "total_ex_largest": 946097195.52
       }
     },
     "sleeves_recent": {
@@ -1680,7 +2020,7 @@
       "by_sleeve": [
         {
           "cut": "ust_ultrashort",
-          "flow_usd": 7054238050.33,
+          "flow_usd": 7595588359.61,
           "n_funds": 4
         },
         {
@@ -1690,32 +2030,32 @@
         },
         {
           "cut": "ust_intermediate",
-          "flow_usd": 3128342959.0,
+          "flow_usd": 3111074130.2,
           "n_funds": 4
         },
         {
           "cut": "active_multisector",
-          "flow_usd": 1446529316.2,
+          "flow_usd": 1545128516.2,
           "n_funds": 4
         },
         {
           "cut": "ig_corp",
-          "flow_usd": 1373917664.8,
+          "flow_usd": 1267746140.2,
           "n_funds": 11
         },
         {
           "cut": "tips",
-          "flow_usd": 948932502.6,
+          "flow_usd": 970728033.3,
           "n_funds": 6
         },
         {
           "cut": "aggregate",
-          "flow_usd": 633917286.6,
+          "flow_usd": 700438863.3,
           "n_funds": 4
         },
         {
           "cut": "ust_short",
-          "flow_usd": 377976056.5,
+          "flow_usd": 399480243.0,
           "n_funds": 3
         },
         {
@@ -1730,7 +2070,7 @@
         },
         {
           "cut": "loans_clo",
-          "flow_usd": -134083651.2,
+          "flow_usd": -78127588.8,
           "n_funds": 2
         },
         {
@@ -1745,7 +2085,7 @@
         },
         {
           "cut": "hy_corp",
-          "flow_usd": -703583223.96,
+          "flow_usd": -634582177.56,
           "n_funds": 7
         },
         {
@@ -1755,7 +2095,7 @@
         },
         {
           "cut": "muni",
-          "flow_usd": -1275277742.88,
+          "flow_usd": -1192194011.98,
           "n_funds": 8
         }
       ]
@@ -1799,20 +2139,20 @@
         "weight_date": "2026-12-04"
       },
       {
+        "ticker": "SPAB",
+        "flow_date": "2026-12-07",
+        "implied_mbs_flow_usd": 15597979.3,
+        "flow_usd": 66521576.7,
+        "mbs_weight_pct": 23.448,
+        "weight_date": "2026-12-04"
+      },
+      {
         "ticker": "IUSB",
         "flow_date": "2026-12-07",
         "implied_mbs_flow_usd": 9479017.89,
         "flow_usd": 48936592.1,
         "mbs_weight_pct": 19.37,
         "weight_date": "2026-12-04"
-      },
-      {
-        "ticker": "SPAB",
-        "flow_date": "2026-12-04",
-        "implied_mbs_flow_usd": 8707595.34,
-        "flow_usd": 36933054.0,
-        "mbs_weight_pct": 23.5767,
-        "weight_date": "2026-12-03"
       },
       {
         "ticker": "AGG",
@@ -1824,11 +2164,11 @@
       },
       {
         "ticker": "SPMB",
-        "flow_date": "2026-12-04",
+        "flow_date": "2026-12-07",
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
-        "mbs_weight_pct": 99.7711,
-        "weight_date": "2026-12-03"
+        "mbs_weight_pct": 99.1143,
+        "weight_date": "2026-12-04"
       },
       {
         "ticker": "GNMA",
@@ -1839,7 +2179,14 @@
         "weight_date": "2026-12-04"
       }
     ],
-    "implied_mbs_total": -7715300.38,
+    "implied_mbs_by_date": [
+      {
+        "flow_date": "2026-12-07",
+        "n_funds": 6,
+        "implied_mbs_flow_usd": -824916.42
+      }
+    ],
+    "implied_mbs_total": -824916.42,
     "missing": [
       {
         "issuer": "Vanguard",
@@ -1860,18 +2207,6 @@
           "VTIP",
           "VWOB"
         ]
-      }
-    ],
-    "implied_mbs_by_date": [
-      {
-        "flow_date": "2026-12-07",
-        "n_funds": 4,
-        "implied_mbs_flow_usd": -16422895.72
-      },
-      {
-        "flow_date": "2026-12-04",
-        "n_funds": 2,
-        "implied_mbs_flow_usd": 8707595.34
       }
     ]
   },
@@ -2167,57 +2502,57 @@
   "overlay_holdings": [
     {
       "ticker": "HYGW",
-      "asof_date": "2026-12-04",
+      "asof_date": "2026-12-07",
       "underlying_ticker": "HYG",
-      "weight_pct": 99.94
+      "weight_pct": 99.97
     },
     {
       "ticker": "LQDW",
-      "asof_date": "2026-12-04",
+      "asof_date": "2026-12-07",
       "underlying_ticker": "LQD",
-      "weight_pct": 100.13
+      "weight_pct": 100.25
     },
     {
       "ticker": "TLTW",
-      "asof_date": "2026-12-04",
+      "asof_date": "2026-12-07",
       "underlying_ticker": "TLT",
-      "weight_pct": 100.06
+      "weight_pct": 100.15
     }
   ],
   "mbs_weights": [
     {
-      "ticker": "GNMA",
-      "asof_date": "2026-12-04",
-      "source": "iShares",
-      "mbs_weight_pct": 99.51
+      "ticker": "SPMB",
+      "asof_date": "2026-12-07",
+      "source": "SSGA",
+      "mbs_weight_pct": 99.0245
     },
     {
-      "ticker": "SPMB",
-      "asof_date": "2026-12-04",
-      "source": "SSGA",
-      "mbs_weight_pct": 99.1143
+      "ticker": "GNMA",
+      "asof_date": "2026-12-07",
+      "source": "iShares",
+      "mbs_weight_pct": 98.74
     },
     {
       "ticker": "MBB",
-      "asof_date": "2026-12-04",
+      "asof_date": "2026-12-07",
       "source": "iShares",
-      "mbs_weight_pct": 94.71
+      "mbs_weight_pct": 94.62
     },
     {
       "ticker": "SPAB",
-      "asof_date": "2026-12-04",
+      "asof_date": "2026-12-07",
       "source": "SSGA",
-      "mbs_weight_pct": 23.448
+      "mbs_weight_pct": 23.4582
     },
     {
       "ticker": "AGG",
-      "asof_date": "2026-12-04",
+      "asof_date": "2026-12-07",
       "source": "iShares",
-      "mbs_weight_pct": 21.9
+      "mbs_weight_pct": 21.89
     },
     {
       "ticker": "IUSB",
-      "asof_date": "2026-12-04",
+      "asof_date": "2026-12-07",
       "source": "iShares",
       "mbs_weight_pct": 19.37
     }
