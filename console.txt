@@ -1,5 +1,5 @@
-[master 78a47ad] Automated: refresh dashboard snapshot (2026-12-10)
- 1 file changed, 524 insertions(+), 511 deletions(-)
+[master 1f06194] Automated: refresh dashboard snapshot (2026-12-10)
+ 1 file changed, 210 insertions(+), 215 deletions(-)
 [backfill_gaps] OK
 [daily] OK
 [ssga_history] OK
