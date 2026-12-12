@@ -10,6 +10,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from ici_study_table import study_html
+
 DASHBOARD_DIR = Path(__file__).resolve().parents[1] / "dashboard"
 PLACEHOLDERS = ("__SNAPSHOT_JSON__", "__COMMENTARY_JSON__")
 
@@ -23,7 +25,7 @@ def render(template: str, snapshot: dict, commentary: dict | None) -> str:
     for placeholder in PLACEHOLDERS:
         if template.count(placeholder) != 1:
             raise ValueError(f"template must contain {placeholder} exactly once")
-    return template.replace("__SNAPSHOT_JSON__", embed_json(snapshot)).replace(
+    return template.replace("__ICI_STUDY__", study_html(snapshot)).replace("__SNAPSHOT_JSON__", embed_json(snapshot)).replace(
         "__COMMENTARY_JSON__", embed_json(commentary)
     )
 

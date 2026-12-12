@@ -14,7 +14,7 @@ def _direction(panel, ici):
     return "same" if (panel > 0) == (ici > 0) else "opposite"
 
 
-def build_ici_comparison(panel, ici_weekly, funds, *, con):
+def build_ici_comparison(panel, ici_weekly, funds, *, con, include_members=False):
     if not panel:
         return []
     combined = {r["week_ended"]: r["bond_total"] for r in ici_weekly}
@@ -78,4 +78,6 @@ def build_ici_comparison(panel, ici_weekly, funds, *, con):
             "direction_combined": _direction(amount, combined.get(end)),
             "coverage_note": "; ".join(notes) or None,
         })
+        if include_members:
+            output[-1]["members"] = members if not status else {}
     return output
