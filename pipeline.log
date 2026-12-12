@@ -1,20 +1,20 @@
-bondflows pipeline run — 2026-12-11T08:02:39.853518+00:00
+bondflows pipeline run — 2026-12-12T04:05:06.779623+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 6670/8607 business-days (77.5%)
+Historical coverage: 6691/8607 business-days (77.7%)
   - AGG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-11
   - ANGL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - BIL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - BIL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - BKLN: 58 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+53 more)
   - BND: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - BNDX: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
   - BOND: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
-  - BWX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - BWX: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - CLOI: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - CMF: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
-  - CWB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - EBND: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - CWB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - EBND: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - EDV: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - EMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - EMLC: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
@@ -26,7 +26,7 @@ Historical coverage: 6670/8607 business-days (77.5%)
   - HYD: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - HYG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - HYGW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
-  - HYMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - HYMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - IAGG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - ICLO: 58 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+53 more)
   - ICSH: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
@@ -40,7 +40,7 @@ Historical coverage: 6670/8607 business-days (77.5%)
   - IUSB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - JCPB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - JMUB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - JNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - JNK: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - JPST: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - LQD: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - LQDW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
@@ -64,31 +64,31 @@ Historical coverage: 6670/8607 business-days (77.5%)
   - SCHR: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - SCHZ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - SGOV: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-08, 2026-12-11
-  - SHM: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - SHM: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - SHV: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - SHY: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - SHYG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
-  - SJNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPAB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPIB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPLB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPTI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SPTS: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
-  - SRLN: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - SJNK: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPAB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPIB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPLB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPSB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPTI: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPTL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SPTS: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
+  - SRLN: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - STIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - SUB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
-  - TFI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - TFI: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - TFLO: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - TIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
-  - TIPX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - TIPX: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - TLH: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - TLT: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - TLTW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
-  - TOTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-10, 2026-12-11
+  - TOTL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - USHY: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - USIG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - VBIL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
@@ -108,7 +108,7 @@ Historical coverage: 6670/8607 business-days (77.5%)
 
 ===== daily — OK =====
 
-Coverage: 96/124 (77.4%)
+Coverage: 95/124 (76.6%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -152,13 +152,90 @@ Coverage: 96/124 (77.4%)
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
-  Vanguard         16/16 (100%)
+  Vanguard         15/16 (94%)
+    - BNDX: HTTPSConnectionPool(host='advisors.vanguard.com', port=443): Read timed out. (read timeout=30)
   WisdomTree       0/1 (0%)
     - USFR: no adapter built yet
   iShares          40/40 (100%)
   iShares/BlackRock 0/2 (0%)
     - BINC: no adapter built yet
     - CLOA: no adapter built yet
+ERROR bondflows.sources.base: Vanguard: BNDX failed
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/socket.py", line 723, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1315, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1149, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+        self, url, f"Read timed out. (read timeout={timeout_value})"
+    ) from err
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='advisors.vanguard.com', port=443): Read timed out. (read timeout=30)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 95, in fetch_one
+    shares_resp = self._session.get(f"{base}/pricing/outstanding-shares", timeout=30)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='advisors.vanguard.com', port=443): Read timed out. (read timeout=30)
 ERROR bondflows.sources.base: Invesco: GSY failed
 Traceback (most recent call last):
   File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
@@ -211,13 +288,13 @@ Traceback (most recent call last):
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
 
 ===== ssga_history — OK =====
-History since 2026-12-01: 0 rows inserted, 168 existing rows updated, 21/21 funds loaded.
+History since 2026-12-02: 0 rows inserted, 147 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 6264 fund_flows rows.
+Wrote 6317 fund_flows rows.
 
 ===== compute_analytics — OK =====
-Wrote 2123 flow_aggregates rows.
+Wrote 2145 flow_aggregates rows.
 
 ===== fetch_overlay_holdings — OK =====
 Wrote 3/3 overlay_holdings rows.
@@ -226,7 +303,7 @@ Wrote 3/3 overlay_holdings rows.
 Wrote 6/6 mbs_weights rows.
 
 ===== compute_mbs_flows — OK =====
-Wrote 323 mbs_implied_flows rows.
+Wrote 327 mbs_implied_flows rows.
 
 ===== fetch_ici_weekly — OK =====
 Wrote 5 ici_weekly_flows rows.
@@ -240,4 +317,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   931aa7d..bffc046  master -> master
+   bffc046..91db1b1  master -> master
