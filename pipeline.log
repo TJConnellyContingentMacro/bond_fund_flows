@@ -1,14 +1,14 @@
-bondflows pipeline run — 2026-12-12T08:10:07.946773+00:00
+bondflows pipeline run — 2026-12-13T02:43:18.659040+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 6759/8607 business-days (78.5%)
+Historical coverage: 6766/8607 business-days (78.6%)
   - AGG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30
   - ANGL: 38 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+33 more)
   - BIL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - BKLN: 58 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+53 more)
   - BND: 38 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+33 more)
-  - BNDX: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - BNDX: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - BOND: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
   - BWX: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - CLOI: 38 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+33 more)
@@ -56,13 +56,13 @@ Historical coverage: 6759/8607 business-days (78.5%)
   - PYLD: 39 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+34 more)
   - PZA: 58 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+53 more)
   - QLTA: 2 gap day(s) — 2026-09-07, 2026-11-26
-  - SCHI: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHJ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - SCHI: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHJ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - SCHO: 49 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+44 more)
-  - SCHP: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHQ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHR: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - SCHZ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
+  - SCHP: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHQ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHR: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
+  - SCHZ: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - SGOV: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-08
   - SHM: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-11
   - SHV: 2 gap day(s) — 2026-09-07, 2026-11-26
@@ -108,7 +108,7 @@ Historical coverage: 6759/8607 business-days (78.5%)
 
 ===== daily — OK =====
 
-Coverage: 96/124 (77.4%)
+Coverage: 97/124 (78.2%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -147,8 +147,7 @@ Coverage: 96/124 (77.4%)
     - TBT: no adapter built yet
     - UBT: no adapter built yet
   SSGA             21/21 (100%)
-  Schwab           6/7 (86%)
-    - SCHO: could not locate NAV/as-of-date on page
+  Schwab           7/7 (100%)
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
@@ -211,10 +210,10 @@ Traceback (most recent call last):
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
 
 ===== ssga_history — OK =====
-History since 2026-12-02: 0 rows inserted, 147 existing rows updated, 21/21 funds loaded.
+History since 2026-12-03: 0 rows inserted, 126 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 6323 fund_flows rows.
+Wrote 6324 fund_flows rows.
 
 ===== compute_analytics — OK =====
 Wrote 2145 flow_aggregates rows.
@@ -240,4 +239,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   91db1b1..9705c92  master -> master
+   fb904c6..46531e2  master -> master
