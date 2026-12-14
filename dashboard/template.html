@@ -1,3 +1,5 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bondflows Monitor</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -96,6 +98,24 @@
   .grid-2{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:26px; }
   .legend{ display:flex; gap:16px; font-size:12px; color:var(--text-muted); flex-wrap:wrap; margin-top:8px; }
   .legend .sw{ display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:5px; vertical-align:-1px; }
+  #weekly-chart{ position:relative; }
+  .weekly-scroll{ overflow-x:auto; }
+  .weekly-plot{ position:relative; }
+  .weekly-plot svg{ display:block; }
+  .weekly-hitbox{ position:absolute; display:flex; }
+  .weekly-hit{ flex:1 1 0; min-width:0; padding:0; border:0; background:transparent; cursor:pointer; }
+  .weekly-hit[data-active="true"]{ background:color-mix(in srgb, var(--accent) 13%, transparent); }
+  .weekly-hit:focus-visible{ outline:2px solid var(--accent); outline-offset:-2px; }
+  .weekly-tip{
+    position:absolute; z-index:1; top:8px; left:8px; width:max-content; max-width:calc(100% - 16px); pointer-events:none;
+    border:1px solid var(--border); border-radius:8px; box-shadow:var(--shadow);
+    background:var(--surface); padding:9px 12px; font-size:12px;
+  }
+  .weekly-tip strong{ display:block; margin-bottom:4px; }
+  .weekly-tip-row{ display:flex; justify-content:space-between; gap:16px; }
+  .weekly-tip-row:first-of-type{ font-weight:600; }
+  .weekly-hint{ margin-top:8px; }
+
   .empty{ border:1px dashed var(--border); border-radius:8px; padding:20px; background:var(--surface-2); color:var(--text-muted); }
   ul.plain{ margin:0; padding-left:18px; display:flex; flex-direction:column; gap:6px; font-size:13px; max-width:78ch; }
   footer{ font-size:11.5px; color:var(--text-muted); border-top:1px solid var(--border); padding-top:10px; }
@@ -140,11 +160,12 @@
     </div>
     <div class="card">
       <div id="weekly-chart"></div>
+      <p class="note weekly-hint" id="weekly-hint" hidden>Hover or tap a week for the breakdown. On a small screen, swipe for more weeks.</p>
       <div class="legend">
         <span><span class="sw" style="background:var(--c-rates)"></span>Rates</span>
         <span><span class="sw" style="background:var(--c-credit)"></span>Credit</span>
         <span><span class="sw" style="background:var(--c-mixed)"></span>Mixed (aggregate &amp; multisector)</span>
-        <span>Net total under each week</span>
+        <span><span class="sw" style="background:var(--text);height:3px;vertical-align:3px"></span>Net total</span>
       </div>
     </div>
   </section>
@@ -431,7 +452,7 @@
     }
   })();
 
-  // Weekly history: stacked rates/credit/mixed with the net total under each bar
+  // Weekly history: stacked rates/credit/mixed with on-demand values
   (function(){
     var box = document.getElementById('weekly-chart');
     var weeks = F.weekly || [];
@@ -439,7 +460,7 @@
       ? weeks.length + ' weeks, ' + F.n_funds_weekly + ' core funds with daily history. The first week starts ' + day(F.history_start) + '.'
       : '';
     if (!weeks.length){ empty(box, 'No weekly history yet.'); return; }
-    var parts = [['rates', css('--c-rates')], ['credit', css('--c-credit')], ['mixed_other', css('--c-mixed')]];
+    var parts = [['rates', css('--c-rates'), 'Rates'], ['credit', css('--c-credit'), 'Credit'], ['mixed_other', css('--c-mixed'), 'Mixed']];
     var hi = 0, lo = 0;
     weeks.forEach(function(w){
       var p = 0, n = 0;
@@ -448,16 +469,66 @@
     });
     var step = niceStep((hi - lo) / 1e9 || 1) * 1e9;
     var yMax = Math.ceil(hi / step) * step, yMin = Math.floor(lo / step) * step;
-    var W = 760, H = 300, padL = 50, padR = 10, padT = 12, padB = 46;
+    var padL = 50, padR = 16, padT = 12, padB = 30, H = 282;
+    var minW = Math.max(350, padL + padR + 26 * weeks.length), W = Math.max(720, minW);
     var plotW = W - padL - padR, plotH = H - padT - padB;
     function y(v){ return padT + (yMax - v) / ((yMax - yMin) || 1) * plotH; }
-    var svg = svgBox(W, H, 'Weekly net flows split into rates, credit and mixed, with the weekly net total');
+    var svg = svgBox(W, H, 'Weekly net flows split into rates, credit, and mixed');
+    svg.setAttribute('aria-hidden', 'true');
+    var plot = el('div', {'class':'weekly-plot', style:'min-width:' + minW + 'px'});
+    var scroll = el('div', {'class':'weekly-scroll'}, plot);
+    var hitbox = el('div', {'class':'weekly-hitbox', role:'group', 'aria-label':'Weekly flows. Use left and right arrow keys to explore weeks.',
+      style:'left:' + (100 * padL/W) + '%;right:' + (100 * padR/W) + '%;top:0;bottom:0'});
+    var tip = el('div', {'class':'weekly-tip', hidden:'', 'aria-hidden':'true'});
+    var buttons = [], pinned = null, active = null, hovered = null;
+    function weekName(w){
+      return 'Week of ' + day(w.week_start) + ', ' + w.week_start.slice(0,4);
+    }
+    function details(w){
+      return [['Net total', w.total]].concat(parts.map(function(pt){ return [pt[2], w[pt[0]]]; }));
+    }
+    function position(){
+      if (!active || tip.hidden) return;
+      var view = box.getBoundingClientRect(), target = active.getBoundingClientRect();
+      var x = target.left + target.width/2 - view.left;
+      if (x < 0 || x > view.width){ tip.hidden = true; return; }
+      var width = tip.offsetWidth, maxLeft = view.width - width - 8;
+      var left = x + 10 + width <= view.width - 8 ? x + 10 : x - width - 10;
+      tip.style.left = Math.max(8, Math.min(maxLeft, left)) + 'px';
+    }
+    function show(button, w){
+      if (active && active !== button) active.removeAttribute('data-active');
+      active = button;
+      button.setAttribute('data-active', 'true');
+      tip.textContent = '';
+      tip.append(el('strong', null, weekName(w)));
+      details(w).forEach(function(row){
+        tip.append(el('div', {'class':'weekly-tip-row'}, row[0], el('span', {'class':'num ' + tone(row[1])}, usd(row[1]))));
+      });
+      tip.hidden = false;
+      position();
+    }
+    function hide(){
+      if (active) active.removeAttribute('data-active');
+      active = null;
+      tip.hidden = true;
+    }
+    function settle(){
+      var button = pinned || hovered;
+      if (button) show(button, weeks[buttons.indexOf(button)]);
+      else hide();
+    }
+    function unpin(){
+      if (pinned) pinned.setAttribute('aria-pressed', 'false');
+      pinned = null;
+    }
     for (var v = yMin; v <= yMax + 1; v += step){
       svg.add('line', {x1:padL, x2:W - padR, y1:y(v), y2:y(v), stroke: Math.abs(v) < 1 ? css('--text-muted') : css('--grid'), 'stroke-width':1});
       svg.add('text', {x:padL - 8, y:y(v) + 4, 'font-size':10.5, 'text-anchor':'end', fill:css('--text-muted'), 'font-family':MONO},
         (v < 0 ? MINUS : '') + '$' + (Math.abs(v)/1e9).toFixed(Math.abs(step) < 1e9 ? 1 : 0) + 'B');
     }
     var gw = plotW / weeks.length, bw = Math.min(46, gw * 0.56);
+    var dateStep = Math.max(1, Math.ceil(77 / ((minW / W) * gw)));
     weeks.forEach(function(w, i){
       var cx = padL + gw * i + gw / 2, up = 0, down = 0;
       parts.forEach(function(pt){
@@ -468,10 +539,53 @@
         if (v > 0) up += v; else down += v;
       });
       svg.add('rect', {x:cx - bw/2 - 3, y:y(w.total) - 1.5, width:bw + 6, height:3, fill:css('--text')});
-      svg.add('text', {x:cx, y:H - 26, 'font-size':10.5, 'text-anchor':'middle', fill:css('--text-muted'), 'font-family':MONO}, day(w.week_start));
-      svg.add('text', {x:cx, y:H - 10, 'font-size':10.5, 'text-anchor':'middle', fill: w.total < 0 ? css('--neg') : css('--pos'), 'font-family':MONO}, usd(w.total));
+      if ((weeks.length - 1 - i) % dateStep === 0){
+        svg.add('text', {x:cx, y:H - 10, 'font-size':11, 'text-anchor':'middle', fill:css('--text-muted'), 'font-family':MONO}, day(w.week_start));
+      }
+      var label = weekName(w) + '. ' + details(w).map(function(row){ return row[0] + ' ' + usd(row[1]); }).join('. ');
+      var button = el('button', {'class':'weekly-hit', type:'button', 'aria-label':label,
+        'aria-pressed':'false', tabindex:i === weeks.length - 1 ? '0' : '-1'});
+      buttons.push(button);
+      hitbox.append(button);
+      button.addEventListener('pointerenter', function(event){
+        if (event.pointerType === 'touch') return;
+        hovered = button;
+        show(button, w);
+      });
+      button.addEventListener('pointerleave', function(){
+        if (hovered === button) hovered = null;
+        // Keep the readout visible when moving the pointer from a bar to the readout.
+      });
+      button.addEventListener('focus', function(){
+        buttons.forEach(function(b){ b.setAttribute('tabindex', b === button ? '0' : '-1'); });
+        if (button.matches(':focus-visible')) show(button, w);
+      });
+      button.addEventListener('blur', settle);
+      button.addEventListener('click', function(){
+        if (pinned === button){ unpin(); hide(); return; }
+        unpin();
+        pinned = button;
+        button.setAttribute('aria-pressed', 'true');
+        show(button, w);
+      });
+      button.addEventListener('keydown', function(event){
+        if (event.key === 'Escape'){ unpin(); hide(); return; }
+        var next = {ArrowLeft:i-1, ArrowRight:i+1, Home:0, End:weeks.length-1}[event.key];
+        if (next == null) return;
+        event.preventDefault();
+        if (buttons[next]) buttons[next].focus();
+      });
     });
-    box.append(svg);
+    plot.append(svg, hitbox);
+    box.append(scroll, tip);
+    document.getElementById('weekly-hint').hidden = false;
+    box.addEventListener('pointerleave', function(){ hovered = null; settle(); });
+    scroll.addEventListener('scroll', function(){
+      if (active) show(active, weeks[buttons.indexOf(active)]);
+    }, {passive:true});
+    window.addEventListener('resize', function(){ if (active && !tip.hidden) position(); });
+    document.addEventListener('pointerdown', function(event){ if (!box.contains(event.target)){ unpin(); hide(); } });
+    document.addEventListener('keydown', function(event){ if (event.key === 'Escape' && active){ unpin(); hide(); } });
   })();
 
   // Sleeves, last few weeks: diverging bars

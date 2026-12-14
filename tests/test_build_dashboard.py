@@ -104,17 +104,25 @@ def test_browser_script_renders_aum_matched_ici_and_dated_mbs(exported_mbs_subto
     scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, re.S)
     fixture = """
     class Node {
-      constructor() { this.children = []; this.own = ''; }
-      setAttribute() {}
+      constructor(tag = '') {
+        this.tagName = tag; this.children = []; this.own = ''; this.attrs = {}; this.events = {};
+        this.style = {}; this.offsetWidth = 150;
+      }
+      setAttribute(key, value) { this.attrs[key] = value; if (key === 'hidden') this.hidden = true; }
+      removeAttribute(key) { delete this.attrs[key]; }
+      addEventListener(key, callback) { this.events[key] = callback; }
+      getBoundingClientRect() { return {left:10, width:280}; }
       append(...children) { this.children.push(...children); }
-      set textContent(v) { this.own = v; }
+      set textContent(v) { this.own = v; this.children = []; }
       get textContent() { return this.own + this.children.map(x => typeof x === 'string' ? x : x.textContent).join(' '); }
     }
     const fixtures = {};
     global.document = {
-      documentElement: new Node(), createElement: () => new Node(), createElementNS: () => new Node(),
-      createTextNode: String, getElementById: (id) => fixtures[id] ||= new Node()
+      documentElement: new Node(), createElement: (tag) => new Node(tag), createElementNS: (_, tag) => new Node(tag),
+      createTextNode: String, getElementById: (id) => fixtures[id] ||= new Node(),
+      addEventListener: () => {}
     };
+    global.window = {addEventListener: () => {}};
     global.getComputedStyle = () => ({getPropertyValue: () => ''});
     const assert = require('node:assert/strict');
     """
@@ -132,6 +140,31 @@ def test_browser_script_renders_aum_matched_ici_and_dated_mbs(exported_mbs_subto
         assert.match(fixtures['ici-comparison'].textContent, /2026-11-19 to 2026-11-24.*Agree.*Diverge/);
         assert.match(fixtures['ici-comparison'].textContent, /2026-11-25 to 2026-12-02.*Not scored.*Partial observations/);
         assert.match(fixtures['ici-chart'].textContent, /Nov/);
+        const chart = fixtures['weekly-chart'];
+        const [scroller, tip] = chart.children;
+        const [svg, hitbox] = scroller.children[0].children;
+        const weeks = JSON.parse(fixtures['snapshot-data'].textContent).flows.weekly;
+        const dates = svg.children.filter(node => node.tagName === 'text' && node.attrs['text-anchor'] === 'middle');
+        assert.ok(dates.length > 0 && dates.length < weeks.length);
+        assert.ok(dates.every(date => !date.textContent.includes('$')));
+        assert.equal(hitbox.children.length, weeks.length);
+        const last = hitbox.children.at(-1);
+        assert.equal(tip.hidden, true);
+        assert.match(last.attrs['aria-label'], /Week of .*Net total.*Rates.*Credit.*Mixed/);
+        last.events.pointerenter({pointerType:'mouse'});
+        assert.equal(tip.hidden, false);
+        assert.match(tip.textContent, /Net total.*Rates.*Credit.*Mixed/);
+        last.events.pointerleave();
+        chart.events.pointerleave();
+        assert.equal(tip.hidden, true);
+        last.events.pointerenter({pointerType:'touch'});
+        assert.equal(tip.hidden, true);
+        last.events.click();
+        assert.equal(tip.hidden, false);
+        assert.equal(last.attrs['aria-pressed'], 'true');
+        last.events.keydown({key:'Escape'});
+        assert.equal(tip.hidden, true);
+        assert.equal(last.attrs['aria-pressed'], 'false');
         const mbs = fixtures['mbs'].textContent;
         assert.match(mbs, /Latest subtotal \(4 funds\) Dec 7.*\u2212\$16\.4M.*MBB.*Earlier subtotal \(2 funds\) Dec 4.*\+\$8\.7M.*SPAB/);
         assert.doesNotMatch(mbs, /\$7\.7M/);
