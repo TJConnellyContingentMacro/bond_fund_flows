@@ -1,20 +1,20 @@
-bondflows pipeline run — 2026-12-16T07:41:07.777410+00:00
+bondflows pipeline run — 2026-12-16T20:14:18.547640+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 6960/8913 business-days (78.1%)
+Historical coverage: 6981/8913 business-days (78.3%)
   - AGG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-16
   - ANGL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - BIL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - BIL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - BKLN: 61 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+56 more)
   - BND: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - BNDX: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
   - BOND: 40 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+35 more)
-  - BWX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - BWX: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - CLOI: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - CMF: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
-  - CWB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - EBND: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - CWB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - EBND: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - EDV: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - EMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - EMLC: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
@@ -26,7 +26,7 @@ Historical coverage: 6960/8913 business-days (78.1%)
   - HYD: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
   - HYG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - HYGW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
-  - HYMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - HYMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - IAGG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - ICLO: 61 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+56 more)
   - ICSH: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
@@ -40,7 +40,7 @@ Historical coverage: 6960/8913 business-days (78.1%)
   - IUSB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - JCPB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - JMUB: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
-  - JNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - JNK: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - JPST: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - LQD: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - LQDW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
@@ -64,31 +64,31 @@ Historical coverage: 6960/8913 business-days (78.1%)
   - SCHR: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - SCHZ: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
   - SGOV: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-08, 2026-12-16
-  - SHM: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - SHM: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - SHV: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - SHY: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - SHYG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
-  - SJNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPAB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPIB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPLB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPTI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SPTS: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
-  - SRLN: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - SJNK: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPAB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPIB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPLB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPMB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPSB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPTI: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPTL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SPTS: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
+  - SRLN: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - STIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - SUB: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
-  - TFI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - TFI: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - TFLO: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - TIP: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
-  - TIPX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - TIPX: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - TLH: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - TLT: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - TLTW: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
-  - TOTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-15, 2026-12-16
+  - TOTL: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - USHY: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - USIG: 3 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-16
   - VBIL: 39 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+34 more)
@@ -108,7 +108,7 @@ Historical coverage: 6960/8913 business-days (78.1%)
 
 ===== daily — OK =====
 
-Coverage: 90/124 (72.6%)
+Coverage: 94/124 (75.8%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -141,13 +141,9 @@ Coverage: 90/124 (72.6%)
     - JAAA: no adapter built yet
     - JBBB: no adapter built yet
     - JMBS: no adapter built yet
-  PIMCO            0/6 (0%)
-    - BOND: Fund Facts never rendered — consent flow may have failed
-    - LTPZ: Fund Facts never rendered — consent flow may have failed
-    - MINT: Fund Facts never rendered — consent flow may have failed
-    - MUNI: Fund Facts never rendered — consent flow may have failed
-    - PYLD: Fund Facts never rendered — consent flow may have failed
-    - ZROZ: Fund Facts never rendered — consent flow may have failed
+  PIMCO            4/6 (67%)
+    - MINT: could not locate DAILY NAV / as-of-date
+    - PYLD: could not locate DAILY NAV / as-of-date
   ProShares        0/3 (0%)
     - TBF: no adapter built yet
     - TBT: no adapter built yet
@@ -217,10 +213,10 @@ Traceback (most recent call last):
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
 
 ===== ssga_history — OK =====
-History since 2026-12-06: 21 rows inserted, 126 existing rows updated, 21/21 funds loaded.
+History since 2026-12-06: 0 rows inserted, 147 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 6506 fund_flows rows.
+Wrote 6510 fund_flows rows.
 
 ===== compute_analytics — OK =====
 Wrote 2189 flow_aggregates rows.
@@ -235,7 +231,7 @@ Wrote 6/6 mbs_weights rows.
 Wrote 341 mbs_implied_flows rows.
 
 ===== fetch_ici_weekly — OK =====
-Wrote 5 ici_weekly_flows rows.
+Wrote 6 ici_weekly_flows rows.
 
 ===== fetch_ici_bond_releases — OK =====
 INFO: Stored 5 dated ICI etf observations
@@ -246,4 +242,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   4d0d850..b50afa8  master -> master
+   b50afa8..8bc604f  master -> master
