@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:24:30.512565+00:00",
+  "generated_at": "2026-12-16T23:10:59.856276+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-15",
-    "latest_fund_daily_retrieved_at": "2026-12-16T20:23:24.291904"
+    "latest_fund_daily_retrieved_at": "2026-12-16T23:09:56.217688"
   },
   "flows": {
     "available": true,
@@ -2046,12 +2046,12 @@
         }
       ],
       "last_date_by_issuer": {
-        "iShares": "2026-12-15",
         "JPMorgan": "2026-12-15",
-        "Schwab": "2026-12-15",
-        "VanEck": "2026-12-15",
         "PIMCO": "2026-12-15",
-        "SSGA": "2026-12-15"
+        "VanEck": "2026-12-15",
+        "SSGA": "2026-12-15",
+        "iShares": "2026-12-15",
+        "Schwab": "2026-12-15"
       },
       "largest_contributor": {
         "ticker": "SGOV",
@@ -2200,11 +2200,11 @@
         "weight_date": "2026-12-14"
       },
       {
-        "ticker": "SPAB",
+        "ticker": "GNMA",
         "flow_date": "2026-12-15",
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
-        "mbs_weight_pct": 23.4184,
+        "mbs_weight_pct": 98.81,
         "weight_date": "2026-12-14"
       },
       {
@@ -2216,11 +2216,11 @@
         "weight_date": "2026-12-14"
       },
       {
-        "ticker": "GNMA",
+        "ticker": "SPAB",
         "flow_date": "2026-12-15",
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
-        "mbs_weight_pct": 98.81,
+        "mbs_weight_pct": 23.4184,
         "weight_date": "2026-12-14"
       }
     ],
@@ -2356,16 +2356,16 @@
     },
     {
       "week_ended": "2026-11-24",
-      "total_ltf_and_etf": -20515000000.0,
+      "total_ltf_and_etf": -20513000000.0,
       "bond_total": -4223000000.0,
       "bond_taxable": -5247000000.0,
       "bond_municipal": 1024000000.0
     },
     {
       "week_ended": "2026-12-02",
-      "total_ltf_and_etf": -4015000000.0,
-      "bond_total": -10230000000.0,
-      "bond_taxable": -7233000000.0,
+      "total_ltf_and_etf": -3965000000.0,
+      "bond_total": -10233000000.0,
+      "bond_taxable": -7237000000.0,
       "bond_municipal": -2996000000.0
     },
     {
@@ -2552,7 +2552,7 @@
       "panel_ex_bills": 3115787931.56,
       "panel_n_funds": 70,
       "ici_etf_bond": 8152000000.0,
-      "ici_combined_bond": -10230000000.0,
+      "ici_combined_bond": -10233000000.0,
       "direction_etf": "same",
       "direction_combined": "opposite",
       "coverage_note": "1 of 71 participating funds lacked a clean, continuous interval; 8 of 70 included funds lacked at least one scheduled session pair"
@@ -2573,9 +2573,9 @@
   "overlay_holdings": [
     {
       "ticker": "HYGW",
-      "asof_date": "2026-12-14",
+      "asof_date": "2026-12-15",
       "underlying_ticker": "HYG",
-      "weight_pct": 99.96
+      "weight_pct": 99.95
     },
     {
       "ticker": "LQDW",
