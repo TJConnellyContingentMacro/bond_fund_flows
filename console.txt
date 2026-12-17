@@ -1,5 +1,5 @@
-[master e945f2d] Automated: refresh dashboard snapshot (2026-12-16)
- 1 file changed, 17 insertions(+), 17 deletions(-)
+[master b2f1ee3] Automated: refresh dashboard snapshot (2026-12-17)
+ 1 file changed, 466 insertions(+), 466 deletions(-)
 [backfill_gaps] OK
 [daily] OK
 [ssga_history] OK
@@ -13,7 +13,7 @@
 [export_dashboard_snapshot] OK
 [push_snapshot] OK
 
-Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261216.log
+Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261217.log
 
 ALERTS:
   - Coverage 90/124 (72.6%) is below the 90.0% threshold
