@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:53:21.863214+00:00",
+  "generated_at": "2026-12-18T20:39:35.591504+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-17",
-    "latest_fund_daily_retrieved_at": "2026-12-18T16:52:03.666200"
+    "latest_fund_daily_retrieved_at": "2026-12-18T20:38:17.574573"
   },
   "flows": {
     "available": true,
@@ -1079,8 +1079,8 @@
           "cut": "total",
           "flow_usd": 9895042914.32,
           "prior_week_flow_usd": 3712973485.17,
-          "dv01_usd_per_bp": 4811623.81,
-          "spread_dv01_usd_per_bp": 510662.15,
+          "dv01_usd_per_bp": 4807793.53,
+          "spread_dv01_usd_per_bp": 510228.96,
           "has_proxied_spread_dv01": true,
           "n_funds": 71,
           "starting_aum_usd": 1229398053674.95,
@@ -1094,8 +1094,8 @@
           "cut": "ex_bills",
           "flow_usd": 6483195019.43,
           "prior_week_flow_usd": 457125389.17,
-          "dv01_usd_per_bp": 4769457.84,
-          "spread_dv01_usd_per_bp": 510662.15,
+          "dv01_usd_per_bp": 4765506.86,
+          "spread_dv01_usd_per_bp": 510228.96,
           "has_proxied_spread_dv01": true,
           "n_funds": 67,
           "starting_aum_usd": 1023931145729.95,
@@ -1109,8 +1109,8 @@
           "cut": "ex_bills_ex_muni",
           "flow_usd": 4744352486.13,
           "prior_week_flow_usd": 231596543.54,
-          "dv01_usd_per_bp": 3650295.42,
-          "spread_dv01_usd_per_bp": 510662.15,
+          "dv01_usd_per_bp": 3645716.36,
+          "spread_dv01_usd_per_bp": 510228.96,
           "has_proxied_spread_dv01": true,
           "n_funds": 59,
           "starting_aum_usd": 930768726147.29,
@@ -1124,8 +1124,8 @@
           "cut": "credit",
           "flow_usd": 2610132366.88,
           "prior_week_flow_usd": 632166509.47,
-          "dv01_usd_per_bp": 1642183.61,
-          "spread_dv01_usd_per_bp": 510662.15,
+          "dv01_usd_per_bp": 1642426.32,
+          "spread_dv01_usd_per_bp": 510228.96,
           "has_proxied_spread_dv01": true,
           "n_funds": 35,
           "starting_aum_usd": 397181919400.98,
@@ -1139,7 +1139,7 @@
           "cut": "rates",
           "flow_usd": 5522722487.14,
           "prior_week_flow_usd": 1916990883.4,
-          "dv01_usd_per_bp": 2165798.18,
+          "dv01_usd_per_bp": 2161926.25,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
           "n_funds": 28,
@@ -1154,7 +1154,7 @@
           "cut": "mixed_other",
           "flow_usd": 1762188060.3,
           "prior_week_flow_usd": 1163816092.3,
-          "dv01_usd_per_bp": 1003642.02,
+          "dv01_usd_per_bp": 1003440.96,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
           "n_funds": 8,
@@ -2046,11 +2046,11 @@
         }
       ],
       "last_date_by_issuer": {
+        "VanEck": "2026-12-17",
         "JPMorgan": "2026-12-17",
-        "iShares": "2026-12-17",
         "PIMCO": "2026-12-15",
         "Schwab": "2026-12-17",
-        "VanEck": "2026-12-17",
+        "iShares": "2026-12-17",
         "SSGA": "2026-12-17"
       },
       "largest_contributor": {
@@ -2573,15 +2573,15 @@
   "overlay_holdings": [
     {
       "ticker": "HYGW",
-      "asof_date": "2026-12-16",
+      "asof_date": "2026-12-17",
       "underlying_ticker": "HYG",
-      "weight_pct": 99.94
+      "weight_pct": 99.96
     },
     {
       "ticker": "LQDW",
-      "asof_date": "2026-12-16",
+      "asof_date": "2026-12-17",
       "underlying_ticker": "LQD",
-      "weight_pct": 100.12
+      "weight_pct": 100.03
     },
     {
       "ticker": "TLTW",
