@@ -1,4 +1,4 @@
-bondflows pipeline run — 2026-12-18T20:28:37.459909+00:00
+bondflows pipeline run — 2026-12-19T15:48:24.049326+00:00
 
 ===== backfill_gaps — OK =====
 
@@ -108,7 +108,7 @@ Historical coverage: 7075/9117 business-days (77.6%)
 
 ===== daily — OK =====
 
-Coverage: 90/124 (72.6%)
+Coverage: 91/124 (73.4%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -153,8 +153,7 @@ Coverage: 90/124 (72.6%)
     - TBT: no adapter built yet
     - UBT: no adapter built yet
   SSGA             21/21 (100%)
-  Schwab           6/7 (86%)
-    - SCHO: could not locate NAV/as-of-date on page
+  Schwab           7/7 (100%)
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
@@ -217,13 +216,13 @@ Traceback (most recent call last):
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
 
 ===== ssga_history — OK =====
-History since 2026-12-08: 0 rows inserted, 168 existing rows updated, 21/21 funds loaded.
+History since 2026-12-09: 0 rows inserted, 147 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 6658 fund_flows rows.
+Wrote 6659 fund_flows rows.
 
 ===== compute_analytics — OK =====
-Wrote 2233 flow_aggregates rows.
+Wrote 2252 flow_aggregates rows.
 
 ===== fetch_overlay_holdings — OK =====
 Wrote 3/3 overlay_holdings rows.
@@ -257,4 +256,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   e4505be..8d4c21c  master -> master
+   8d4c21c..dd5911d  master -> master
