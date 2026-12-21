@@ -1,4 +1,4 @@
-bondflows pipeline run — 2026-12-21T20:10:25.786710+00:00
+bondflows pipeline run — 2026-12-21T22:58:20.370713+00:00
 
 ===== backfill_gaps — OK =====
 
@@ -108,7 +108,7 @@ Historical coverage: 7075/9219 business-days (76.7%)
 
 ===== daily — OK =====
 
-Coverage: 74/124 (59.7%)
+Coverage: 75/124 (60.5%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -153,8 +153,7 @@ Coverage: 74/124 (59.7%)
     - TBT: no adapter built yet
     - UBT: no adapter built yet
   SSGA             21/21 (100%)
-  Schwab           6/7 (86%)
-    - SCHO: could not locate NAV/as-of-date on page
+  Schwab           7/7 (100%)
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
@@ -396,7 +395,7 @@ requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https:/
 History since 2026-12-11: 21 rows inserted, 105 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 6679 fund_flows rows.
+Wrote 6680 fund_flows rows.
 
 ===== compute_analytics — OK =====
 Wrote 2252 flow_aggregates rows.
@@ -433,4 +432,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   dd5911d..d715ebb  master -> master
+   d715ebb..7f1f3c1  master -> master
