@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T20:21:23.794437+00:00",
+  "generated_at": "2026-12-21T23:09:03.852571+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
-    "total_covered_today": 64,
+    "total_covered_today": 65,
     "by_issuer": {
       "iShares": {
         "expected": 32,
@@ -58,7 +58,7 @@
       "Schwab": {
         "expected": 7,
         "covered": 7,
-        "covered_today": 6
+        "covered_today": 7
       },
       "Janus Henderson": {
         "expected": 3,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-18",
-    "latest_fund_daily_retrieved_at": "2026-12-21T20:20:09.071313"
+    "latest_fund_daily_retrieved_at": "2026-12-21T23:07:46.565404"
   },
   "flows": {
     "available": true,
@@ -967,18 +967,18 @@
         "week_start": "2026-12-14",
         "week_end": "2026-12-18",
         "n_funds": 71,
-        "total": 11390453109.26,
-        "ex_bills": 8276140434.44,
-        "ex_bills_ex_muni": 6313686997.81,
+        "total": 11447645109.26,
+        "ex_bills": 8333332434.44,
+        "ex_bills_ex_muni": 6370878997.81,
         "credit": 3411762731.69,
-        "rates": 6172416879.07,
+        "rates": 6229608879.07,
         "mixed_other": 1806273498.5,
         "starting_aum_usd": 1229398053674.95,
         "n_funds_with_starting_aum": 71,
         "missing_starting_aum_tickers": [],
         "starting_aum_asof_min": "2026-12-11",
         "starting_aum_asof_max": "2026-12-11",
-        "flow_bps_of_starting_aum": 92.65065187968493,
+        "flow_bps_of_starting_aum": 93.11585515399499,
         "session_coverage": {
           "status": "partial",
           "expected_flow_dates": [
@@ -996,7 +996,6 @@
             "MINT",
             "MUNI",
             "PYLD",
-            "SCHO",
             "ZROZ"
           ],
           "late_start_tickers": [],
@@ -1030,6 +1029,7 @@
             "QLTA",
             "SCHI",
             "SCHJ",
+            "SCHO",
             "SCHP",
             "SCHQ",
             "SCHR",
@@ -1059,9 +1059,9 @@
       "headline": [
         {
           "cut": "total",
-          "flow_usd": 11390453109.26,
+          "flow_usd": 11447645109.26,
           "prior_week_flow_usd": 3712973485.17,
-          "dv01_usd_per_bp": 6451150.64,
+          "dv01_usd_per_bp": 6461445.2,
           "spread_dv01_usd_per_bp": 802286.31,
           "has_proxied_spread_dv01": true,
           "n_funds": 71,
@@ -1070,13 +1070,13 @@
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-11",
           "starting_aum_asof_max": "2026-12-11",
-          "flow_bps_of_starting_aum": 92.65065187968493
+          "flow_bps_of_starting_aum": 93.11585515399499
         },
         {
           "cut": "ex_bills",
-          "flow_usd": 8276140434.44,
+          "flow_usd": 8333332434.44,
           "prior_week_flow_usd": 457125389.17,
-          "dv01_usd_per_bp": 6414413.78,
+          "dv01_usd_per_bp": 6424708.34,
           "spread_dv01_usd_per_bp": 802286.31,
           "has_proxied_spread_dv01": true,
           "n_funds": 67,
@@ -1085,13 +1085,13 @@
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-11",
           "starting_aum_asof_max": "2026-12-11",
-          "flow_bps_of_starting_aum": 80.82711878580493
+          "flow_bps_of_starting_aum": 81.38567196819912
         },
         {
           "cut": "ex_bills_ex_muni",
-          "flow_usd": 6313686997.81,
+          "flow_usd": 6370878997.81,
           "prior_week_flow_usd": 231596543.54,
-          "dv01_usd_per_bp": 5225638.41,
+          "dv01_usd_per_bp": 5235932.97,
           "spread_dv01_usd_per_bp": 802286.31,
           "has_proxied_spread_dv01": true,
           "n_funds": 59,
@@ -1100,7 +1100,7 @@
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-11",
           "starting_aum_asof_max": "2026-12-11",
-          "flow_bps_of_starting_aum": 67.83303757899239
+          "flow_bps_of_starting_aum": 68.44749741625759
         },
         {
           "cut": "credit",
@@ -1119,9 +1119,9 @@
         },
         {
           "cut": "rates",
-          "flow_usd": 6172416879.07,
+          "flow_usd": 6229608879.07,
           "prior_week_flow_usd": 1916990883.4,
-          "dv01_usd_per_bp": 3413675.15,
+          "dv01_usd_per_bp": 3423969.71,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
           "n_funds": 28,
@@ -1130,7 +1130,7 @@
           "missing_starting_aum_tickers": [],
           "starting_aum_asof_min": "2026-12-11",
           "starting_aum_asof_max": "2026-12-11",
-          "flow_bps_of_starting_aum": 107.87769259031857
+          "flow_bps_of_starting_aum": 108.87725906735716
         },
         {
           "cut": "mixed_other",
@@ -1165,7 +1165,6 @@
           "MINT",
           "MUNI",
           "PYLD",
-          "SCHO",
           "ZROZ"
         ],
         "late_start_tickers": [],
@@ -1199,6 +1198,7 @@
           "QLTA",
           "SCHI",
           "SCHJ",
+          "SCHO",
           "SCHP",
           "SCHQ",
           "SCHR",
@@ -1225,7 +1225,7 @@
       "missing_starting_aum_tickers": [],
       "starting_aum_asof_min": "2026-12-11",
       "starting_aum_asof_max": "2026-12-11",
-      "flow_bps_of_starting_aum": 92.65065187968493,
+      "flow_bps_of_starting_aum": 93.11585515399499,
       "by_fund": [
         {
           "ticker": "BIL",
@@ -1646,6 +1646,17 @@
           "ogr": -0.003023029637941372
         },
         {
+          "ticker": "SCHO",
+          "issuer": "Schwab",
+          "sleeve": "ust_short",
+          "flow_usd": 50013000.0,
+          "days": 2,
+          "start_tna": 15190249858.55,
+          "from_date": "2026-12-11",
+          "to_date": "2026-12-18",
+          "ogr": 0.003292440905562171
+        },
+        {
           "ticker": "SHY",
           "issuer": "iShares",
           "sleeve": "ust_short",
@@ -1866,17 +1877,6 @@
           "ogr": 0.0005864853971376865
         },
         {
-          "ticker": "SCHO",
-          "issuer": "Schwab",
-          "sleeve": "ust_short",
-          "flow_usd": -7179000.0,
-          "days": 1,
-          "start_tna": 15190249858.55,
-          "from_date": "2026-12-11",
-          "to_date": "2026-12-14",
-          "ogr": -0.0004726057877158104
-        },
-        {
           "ticker": "ZROZ",
           "issuer": "PIMCO",
           "sleeve": "ust_long",
@@ -2011,16 +2011,16 @@
       ],
       "last_date_by_issuer": {
         "PIMCO": "2026-12-15",
-        "Schwab": "2026-12-18",
-        "iShares": "2026-12-18",
         "VanEck": "2026-12-18",
+        "JPMorgan": "2026-12-18",
         "SSGA": "2026-12-18",
-        "JPMorgan": "2026-12-18"
+        "iShares": "2026-12-18",
+        "Schwab": "2026-12-18"
       },
       "largest_contributor": {
         "ticker": "BIL",
         "flow_usd": 1592578105.48,
-        "total_ex_largest": 9797875003.78
+        "total_ex_largest": 9855067003.78
       }
     },
     "sleeves_recent": {
@@ -2084,7 +2084,7 @@
         },
         {
           "cut": "ust_short",
-          "flow_usd": 48279215.4,
+          "flow_usd": 105471215.4,
           "n_funds": 3
         },
         {
@@ -2593,6 +2593,6 @@
     }
   ],
   "notable": [
-    "Today's coverage 64/106 (60.4%) is below the 90.0% threshold"
+    "Today's coverage 65/106 (61.3%) is below the 90.0% threshold"
   ]
 }
