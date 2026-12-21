@@ -1,114 +1,114 @@
-bondflows pipeline run — 2026-12-19T15:48:24.049326+00:00
+bondflows pipeline run — 2026-12-21T20:10:25.786710+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 7075/9117 business-days (77.6%)
-  - AGG: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-17, 2026-12-18
-  - ANGL: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - BIL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - BKLN: 63 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+58 more)
-  - BND: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - BNDX: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
-  - BOND: 41 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+36 more)
-  - BWX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - CLOI: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - CMF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - CWB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - EBND: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - EDV: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - EMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - EMLC: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - FALN: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - GNMA: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - GOVT: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - GOVZ: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-08, 2026-12-17, 2026-12-18
-  - GSY: 63 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+58 more)
-  - HYD: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - HYG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - HYGW: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - HYMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IAGG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - ICLO: 63 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+58 more)
-  - ICSH: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - ICVT: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IEF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IEI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IGIB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IGLB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IGOV: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IGSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - IUSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - JCPB: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - JMUB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - JNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - JPST: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - LQD: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - LQDW: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - LTPZ: 41 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+36 more)
-  - MBB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - MINT: 42 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+37 more)
-  - MUB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - MUNI: 41 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+36 more)
-  - NEAR: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - NYF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - PCY: 63 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+58 more)
-  - PFF: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - PYLD: 42 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+37 more)
-  - PZA: 63 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+58 more)
-  - QLTA: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SCHI: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - SCHJ: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - SCHO: 52 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+47 more)
-  - SCHP: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - SCHQ: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - SCHR: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - SCHZ: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - SGOV: 6 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-08, 2026-12-17 (+1 more)
-  - SHM: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SHV: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SHY: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SHYG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SJNK: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPAB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPIB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPLB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPMB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPSB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPTI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SPTS: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SRLN: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - STIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - SUB: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TFI: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TFLO: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TIP: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TIPX: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TLH: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TLT: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TLTW: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - TOTL: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - USHY: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - USIG: 4 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18
-  - VBIL: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VCIT: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VCLT: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VCSH: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VGIT: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VGLT: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VGSH: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VMBS: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - VTEB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VTES: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VTIP: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
-  - VUSB: 40 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+35 more)
-  - VWOB: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
-  - ZROZ: 41 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+36 more)
+Historical coverage: 7075/9219 business-days (76.7%)
+  - AGG: 6 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-17, 2026-12-18 (+1 more)
+  - ANGL: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - BIL: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - BKLN: 64 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+59 more)
+  - BND: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - BNDX: 43 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+38 more)
+  - BOND: 42 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+37 more)
+  - BWX: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - CLOI: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - CMF: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - CWB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - EBND: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - EDV: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - EMB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - EMLC: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - FALN: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - GNMA: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - GOVT: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - GOVZ: 6 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-08, 2026-12-17, 2026-12-18 (+1 more)
+  - GSY: 64 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+59 more)
+  - HYD: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - HYG: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - HYGW: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - HYMB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IAGG: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - ICLO: 64 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+59 more)
+  - ICSH: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - ICVT: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IEF: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IEI: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IGIB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IGLB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IGOV: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IGSB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - IUSB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - JCPB: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - JMUB: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - JNK: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - JPST: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - LQD: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - LQDW: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - LTPZ: 42 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+37 more)
+  - MBB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - MINT: 43 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+38 more)
+  - MUB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - MUNI: 42 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+37 more)
+  - NEAR: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - NYF: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - PCY: 64 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+59 more)
+  - PFF: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - PYLD: 43 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+38 more)
+  - PZA: 64 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+59 more)
+  - QLTA: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SCHI: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - SCHJ: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - SCHO: 53 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+48 more)
+  - SCHP: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - SCHQ: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - SCHR: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - SCHZ: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - SGOV: 7 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-08, 2026-12-17 (+2 more)
+  - SHM: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SHV: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SHY: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SHYG: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SJNK: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPAB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPIB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPIP: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPLB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPMB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPSB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPTI: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPTL: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SPTS: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SRLN: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - STIP: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - SUB: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TFI: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TFLO: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TIP: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TIPX: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TLH: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TLT: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TLTW: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - TOTL: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - USHY: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - USIG: 5 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21
+  - VBIL: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - VCIT: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - VCLT: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - VCSH: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - VGIT: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - VGLT: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - VGSH: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - VMBS: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - VTEB: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - VTES: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - VTIP: 43 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+38 more)
+  - VUSB: 41 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+36 more)
+  - VWOB: 42 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+37 more)
+  - ZROZ: 42 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+37 more)
 
 ===== daily — OK =====
 
-Coverage: 91/124 (73.4%)
+Coverage: 74/124 (59.7%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -153,17 +153,194 @@ Coverage: 91/124 (73.4%)
     - TBT: no adapter built yet
     - UBT: no adapter built yet
   SSGA             21/21 (100%)
-  Schwab           7/7 (100%)
+  Schwab           6/7 (86%)
+    - SCHO: could not locate NAV/as-of-date on page
   Simplify         0/1 (0%)
     - MTBA: no adapter built yet
   VanEck           4/4 (100%)
-  Vanguard         16/16 (100%)
+  Vanguard         0/16 (0%)
+    - BND: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/0928/pricing/closing
+    - BNDX: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3711/pricing/closing
+    - EDV: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/0930/pricing/closing
+    - VBIL: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/V042/pricing/closing
+    - VCIT: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3146/pricing/closing
+    - VCLT: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3147/pricing/closing
+    - VCSH: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3145/pricing/closing
+    - VGIT: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3143/pricing/closing
+    - VGLT: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3144/pricing/closing
+    - VGSH: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3142/pricing/closing
+    - VMBS: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3148/pricing/closing
+    - VTEB: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/4391/pricing/closing
+    - VTES: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/V014/pricing/closing
+    - VTIP: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3365/pricing/closing
+    - VUSB: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/0931/pricing/closing
+    - VWOB: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3820/pricing/closing
   WisdomTree       0/1 (0%)
     - USFR: no adapter built yet
   iShares          40/40 (100%)
   iShares/BlackRock 0/2 (0%)
     - BINC: no adapter built yet
     - CLOA: no adapter built yet
+ERROR bondflows.sources.base: Vanguard: VBIL failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/V042/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VUSB failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/0931/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VGSH failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3142/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VGIT failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3143/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VGLT failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3144/pricing/closing
+ERROR bondflows.sources.base: Vanguard: EDV failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/0930/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VTIP failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3365/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VMBS failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3148/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VCIT failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3146/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VCSH failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3145/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VCLT failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3147/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VWOB failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3820/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VTEB failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/4391/pricing/closing
+ERROR bondflows.sources.base: Vanguard: VTES failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/V014/pricing/closing
+ERROR bondflows.sources.base: Vanguard: BND failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/0928/pricing/closing
+ERROR bondflows.sources.base: Vanguard: BNDX failed
+Traceback (most recent call last):
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
+    result = self.fetch_one(ticker, identifiers.get(ticker))
+  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/vanguard.py", line 88, in fetch_one
+    closing_resp.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3711/pricing/closing
 ERROR bondflows.sources.base: Invesco: GSY failed
 Traceback (most recent call last):
   File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
@@ -216,10 +393,10 @@ Traceback (most recent call last):
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
 
 ===== ssga_history — OK =====
-History since 2026-12-09: 0 rows inserted, 147 existing rows updated, 21/21 funds loaded.
+History since 2026-12-11: 21 rows inserted, 105 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 6659 fund_flows rows.
+Wrote 6679 fund_flows rows.
 
 ===== compute_analytics — OK =====
 Wrote 2252 flow_aggregates rows.
@@ -231,7 +408,7 @@ Wrote 3/3 overlay_holdings rows.
 Wrote 6/6 mbs_weights rows.
 
 ===== compute_mbs_flows — OK =====
-Wrote 353 mbs_implied_flows rows.
+Wrote 355 mbs_implied_flows rows.
 
 ===== fetch_ici_weekly — FAILED (exit 1) =====
 Traceback (most recent call last):
@@ -256,4 +433,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   8d4c21c..dd5911d  master -> master
+   dd5911d..d715ebb  master -> master

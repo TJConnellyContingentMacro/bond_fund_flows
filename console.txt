@@ -1,5 +1,5 @@
-[master dd5911d] Automated: refresh dashboard snapshot (2026-12-19)
- 1 file changed, 447 insertions(+), 440 deletions(-)
+[master d715ebb] Automated: refresh dashboard snapshot (2026-12-21)
+ 1 file changed, 235 insertions(+), 278 deletions(-)
 [backfill_gaps] OK
 [daily] OK
 [ssga_history] OK
@@ -13,8 +13,8 @@
 [export_dashboard_snapshot] OK
 [push_snapshot] OK
 
-Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261219.log
+Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261221.log
 
 ALERTS:
   - Step 'fetch_ici_weekly' exited non-zero — see logs/ for its output
-  - Coverage 91/124 (73.4%) is below the 90.0% threshold
+  - Coverage 74/124 (59.7%) is below the 90.0% threshold
