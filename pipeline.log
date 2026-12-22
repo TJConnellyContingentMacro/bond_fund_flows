@@ -1,4 +1,4 @@
-bondflows pipeline run — 2026-12-22T17:55:46.688410+00:00
+bondflows pipeline run — 2026-12-22T21:24:44.889646+00:00
 
 ===== backfill_gaps — OK =====
 
@@ -433,4 +433,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   7f1f3c1..1ad0d40  master -> master
+   1ad0d40..766a92a  master -> master
