@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:06:14.934987+00:00",
+  "generated_at": "2026-12-22T21:35:14.893554+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-21",
-    "latest_fund_daily_retrieved_at": "2026-12-22T18:05:11.483024"
+    "latest_fund_daily_retrieved_at": "2026-12-22T21:34:04.929727"
   },
   "flows": {
     "available": true,
@@ -1503,23 +1503,12 @@
           "ogr": 0.0
         },
         {
-          "ticker": "SPLB",
+          "ticker": "TIPX",
           "issuer": "SSGA",
-          "sleeve": "ig_corp",
+          "sleeve": "tips",
           "flow_usd": 0.0,
           "days": 1,
-          "start_tna": 1193963587.98,
-          "from_date": "2026-12-18",
-          "to_date": "2026-12-21",
-          "ogr": 0.0
-        },
-        {
-          "ticker": "EBND",
-          "issuer": "SSGA",
-          "sleeve": "em_debt",
-          "flow_usd": 0.0,
-          "days": 1,
-          "start_tna": 2221943270.08,
+          "start_tna": 2149345516.59,
           "from_date": "2026-12-18",
           "to_date": "2026-12-21",
           "ogr": 0.0
@@ -1536,12 +1525,23 @@
           "ogr": 0.0
         },
         {
-          "ticker": "TIPX",
+          "ticker": "EBND",
           "issuer": "SSGA",
-          "sleeve": "tips",
+          "sleeve": "em_debt",
           "flow_usd": 0.0,
           "days": 1,
-          "start_tna": 2149345516.59,
+          "start_tna": 2221943270.08,
+          "from_date": "2026-12-18",
+          "to_date": "2026-12-21",
+          "ogr": 0.0
+        },
+        {
+          "ticker": "SPLB",
+          "issuer": "SSGA",
+          "sleeve": "ig_corp",
+          "flow_usd": 0.0,
+          "days": 1,
+          "start_tna": 1193963587.98,
           "from_date": "2026-12-18",
           "to_date": "2026-12-21",
           "ogr": 0.0
@@ -2276,10 +2276,10 @@
       {
         "ticker": "MBB",
         "flow_date": "2026-12-21",
-        "implied_mbs_flow_usd": -34326644.13,
+        "implied_mbs_flow_usd": -34319383.07,
         "flow_usd": -36305282.0,
-        "mbs_weight_pct": 94.55,
-        "weight_date": "2026-12-18"
+        "mbs_weight_pct": 94.53,
+        "weight_date": "2026-12-16"
       },
       {
         "ticker": "SPMB",
@@ -2300,20 +2300,20 @@
       {
         "ticker": "GNMA",
         "flow_date": "2026-12-21",
-        "implied_mbs_flow_usd": 2093969.19,
+        "implied_mbs_flow_usd": 2093333.62,
         "flow_usd": 2118544.3,
-        "mbs_weight_pct": 98.84,
-        "weight_date": "2026-12-18"
+        "mbs_weight_pct": 98.81,
+        "weight_date": "2026-12-16"
       }
     ],
     "implied_mbs_by_date": [
       {
         "flow_date": "2026-12-21",
         "n_funds": 6,
-        "implied_mbs_flow_usd": 112433796.03
+        "implied_mbs_flow_usd": 112440421.52
       }
     ],
-    "implied_mbs_total": 112433796.03,
+    "implied_mbs_total": 112440421.52,
     "missing": [
       {
         "issuer": "Vanguard",
@@ -2675,9 +2675,9 @@
   "mbs_weights": [
     {
       "ticker": "GNMA",
-      "asof_date": "2026-12-18",
+      "asof_date": "2026-12-21",
       "source": "iShares",
-      "mbs_weight_pct": 98.84
+      "mbs_weight_pct": 98.87
     },
     {
       "ticker": "SPMB",
@@ -2687,7 +2687,7 @@
     },
     {
       "ticker": "MBB",
-      "asof_date": "2026-12-18",
+      "asof_date": "2026-12-21",
       "source": "iShares",
       "mbs_weight_pct": 94.55
     },
