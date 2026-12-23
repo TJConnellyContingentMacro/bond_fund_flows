@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T18:01:21.747669+00:00",
+  "generated_at": "2026-12-23T21:27:03.417957+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
-    "total_covered_today": 64,
+    "total_covered_today": 65,
     "by_issuer": {
       "iShares": {
         "expected": 32,
@@ -58,7 +58,7 @@
       "Schwab": {
         "expected": 7,
         "covered": 7,
-        "covered_today": 6
+        "covered_today": 7
       },
       "Janus Henderson": {
         "expected": 3,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-22",
-    "latest_fund_daily_retrieved_at": "2026-12-23T18:00:14.360102"
+    "latest_fund_daily_retrieved_at": "2026-12-23T21:25:48.642487"
   },
   "flows": {
     "available": true,
@@ -1132,6 +1132,7 @@
             "QLTA",
             "SCHI",
             "SCHJ",
+            "SCHO",
             "SCHP",
             "SCHQ",
             "SCHR",
@@ -1312,6 +1313,7 @@
           "QLTA",
           "SCHI",
           "SCHJ",
+          "SCHO",
           "SCHP",
           "SCHQ",
           "SCHR",
@@ -1941,6 +1943,19 @@
         "flag": "imputed",
         "issuer": "iShares",
         "sleeve": "ust_ultrashort"
+      },
+      {
+        "ticker": "SCHO",
+        "prior_date": "2026-12-14",
+        "flow_date": "2026-12-22",
+        "flow_usd": 78606000.0,
+        "organic_growth_rate": 0.005173,
+        "dv01_usd_per_bp": 14149.08,
+        "spread_dv01_usd_per_bp": null,
+        "spread_dv01_is_proxied": null,
+        "flag": "imputed",
+        "issuer": "Schwab",
+        "sleeve": "ust_short"
       },
       {
         "ticker": "SCHP",
@@ -2711,6 +2726,6 @@
     }
   ],
   "notable": [
-    "Today's coverage 64/106 (60.4%) is below the 90.0% threshold"
+    "Today's coverage 65/106 (61.3%) is below the 90.0% threshold"
   ]
 }
