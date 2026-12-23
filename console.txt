@@ -1,5 +1,5 @@
-[master 766a92a] Automated: refresh dashboard snapshot (2026-12-22)
- 1 file changed, 25 insertions(+), 25 deletions(-)
+[master 06be32d] Automated: refresh dashboard snapshot (2026-12-23)
+ 1 file changed, 481 insertions(+), 481 deletions(-)
 [backfill_gaps] OK
 [daily] OK
 [ssga_history] OK
@@ -13,7 +13,7 @@
 [export_dashboard_snapshot] OK
 [push_snapshot] OK
 
-Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261222.log
+Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261223.log
 
 ALERTS:
   - Step 'fetch_ici_weekly' exited non-zero — see logs/ for its output
