@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T17:49:15.633864+00:00",
+  "generated_at": "2026-12-24T21:28:01.631342+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
-    "total_covered_today": 64,
+    "total_covered_today": 61,
     "by_issuer": {
       "iShares": {
         "expected": 32,
@@ -43,7 +43,7 @@
       "JPMorgan": {
         "expected": 3,
         "covered": 3,
-        "covered_today": 3
+        "covered_today": 0
       },
       "PIMCO": {
         "expected": 6,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-23",
-    "latest_fund_daily_retrieved_at": "2026-12-24T17:48:01.899077"
+    "latest_fund_daily_retrieved_at": "2026-12-24T21:26:44.831123"
   },
   "flows": {
     "available": true,
@@ -1122,9 +1122,6 @@
             "IGLB",
             "IGSB",
             "IUSB",
-            "JCPB",
-            "JMUB",
-            "JPST",
             "LQD",
             "MBB",
             "MUB",
@@ -1302,9 +1299,6 @@
           "IGLB",
           "IGSB",
           "IUSB",
-          "JCPB",
-          "JMUB",
-          "JPST",
           "LQD",
           "MBB",
           "MUB",
@@ -1956,19 +1950,6 @@
         "sleeve": "ust_long"
       },
       {
-        "ticker": "JPST",
-        "prior_date": "2026-12-16",
-        "flow_date": "2026-12-23",
-        "flow_usd": 88026832.25,
-        "organic_growth_rate": 0.002101,
-        "dv01_usd_per_bp": 5017.53,
-        "spread_dv01_usd_per_bp": null,
-        "spread_dv01_is_proxied": null,
-        "flag": "imputed",
-        "issuer": "JPMorgan",
-        "sleeve": "ultrashort_credit"
-      },
-      {
         "ticker": "ICSH",
         "prior_date": "2026-12-16",
         "flow_date": "2026-12-23",
@@ -1980,19 +1961,6 @@
         "flag": "imputed",
         "issuer": "iShares",
         "sleeve": "ultrashort_credit"
-      },
-      {
-        "ticker": "JCPB",
-        "prior_date": "2026-12-16",
-        "flow_date": "2026-12-23",
-        "flow_usd": 67595886.0,
-        "organic_growth_rate": 0.003674,
-        "dv01_usd_per_bp": 39678.79,
-        "spread_dv01_usd_per_bp": null,
-        "spread_dv01_is_proxied": null,
-        "flag": "imputed",
-        "issuer": "JPMorgan",
-        "sleeve": "active_multisector"
       },
       {
         "ticker": "HYD",
@@ -2058,19 +2026,6 @@
         "flag": "imputed",
         "issuer": "iShares",
         "sleeve": "ust_ultrashort"
-      },
-      {
-        "ticker": "JMUB",
-        "prior_date": "2026-12-16",
-        "flow_date": "2026-12-23",
-        "flow_usd": 45419931.3,
-        "organic_growth_rate": 0.005001,
-        "dv01_usd_per_bp": 30022.57,
-        "spread_dv01_usd_per_bp": null,
-        "spread_dv01_is_proxied": null,
-        "flag": "imputed",
-        "issuer": "JPMorgan",
-        "sleeve": "muni"
       },
       {
         "ticker": "ANGL",
@@ -2260,10 +2215,10 @@
       {
         "ticker": "AGG",
         "flow_date": "2026-12-23",
-        "implied_mbs_flow_usd": 117002670.71,
+        "implied_mbs_flow_usd": 116255390.88,
         "flow_usd": 533771308.0,
-        "mbs_weight_pct": 21.92,
-        "weight_date": "2026-12-22"
+        "mbs_weight_pct": 21.78,
+        "weight_date": "2026-12-16"
       },
       {
         "ticker": "IUSB",
@@ -2292,10 +2247,10 @@
       {
         "ticker": "GNMA",
         "flow_date": "2026-12-23",
-        "implied_mbs_flow_usd": 2095159.11,
+        "implied_mbs_flow_usd": 2094311.3,
         "flow_usd": 2119533.75,
-        "mbs_weight_pct": 98.85,
-        "weight_date": "2026-12-22"
+        "mbs_weight_pct": 98.81,
+        "weight_date": "2026-12-16"
       },
       {
         "ticker": "SPMB",
@@ -2310,10 +2265,10 @@
       {
         "flow_date": "2026-12-23",
         "n_funds": 6,
-        "implied_mbs_flow_usd": 149875124.35
+        "implied_mbs_flow_usd": 149126996.71
       }
     ],
-    "implied_mbs_total": 149875124.35,
+    "implied_mbs_total": 149126996.71,
     "missing": [
       {
         "issuer": "Vanguard",
@@ -2667,9 +2622,9 @@
     },
     {
       "ticker": "TLTW",
-      "asof_date": "2026-12-22",
+      "asof_date": "2026-12-23",
       "underlying_ticker": "TLT",
-      "weight_pct": 99.97
+      "weight_pct": 99.95
     }
   ],
   "mbs_weights": [
@@ -2681,9 +2636,9 @@
     },
     {
       "ticker": "GNMA",
-      "asof_date": "2026-12-22",
+      "asof_date": "2026-12-23",
       "source": "iShares",
-      "mbs_weight_pct": 98.85
+      "mbs_weight_pct": 98.86
     },
     {
       "ticker": "MBB",
@@ -2699,9 +2654,9 @@
     },
     {
       "ticker": "AGG",
-      "asof_date": "2026-12-22",
+      "asof_date": "2026-12-23",
       "source": "iShares",
-      "mbs_weight_pct": 21.92
+      "mbs_weight_pct": 21.93
     },
     {
       "ticker": "IUSB",
@@ -2711,6 +2666,6 @@
     }
   ],
   "notable": [
-    "Today's coverage 64/106 (60.4%) is below the 90.0% threshold"
+    "Today's coverage 61/106 (57.5%) is below the 90.0% threshold"
   ]
 }
