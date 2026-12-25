@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:48:13.655479+00:00",
+  "generated_at": "2026-12-25T21:28:05.513587+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-24",
-    "latest_fund_daily_retrieved_at": "2026-12-25T17:47:11.372272"
+    "latest_fund_daily_retrieved_at": "2026-12-25T21:26:49.758633"
   },
   "flows": {
     "available": true,
@@ -2260,10 +2260,10 @@
       {
         "ticker": "AGG",
         "flow_date": "2026-12-24",
-        "implied_mbs_flow_usd": 117028567.1,
+        "implied_mbs_flow_usd": 116228098.1,
         "flow_usd": 533645996.8,
-        "mbs_weight_pct": 21.93,
-        "weight_date": "2026-12-23"
+        "mbs_weight_pct": 21.78,
+        "weight_date": "2026-12-16"
       },
       {
         "ticker": "IUSB",
@@ -2310,7 +2310,7 @@
       {
         "flow_date": "2026-12-24",
         "n_funds": 4,
-        "implied_mbs_flow_usd": 159969059.04
+        "implied_mbs_flow_usd": 159168590.04
       },
       {
         "flow_date": "2026-12-23",
@@ -2318,7 +2318,7 @@
         "implied_mbs_flow_usd": -5747716.76
       }
     ],
-    "implied_mbs_total": 154221342.28,
+    "implied_mbs_total": 153420873.28,
     "missing": [
       {
         "issuer": "Vanguard",
@@ -2704,9 +2704,9 @@
     },
     {
       "ticker": "AGG",
-      "asof_date": "2026-12-23",
+      "asof_date": "2026-12-24",
       "source": "iShares",
-      "mbs_weight_pct": 21.93
+      "mbs_weight_pct": 21.9
     },
     {
       "ticker": "IUSB",
