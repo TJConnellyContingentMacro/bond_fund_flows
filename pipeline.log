@@ -1,114 +1,114 @@
-bondflows pipeline run — 2026-12-24T21:15:24.442580+00:00
+bondflows pipeline run — 2026-12-25T17:37:50.171261+00:00
 
 ===== backfill_gaps — OK =====
 
-Historical coverage: 7075/9525 business-days (74.3%)
-  - AGG: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-17, 2026-12-18 (+4 more)
-  - ANGL: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - BIL: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - BKLN: 67 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+62 more)
-  - BND: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - BNDX: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
-  - BOND: 45 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+40 more)
-  - BWX: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - CLOI: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - CMF: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - CWB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - EBND: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - EDV: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - EMB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - EMLC: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - FALN: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - GNMA: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - GOVT: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - GOVZ: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-08, 2026-12-17, 2026-12-18 (+4 more)
-  - GSY: 67 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+62 more)
-  - HYD: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - HYG: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - HYGW: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - HYMB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IAGG: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - ICLO: 67 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+62 more)
-  - ICSH: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - ICVT: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IEF: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IEI: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IGIB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IGLB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IGOV: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IGSB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - IUSB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - JCPB: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - JMUB: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - JNK: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - JPST: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - LQD: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - LQDW: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - LTPZ: 45 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+40 more)
-  - MBB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - MINT: 46 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+41 more)
-  - MUB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - MUNI: 45 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+40 more)
-  - NEAR: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - NYF: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - PCY: 67 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+62 more)
-  - PFF: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - PYLD: 46 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+41 more)
-  - PZA: 67 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+62 more)
-  - QLTA: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SCHI: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - SCHJ: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - SCHO: 56 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+51 more)
-  - SCHP: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - SCHQ: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - SCHR: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - SCHZ: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - SGOV: 10 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-08, 2026-12-17 (+5 more)
-  - SHM: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SHV: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SHY: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SHYG: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SJNK: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPAB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPIB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPIP: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPLB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPMB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPSB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPTI: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPTL: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SPTS: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SRLN: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - STIP: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - SUB: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TFI: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TFLO: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TIP: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TIPX: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TLH: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TLT: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TLTW: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - TOTL: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - USHY: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - USIG: 8 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+3 more)
-  - VBIL: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - VCIT: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - VCLT: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - VCSH: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - VGIT: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - VGLT: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - VGSH: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - VMBS: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - VTEB: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - VTES: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - VTIP: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
-  - VUSB: 44 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+39 more)
-  - VWOB: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
-  - ZROZ: 45 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+40 more)
+Historical coverage: 7075/9627 business-days (73.5%)
+  - AGG: 10 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-17, 2026-12-18 (+5 more)
+  - ANGL: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - BIL: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - BKLN: 68 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+63 more)
+  - BND: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - BNDX: 47 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+42 more)
+  - BOND: 46 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+41 more)
+  - BWX: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - CLOI: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - CMF: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - CWB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - EBND: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - EDV: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - EMB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - EMLC: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - FALN: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - GNMA: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - GOVT: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - GOVZ: 10 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-08, 2026-12-17, 2026-12-18 (+5 more)
+  - GSY: 68 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+63 more)
+  - HYD: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - HYG: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - HYGW: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - HYMB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IAGG: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - ICLO: 68 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+63 more)
+  - ICSH: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - ICVT: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IEF: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IEI: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IGIB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IGLB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IGOV: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IGSB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - IUSB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - JCPB: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - JMUB: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - JNK: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - JPST: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - LQD: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - LQDW: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - LTPZ: 46 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+41 more)
+  - MBB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - MINT: 47 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+42 more)
+  - MUB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - MUNI: 46 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+41 more)
+  - NEAR: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - NYF: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - PCY: 68 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+63 more)
+  - PFF: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - PYLD: 47 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+42 more)
+  - PZA: 68 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25 (+63 more)
+  - QLTA: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SCHI: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - SCHJ: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - SCHO: 57 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+52 more)
+  - SCHP: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - SCHQ: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - SCHR: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - SCHZ: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - SGOV: 11 gap day(s) — 2026-09-07, 2026-11-26, 2026-11-30, 2026-12-08, 2026-12-17 (+6 more)
+  - SHM: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SHV: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SHY: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SHYG: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SJNK: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPAB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPIB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPIP: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPLB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPMB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPSB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPTI: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPTL: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SPTS: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SRLN: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - STIP: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - SUB: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TFI: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TFLO: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TIP: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TIPX: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TLH: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TLT: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TLTW: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - TOTL: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - USHY: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - USIG: 9 gap day(s) — 2026-09-07, 2026-11-26, 2026-12-17, 2026-12-18, 2026-12-21 (+4 more)
+  - VBIL: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - VCIT: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - VCLT: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - VCSH: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - VGIT: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - VGLT: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - VGSH: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - VMBS: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - VTEB: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - VTES: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - VTIP: 47 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+42 more)
+  - VUSB: 45 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+40 more)
+  - VWOB: 46 gap day(s) — 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-28 (+41 more)
+  - ZROZ: 46 gap day(s) — 2026-09-18, 2026-09-21, 2026-09-22, 2026-09-23, 2026-09-25 (+41 more)
 
 ===== daily — OK =====
 
-Coverage: 71/124 (57.3%)
+Coverage: 74/124 (59.7%)
   BondBloxx        0/1 (0%)
     - XHLF: no adapter built yet
   DWS/Xtrackers    0/1 (0%)
@@ -136,10 +136,7 @@ Coverage: 71/124 (57.3%)
     - ICLO: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090A721/prices?idType=cusip&variationType=priceListing&productType=ETF
     - PCY: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E784/prices?idType=cusip&variationType=priceListing&productType=ETF
     - PZA: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
-  JPMorgan         0/3 (0%)
-    - JCPB: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
-    - JMUB: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
-    - JPST: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
+  JPMorgan         3/3 (100%)
   Janus Henderson  0/3 (0%)
     - JAAA: no adapter built yet
     - JBBB: no adapter built yet
@@ -344,234 +341,6 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://advisors.vanguard.com/investments/products/api/funds/3711/pricing/closing
-ERROR bondflows.sources.base: JPMorgan: JPST failed
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connection.py", line 664, in getresponse
-    httplib_response = super().getresponse()
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 1478, in getresponse
-    response.begin()
-    ~~~~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ~~~~~~~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 304, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/socket.py", line 723, in readinto
-    return self._sock.recv_into(b)
-           ~~~~~~~~~~~~~~~~~~~~^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1315, in recv_into
-    return self.read(nbytes, buffer)
-           ~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1149, in read
-    return self._sslobj.read(len, buffer)
-           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-        method=request.method,
-    ...<9 lines>...
-        chunked=chunked,
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 837, in urlopen
-    retries = retries.increment(
-        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/retry.py", line 519, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-        conn,
-    ...<10 lines>...
-        **response_kw,
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-        self, url, f"Read timed out. (read timeout={timeout_value})"
-    ) from err
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
-    result = self.fetch_one(ticker, identifiers.get(ticker))
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/jpmorgan.py", line 73, in fetch_one
-    product_resp = self._session.get(PRODUCT_DATA_URL.format(cusip=cusip), timeout=30)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 671, in get
-    return self.request("GET", url, params=params, **kwargs)
-           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
-ERROR bondflows.sources.base: JPMorgan: JMUB failed
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connection.py", line 664, in getresponse
-    httplib_response = super().getresponse()
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 1478, in getresponse
-    response.begin()
-    ~~~~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ~~~~~~~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 304, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/socket.py", line 723, in readinto
-    return self._sock.recv_into(b)
-           ~~~~~~~~~~~~~~~~~~~~^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1315, in recv_into
-    return self.read(nbytes, buffer)
-           ~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1149, in read
-    return self._sslobj.read(len, buffer)
-           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-        method=request.method,
-    ...<9 lines>...
-        chunked=chunked,
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 837, in urlopen
-    retries = retries.increment(
-        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/retry.py", line 519, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-        conn,
-    ...<10 lines>...
-        **response_kw,
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-        self, url, f"Read timed out. (read timeout={timeout_value})"
-    ) from err
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
-    result = self.fetch_one(ticker, identifiers.get(ticker))
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/jpmorgan.py", line 56, in fetch_one
-    hist_resp = self._session.get(HISTORICAL_URL.format(cusip=cusip), timeout=30)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 671, in get
-    return self.request("GET", url, params=params, **kwargs)
-           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
-ERROR bondflows.sources.base: JPMorgan: JCPB failed
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 540, in _make_request
-    response = conn.getresponse()
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connection.py", line 664, in getresponse
-    httplib_response = super().getresponse()
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 1478, in getresponse
-    response.begin()
-    ~~~~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ~~~~~~~~~~~~~~~~~^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/http/client.py", line 304, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/socket.py", line 723, in readinto
-    return self._sock.recv_into(b)
-           ~~~~~~~~~~~~~~~~~~~~^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1315, in recv_into
-    return self.read(nbytes, buffer)
-           ~~~~~~~~~^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/ssl.py", line 1149, in read
-    return self._sslobj.read(len, buffer)
-           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
-    resp = conn.urlopen(
-        method=request.method,
-    ...<9 lines>...
-        chunked=chunked,
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 837, in urlopen
-    retries = retries.increment(
-        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/retry.py", line 519, in increment
-    raise reraise(type(error), error, _stacktrace)
-          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/util/util.py", line 39, in reraise
-    raise value
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 783, in urlopen
-    response = self._make_request(
-        conn,
-    ...<10 lines>...
-        **response_kw,
-    )
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 542, in _make_request
-    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
-    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
-    raise ReadTimeoutError(
-        self, url, f"Read timed out. (read timeout={timeout_value})"
-    ) from err
-urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
-    result = self.fetch_one(ticker, identifiers.get(ticker))
-  File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/jpmorgan.py", line 56, in fetch_one
-    hist_resp = self._session.get(HISTORICAL_URL.format(cusip=cusip), timeout=30)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 671, in get
-    return self.request("GET", url, params=params, **kwargs)
-           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
-    resp = self.send(prep, **send_kwargs)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
-    r = adapter.send(request, **kwargs)
-  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/adapters.py", line 742, in send
-    raise ReadTimeout(e, request=request)
-requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='am.jpmorgan.com', port=443): Read timed out. (read timeout=30)
 ERROR bondflows.sources.base: Invesco: GSY failed
 Traceback (most recent call last):
   File "/home/runner/work/bond_fund_flows/bond_fund_flows/src/bondflows/sources/base.py", line 81, in fetch_all
@@ -624,13 +393,13 @@ Traceback (most recent call last):
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
 
 ===== ssga_history — OK =====
-History since 2026-12-14: 84 rows inserted, 84 existing rows updated, 21/21 funds loaded.
+History since 2026-12-15: 84 rows inserted, 63 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
-Wrote 6739 fund_flows rows.
+Wrote 6742 fund_flows rows.
 
 ===== compute_analytics — OK =====
-Wrote 2309 flow_aggregates rows.
+Wrote 2328 flow_aggregates rows.
 
 ===== fetch_overlay_holdings — OK =====
 Wrote 3/3 overlay_holdings rows.
@@ -664,4 +433,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   d679f67..7a97937  master -> master
+   7a97937..e78864e  master -> master
