@@ -1,4 +1,4 @@
-bondflows pipeline run — 2026-12-25T21:16:54.931255+00:00
+bondflows pipeline run — 2026-12-26T16:49:40.156883+00:00
 
 ===== backfill_gaps — OK =====
 
@@ -393,7 +393,7 @@ Traceback (most recent call last):
 requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138E537/prices?idType=cusip&variationType=priceListing&productType=ETF
 
 ===== ssga_history — OK =====
-History since 2026-12-15: 84 rows inserted, 63 existing rows updated, 21/21 funds loaded.
+History since 2026-12-16: 84 rows inserted, 42 existing rows updated, 21/21 funds loaded.
 
 ===== compute_flows — OK =====
 Wrote 6742 fund_flows rows.
@@ -433,4 +433,4 @@ Wrote snapshot to /home/runner/work/bond_fund_flows/bond_fund_flows/dashboard/sn
 
 ===== push_snapshot — OK =====
 To https://github.com/TJConnellyContingentMacro/bond_fund_flows
-   e78864e..607fffe  master -> master
+   607fffe..ef633f6  master -> master
