@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:28:05.513587+00:00",
+  "generated_at": "2026-12-26T16:59:50.416306+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-24",
-    "latest_fund_daily_retrieved_at": "2026-12-25T21:26:49.758633"
+    "latest_fund_daily_retrieved_at": "2026-12-26T16:58:43.183260"
   },
   "flows": {
     "available": true,
