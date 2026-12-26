@@ -95,7 +95,6 @@ class VanguardAdapter(SourceAdapter):
         shares_resp = self._session.get(f"{base}/pricing/outstanding-shares", timeout=30)
         shares_resp.raise_for_status()
         shares_data = shares_resp.json()
-        shares_outstanding = self._shares_if_new(ticker, shares_data)
 
         sleeve = self._sleeve_by_ticker.get(ticker, "")
         duration_params = {
@@ -129,13 +128,15 @@ class VanguardAdapter(SourceAdapter):
         observation = FundObservation(
             ticker=ticker,
             asof_date=asof_date,
-            shares_outstanding=shares_outstanding,
+            shares_outstanding=None,
             nav_per_share=Decimal(str(nav["price"])),
             total_net_assets=None,  # confirmed not published anywhere for this issuer
             market_close=market_close,
             effective_duration=effective_duration,
             spread_duration=None,
         )
+        # Do not consume the monthly print if a subsequent request or parse fails.
+        observation.shares_outstanding = self._shares_if_new(ticker, shares_data)
         return FetchResult(ticker=ticker, raw=raw, observation=observation)
 
     def _shares_if_new(self, ticker: str, shares_data: dict) -> int | None:
@@ -145,9 +146,10 @@ class VanguardAdapter(SourceAdapter):
             return None
         if self._shares_seen.get(ticker) == effective:
             return None  # same monthly print as last time we saw it — not new information
+        shares = round(raw_value)
         self._shares_seen[ticker] = effective
         _save_shares_seen(self._shares_seen)
-        return round(raw_value)  # Vanguard's own API returns a non-integer share count
+        return shares  # Vanguard's own API returns a non-integer share count
 
 
 def _parse_iso_date(value: str | None) -> date | None:
