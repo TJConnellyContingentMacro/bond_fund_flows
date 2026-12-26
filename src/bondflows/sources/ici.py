@@ -30,6 +30,9 @@ from datetime import date, datetime, timezone
 import pandas as pd
 import requests
 
+# Reserved child exit status. Only the two optional ICI commands may use it.
+ICI_UNAVAILABLE = 10
+
 BASE_URL = "https://www.ici.org"
 USER_AGENT = "Mozilla/5.0 (compatible; bondflows/0.1; contact:tj@contingentmacro.com)"
 SHEET_NAME = "Weekly MF & ETF Public Report"

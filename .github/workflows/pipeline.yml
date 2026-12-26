@@ -1,13 +1,5 @@
-# Runs scripts/run_pipeline.py in the cloud so no local PC needs to be on.
-#
-# The database and data/.state/ live as state.tar.gz on the "pipeline-state"
-# release: restored at the start of each run, saved at the end, with 14 dated
-# backups. Each run's raw files go to a monthly "raw-YYYY-MM" release, only
-# while the repo is private: release assets of a public repo are public, and
-# the raw files are the issuers' own downloads. The first run seeds the
-# release from the state-seed branch and refills 62 days of iShares/SSGA
-# history to close any gap since the seed was taken.
-
+# Restore the latest verified immutable checkpoint. Keep the legacy release
+# intact. Never publish raw downloads or browser state on a public release.
 name: Daily pipeline
 
 on:
@@ -17,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       backfill_days:
-        description: "Refill iShares/SSGA history for this many days first (blank = skip)"
+        description: "Refill iShares/SSGA history for this many days first (blank = auto if behind snapshot)"
         required: false
         default: ""
   # Lets a plain git push start a run (no GitHub login needed to trigger it).
@@ -38,6 +30,7 @@ env:
 
 jobs:
   run:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -56,23 +49,11 @@ jobs:
 
       - name: Restore database and state
         id: restore
-        run: |
-          if gh release view "$STATE_TAG" >/dev/null 2>&1; then
-            gh release download "$STATE_TAG" --pattern state.tar.gz --dir "$RUNNER_TEMP"
-            echo "seeded=false" >> "$GITHUB_OUTPUT"
-          else
-            git fetch --depth=1 origin state-seed
-            git show origin/state-seed:state.tar.gz > "$RUNNER_TEMP/state.tar.gz"
-            gh release create "$STATE_TAG" --prerelease --title "Pipeline state" \
-              --notes "Database and data/.state/ for the cloud pipeline run. Managed by .github/workflows/pipeline.yml."
-            echo "seeded=true" >> "$GITHUB_OUTPUT"
-          fi
-          tar xzf "$RUNNER_TEMP/state.tar.gz"
-          mkdir -p data/.state
-          python -c "import duckdb; print(duckdb.connect('data/bondflows.duckdb', read_only=True).execute('SELECT max(asof_date), count(*) FROM fund_daily').fetchone())"
+        run: python scripts/pipeline_state.py restore
 
       - name: Refill history
-        if: steps.restore.outputs.seeded == 'true' || inputs.backfill_days != ''
+        id: refill
+        if: steps.restore.outputs.refill == 'true' || inputs.backfill_days != ''
         continue-on-error: true
         run: python scripts/backfill_history.py --issuers iShares SSGA --days "${BACKFILL_DAYS:-62}"
         env:
@@ -82,15 +63,52 @@ jobs:
         id: collect
         shell: bash
         run: |
+          mkdir -p logs
+          if [[ "${{ steps.refill.outcome }}" == failure ]]; then
+            echo "::warning::History refill incomplete. Inspect missing funds and retry backfill_days."
+            echo "History refill incomplete. Check the refill step." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          xvfb-run -a python scripts/run_pipeline.py --alerts-ok 2>&1 | tee logs/console.txt
+
+      - name: Verify and save database
+        id: persist
+        if: >-
+          ${{ !cancelled() && steps.restore.outcome == 'success' &&
+              steps.collect.outputs.state_ready == 'true' }}
+        run: python scripts/pipeline_state.py save
+
+      - name: Retain unpromoted working data for offline recovery
+        if: >-
+          ${{ !cancelled() && steps.restore.outcome == 'success' &&
+              steps.persist.outcome != 'success' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          include-hidden-files: true
+          if-no-files-found: error
+          path: |
+            data/bondflows.duckdb
+            data/bondflows.duckdb.wal
+            data/.state/vanguard_shares_seen.json
+          retention-days: 30
+
+      - name: Publish snapshot after verified save
+        if: success() && steps.collect.outcome == 'success' && steps.persist.outcome == 'success'
+        run: |
+          python scripts/pipeline_state.py check-snapshot
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p logs
-          xvfb-run -a python scripts/run_pipeline.py --alerts-ok 2>&1 | tee logs/console.txt
+          git add -- dashboard/snapshot.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Automated: refresh dashboard snapshot ($(date -u +%F))" -- dashboard/snapshot.json
+          git push origin HEAD:master
 
       # Actions logs need a GitHub login to read; a branch is readable with git alone.
       - name: Publish log to the pipeline-logs branch
         if: ${{ !cancelled() }}
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           log=$(ls -t logs/pipeline_*.log 2>/dev/null | head -1)
           entries=""
           [ -n "$log" ] && entries="100644 blob $(git hash-object -w "$log")"$'\t'"pipeline.log"$'\n'
@@ -111,25 +129,9 @@ jobs:
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
-          name: pipeline-log-${{ github.run_id }}
+          name: pipeline-log-${{ github.run_id }}-${{ github.run_attempt }}
           path: logs/
           retention-days: 30
-
-      - name: Save database and state
-        if: ${{ !cancelled() && steps.collect.outcome == 'success' }}
-        run: |
-          python -c "import duckdb; duckdb.connect('data/bondflows.duckdb', read_only=True).execute('SELECT count(*) FROM fund_daily').fetchone()"
-          files=(data/bondflows.duckdb*)
-          if [[ -f data/.state/vanguard_shares_seen.json ]]; then
-            files+=(data/.state/vanguard_shares_seen.json)
-          fi
-          tar czf "$RUNNER_TEMP/state.tar.gz" "${files[@]}"
-          dated="$RUNNER_TEMP/state-$(date -u +%F).tar.gz"
-          cp "$RUNNER_TEMP/state.tar.gz" "$dated"
-          gh release upload "$STATE_TAG" "$RUNNER_TEMP/state.tar.gz" "$dated" --clobber
-          gh release view "$STATE_TAG" --json assets --jq '.assets[].name' \
-            | grep -E '^state-[0-9-]+\.tar\.gz$' | sort | head -n -14 \
-            | xargs -r -I{} gh release delete-asset "$STATE_TAG" {} --yes
 
       - name: Archive raw files
         if: ${{ !cancelled() && steps.restore.outcome == 'success' && github.event.repository.private }}
