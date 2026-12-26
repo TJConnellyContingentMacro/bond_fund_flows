@@ -13,6 +13,7 @@ Usage:
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from dataclasses import asdict, is_dataclass
@@ -412,10 +413,19 @@ def build_snapshot(con) -> dict:
     }
 
 
-def main() -> None:
+def main(*, ici_degraded=False) -> None:
     con = db.connect()
     try:
         snapshot = build_snapshot(con)
+        if ici_degraded:
+            etf = con.execute("SELECT max(week_ended) FROM ici_etf_bond_weekly").fetchone()[0]
+            weekly = snapshot["ici_weekly"]
+            combined = weekly[-1]["week_ended"] if weekly else None
+            snapshot["ici_warning"] = (
+                "At least one ICI feed was unavailable. Latest stored weeks ended "
+                f"{combined or 'N/A'} (combined) and {etf or 'N/A'} (ETF)."
+            )
+            snapshot["notable"].insert(0, snapshot["ici_warning"])
     finally:
         con.close()
 
@@ -425,4 +435,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--ici-degraded", action="store_true")
+    main(ici_degraded=parser.parse_args().ici_degraded)

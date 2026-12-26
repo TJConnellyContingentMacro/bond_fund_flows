@@ -358,12 +358,32 @@ Python 3.11+, DuckDB, pandas, requests, pytest, Playwright (Schwab + PIMCO only 
   cron is UTC). The same `run_pipeline.py`, with `--alerts-ok` so the chronic
   coverage alert doesn't fail every run; alerts go to the run's summary page,
   and the run fails (and GitHub emails) only when a step or the push fails.
-- **State lives on the `pipeline-state` release, not in git**: `state.tar.gz`
-  (`data/bondflows.duckdb` + `data/.state/`) is downloaded at the start and
-  re-uploaded at the end, plus 14 dated `state-YYYY-MM-DD.tar.gz` backups. To
-  work locally, download `state.tar.gz` from that release and untar it in the
-  repo root; a local run then diverges from the cloud copy, so don't upload it
-  back unless you mean to replace the cloud state.
+- **Checkpoints** live on the existing `pipeline-state` release. The newest
+  timestamped `state-<UTC>-<run>-<attempt>-<sha256>.tar.gz` with a matching
+  `.ok` asset is authoritative. The workflow downloads the candidate again,
+  checks its digest and opens DuckDB before uploading the marker. It keeps
+  all attempts from the last 14 distinct checkpoint dates. Legacy assets
+  including `state.tar.gz` stay untouched and stop advancing. Restore uses
+  that legacy file only until the first verified version exists.
+- **Recovery** starts on the next run if the restored maximum observation
+  date trails the committed snapshot. The workflow requests 62 calendar
+  days of iShares and SSGA history. Check the refill log and retry incomplete
+  loads with `workflow_dispatch` and `backfill_days`. Other issuers need
+  original dated observations. Never infer shares or NAV from flow totals.
+- **On failure**, inspect the summary and the `recovery-<run>-<attempt>`
+  artifact (30 days for unpromoted working files). Work in a scratch copy,
+  keeping any WAL beside the database. Compare keys, clean observations,
+  ICI weeks and Vanguard state with the last verified archive. For a corrupt
+  latest checkpoint, validate a prior one offline and reconcile newer rows
+  before making any manual release changes. Do not roll back to the legacy
+  alias or run the old workflow over newer checkpoints.
+- **Publication** requires a successful collection step, verified state,
+  and non-regressing observation and flow dates. An unavailable ICI feed
+  produces an explicit warning with stored week dates. A malformed release
+  or write error still fails the job. Each ICI batch is transactional, so
+  a failure there can still leave a valid core checkpoint. Zero daily
+  retrievals and core failures block promotion. Logs and publication run
+  separately from database persistence.
 - **Raw files are archived per run** (private repo only) to monthly `raw-YYYY-MM` releases
   (~15 MB a run compressed). The runner starts each day with no `data/raw/`,
   so staleness now compares against `raw_fingerprints` (a SHA-256 per raw
@@ -371,13 +391,7 @@ Python 3.11+, DuckDB, pandas, requests, pytest, Playwright (Schwab + PIMCO only 
   to files on disk only when no fingerprint exists.
   `scripts/seed_raw_fingerprints.py` seeded fingerprints from the local raw
   archive once, before the move.
-- **First run seeds itself**: with no `pipeline-state` release yet, the
-  workflow takes `state.tar.gz` from the `state-seed` branch (deleted after
-  the first run; commit a932c9d), creates the
-  release, and refills 62 days of iShares/SSGA history. `workflow_dispatch`
-  takes a `backfill_days` input to do that refill again on demand; a push
-  that changes `pipeline.yml` also starts a run (the only trigger that needs
-  no GitHub login, so Claude can start one with git alone).
+- A push changing `pipeline.yml` on master starts a run automatically.
 - **Logs: the `pipeline-logs` branch.** Actions logs and artifacts need a
   GitHub login to read, even on a public repo. Each run commits
   `pipeline.log` and `console.txt` (the full stdout, including alerts) to
@@ -385,8 +399,8 @@ Python 3.11+, DuckDB, pandas, requests, pytest, Playwright (Schwab + PIMCO only 
   origin/pipeline-logs:console.txt`.
 - **The repo is public** (found 2026-11-13; earlier notes assumed private),
   so release assets are public too. The raw archive step only runs while the
-  repo is private; the state release (derived figures, Vanguard seen-shares,
-  PIMCO's anonymous consent cookies) is published either way.
+  repo is private; the state release (derived figures, Vanguard seen-shares)
+  is published either way. Exclude browser sessions and raw downloads.
 - **Schwab runs under `xvfb-run`** (a virtual display) with the runner's
   preinstalled Google Chrome. The first cloud run (2026-11-14) got 6 of 7
   Schwab tickers (SCHO missed), so Akamai lets GitHub's IP ranges through.
@@ -401,7 +415,7 @@ Python 3.11+, DuckDB, pandas, requests, pytest, Playwright (Schwab + PIMCO only 
   `index.html`. The template must stay ASCII-only (a test enforces it):
   literal `·` `−` `→` rendered as mojibake when served without a UTF-8 charset.
 - **Split of work, per SPEC.md §10**: `run_pipeline.py` (deterministic, in GitHub
-  Actions) exports `dashboard/snapshot.json` and pushes it. The claude.ai routine
+  Actions) exports `dashboard/snapshot.json`. Actions pushes it after verifying state. The claude.ai routine
   `bondflows-dashboard-refresh` (trig_014Gs5Rh7synQCeTnZzvYEiz, daily 17:00
   UTC) clones the repo, writes only `dashboard/commentary.json`, runs the
   build, and publishes to https://claude.ai/artifact/PHSxrwFLSEq9rhSpe51HQf.

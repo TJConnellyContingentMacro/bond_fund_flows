@@ -13,7 +13,8 @@ Usage:
     python scripts/run_pipeline.py [--alerts-ok]
 
 --alerts-ok exits 0 when steps succeed but alerts fired (the cloud run uses
-it so a chronic coverage alert doesn't mark every run failed). Alerts are
+it so a chronic coverage alert or unavailable ICI feed is visible without
+failing the run). Git publication is a separate workflow step. Alerts are
 also written to $GITHUB_STEP_SUMMARY when that is set.
 """
 
@@ -32,7 +33,9 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
 from bondflows import db  # noqa: E402
+from bondflows.sources.ici import ICI_UNAVAILABLE  # noqa: E402
 
+ICI_STEPS = {"fetch_ici_weekly", "fetch_ici_bond_releases"}
 LOG_DIR = PROJECT_ROOT / "logs"
 
 # SPEC.md §8: "Alert on: adapter exception, coverage below threshold, any
@@ -56,7 +59,6 @@ STEPS: list[tuple[str, str]] = [
     ("compute_mbs_flows", "scripts/compute_mbs_flows.py"),
     ("fetch_ici_weekly", "scripts/fetch_ici_weekly.py"),
     ("fetch_ici_bond_releases", "scripts/fetch_ici_bond_releases.py"),
-    ("export_dashboard_snapshot", "scripts/export_dashboard_snapshot.py"),
 ]
 
 _COVERAGE_RE = re.compile(r"Coverage:\s*(\d+)/(\d+)\s*\(([\d.]+)%\)")
@@ -71,6 +73,8 @@ def _run_step(name: str, script_path: str, log_lines: list[str]) -> tuple[int, s
     )
     output = result.stdout + result.stderr
     status = "OK" if result.returncode == 0 else f"FAILED (exit {result.returncode})"
+    if name in ICI_STEPS and result.returncode == ICI_UNAVAILABLE:
+        status = "DEGRADED (source unavailable)"
     log_lines.append(f"\n===== {name} — {status} =====")
     log_lines.append(output.rstrip())
     print(f"[{name}] {status}")
@@ -120,32 +124,6 @@ def _check_alerts(con, run_date: date, daily_output: str) -> list[str]:
     return alerts
 
 
-def _push_snapshot(run_date: date, log_lines: list[str]) -> None:
-    """Pushes dashboard/snapshot.json to GitHub so the cloud dashboard-
-    refresh routine (which has no local file access) can read it. No-ops
-    cleanly if nothing changed since the last push."""
-    subprocess.run(["git", "add", "dashboard/snapshot.json"], cwd=PROJECT_ROOT, check=True)
-    diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=PROJECT_ROOT)
-    if diff.returncode == 0:
-        log_lines.append("\n===== push_snapshot — no changes to push =====")
-        print("[push_snapshot] no changes")
-        return
-
-    subprocess.run(
-        ["git", "commit", "-m", f"Automated: refresh dashboard snapshot ({run_date.isoformat()})"],
-        cwd=PROJECT_ROOT,
-        check=True,
-    )
-    # Someone may have pushed while the pipeline ran (the cloud checkout is from its start).
-    subprocess.run(["git", "pull", "--rebase", "--quiet"], cwd=PROJECT_ROOT, capture_output=True, text=True)
-    push = subprocess.run(["git", "push"], cwd=PROJECT_ROOT, capture_output=True, text=True)
-    status = "OK" if push.returncode == 0 else f"FAILED (exit {push.returncode})"
-    log_lines.append(f"\n===== push_snapshot — {status} =====\n{(push.stdout + push.stderr).rstrip()}")
-    print(f"[push_snapshot] {status}")
-    if push.returncode != 0:
-        raise RuntimeError("git push failed — see logs/")
-
-
 def _write_step_summary(run_date: date, failed_steps: list[str], alerts: list[str]) -> None:
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not summary_path:
@@ -171,28 +149,62 @@ def main() -> None:
 
     step_outputs: dict[str, str] = {}
     failed_steps: list[str] = []
+    unavailable = []
     for name, script_path in STEPS:
         returncode, output = _run_step(name, script_path, log_lines)
         step_outputs[name] = output
-        if returncode != 0:
+        if name in ICI_STEPS and returncode == ICI_UNAVAILABLE:
+            unavailable.append(name)
+        elif returncode != 0:
             failed_steps.append(name)
+
+    daily = step_outputs.get("daily", "")
+    coverage = _COVERAGE_RE.search(daily)
+    if not coverage or not 0 < int(coverage[1]) <= int(coverage[2]):
+        failed_steps.append("missing or invalid daily collection")
+
+    # Mark only a completed core run eligible, before reporting or export.
+    # The workflow independently validates it against the untouched restore.
+    if not (set(failed_steps) - ICI_STEPS) and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+            print("state_ready=true", file=out)
 
     con = db.connect()
     try:
-        alerts = _check_alerts(con, run_date, step_outputs.get("daily", ""))
+        alerts = _check_alerts(con, run_date, daily)
+        if unavailable:
+            combined, etf = con.execute(
+                "SELECT (SELECT max(week_ended) FROM ici_weekly_flows), "
+                "(SELECT max(week_ended) FROM ici_etf_bond_weekly)"
+            ).fetchone()
+            alerts.append(f"ICI unavailable ({', '.join(unavailable)}). Latest stored weeks: "
+                          f"combined {combined or 'none'}, ETF {etf or 'none'}.")
+        # Avoid presenting unimplemented adapters as fresh outages.
+        unsupported = daily.count(": no adapter built yet")
+        if unsupported:
+            alerts.append(f"{unsupported} funds have no loaded adapter")
+        for issuer, fetched, expected, details in re.findall(
+            r"^  (\S.+?) +(\d+)/(\d+) \(\d+%\)\n((?:    - .*\n?)*)", daily + "\n", re.M
+        ):
+            if fetched != expected and "no adapter built yet" not in details:
+                codes = sorted(set(re.findall(r"\b(\d{3}) Client Error", details)))
+                reason = f" (HTTP {', '.join(codes)})" if codes else ""
+                alerts.append(f"{issuer}: {fetched}/{expected} retrieved{reason}")
     finally:
         con.close()
 
-    for name in failed_steps:
-        alerts.insert(0, f"Step '{name}' exited non-zero — see logs/ for its output")
+    if not failed_steps:
+        script = "scripts/export_dashboard_snapshot.py"
+        if unavailable:
+            script += " --ici-degraded"
+        rc, _ = _run_step("export_dashboard_snapshot", script, log_lines)
+        if rc:
+            failed_steps.append("export_dashboard_snapshot")
+    else:
+        log_lines.append("Snapshot withheld due to failed steps.")
 
-    push_failed = False
-    if "export_dashboard_snapshot" not in failed_steps:
-        try:
-            _push_snapshot(run_date, log_lines)
-        except Exception as exc:  # noqa: BLE001 - a push failure is an alert, not a crash
-            push_failed = True
-            alerts.append(f"Failed to push dashboard snapshot to GitHub: {exc}")
+    for name in failed_steps:
+        alerts.insert(0, f"Failure: {name} — see logs/ for details")
 
     _write_step_summary(run_date, failed_steps, alerts)
 
@@ -204,7 +216,7 @@ def main() -> None:
         print("\nALERTS:")
         for alert in alerts:
             print(f"  - {alert}")
-        if not args.alerts_ok or failed_steps or push_failed:
+        if not args.alerts_ok or failed_steps:
             sys.exit(1)
     else:
         print("\nNo alerts.")

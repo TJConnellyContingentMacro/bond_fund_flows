@@ -101,6 +101,8 @@ def snapshot_commentary(snapshot: dict) -> dict | None:
         if abs(observed - expected) > 0.011:
             paragraphs.append(f"Reconciliation warning: {label} differ from the headline "
                               f"by USD {observed - expected:+,.2f}.")
+    if snapshot.get("ici_warning"):
+        paragraphs.append(snapshot["ici_warning"])
     ici = snapshot.get("ici_weekly", [])
     residuals = []
     for row in ici:

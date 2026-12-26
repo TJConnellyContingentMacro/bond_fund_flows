@@ -189,7 +189,9 @@ def upsert_fund_daily(
 ) -> None:
     """Insert or replace one (ticker, asof_date) row. Never called with a
     None observation — ingest.py writes nothing for a ticker it couldn't
-    fetch, rather than a row full of NULLs pretending to be an observation."""
+    fetch. For the SAME key a missing field on retry (e.g. Vanguard's
+    already-seen monthly shares) must not erase a prior measurement.
+    No values are carried to a new date."""
     con.execute(
         """
         INSERT INTO fund_daily (
@@ -199,12 +201,12 @@ def upsert_fund_daily(
         ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         ON CONFLICT (ticker, asof_date) DO UPDATE SET
             retrieved_at = excluded.retrieved_at,
-            shares_outstanding = excluded.shares_outstanding,
-            nav_per_share = excluded.nav_per_share,
-            total_net_assets = excluded.total_net_assets,
-            market_close = excluded.market_close,
-            effective_duration = excluded.effective_duration,
-            spread_duration = excluded.spread_duration,
+            shares_outstanding = COALESCE(excluded.shares_outstanding, fund_daily.shares_outstanding),
+            nav_per_share = COALESCE(excluded.nav_per_share, fund_daily.nav_per_share),
+            total_net_assets = COALESCE(excluded.total_net_assets, fund_daily.total_net_assets),
+            market_close = COALESCE(excluded.market_close, fund_daily.market_close),
+            effective_duration = COALESCE(excluded.effective_duration, fund_daily.effective_duration),
+            spread_duration = COALESCE(excluded.spread_duration, fund_daily.spread_duration),
             source = excluded.source,
             source_is_stale = excluded.source_is_stale
         """,

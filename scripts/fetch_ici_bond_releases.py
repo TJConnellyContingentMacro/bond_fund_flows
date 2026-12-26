@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from bondflows import db
-from bondflows.sources.ici import USER_AGENT, MILLIONS_TO_USD
+from bondflows.sources.ici import ICI_UNAVAILABLE, USER_AGENT, MILLIONS_TO_USD
 
 URLS = {
     "etf": "https://www.ici.org/research/stats/etf_flows",
@@ -63,6 +63,7 @@ def upsert_etf(con, row, retrieved, source):
 def main():
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     retrieved = datetime.now(timezone.utc)
+    unavailable = False
     con = db.connect()
     try:
         for kind, url in URLS.items():
@@ -70,17 +71,22 @@ def main():
                 resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=25)
                 resp.raise_for_status()
                 rows = parse_release(resp.text, kind)
-            except (requests.RequestException, ValueError) as exc:
+            except (requests.HTTPError, requests.Timeout, requests.ConnectionError) as exc:
+                unavailable = True
                 log.warning("ICI %s release unavailable; retaining previously verified figures: %s", kind, exc)
                 continue
+            con.execute("BEGIN")
             for row in rows:
                 if kind == "etf":
                     upsert_etf(con, row, retrieved, url)
                 else:
                     db.upsert_ici_weekly_flow(con, {**row, "retrieved_at": retrieved, "source_file": url})
+            con.execute("COMMIT")
             log.info("Stored %s dated ICI %s observations", len(rows), kind)
     finally:
         con.close()
+    if unavailable:
+        raise SystemExit(ICI_UNAVAILABLE)
 
 
 if __name__ == "__main__":
