@@ -10,7 +10,7 @@
 [fetch_ici_bond_releases] DEGRADED (source unavailable)
 [export_dashboard_snapshot] OK
 
-Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261226.log
+Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261228.log
 
 ALERTS:
   - Coverage 74/124 (59.7%) is below the 90.0% threshold
