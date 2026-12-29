@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:52:45.649826+00:00",
+  "generated_at": "2026-12-29T22:20:39.574717+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-28",
-    "latest_fund_daily_retrieved_at": "2026-12-29T18:51:49.789672"
+    "latest_fund_daily_retrieved_at": "2026-12-29T22:19:21.595389"
   },
   "flows": {
     "available": true,
@@ -2056,10 +2056,10 @@
         }
       ],
       "last_date_by_issuer": {
-        "JPMorgan": "2026-12-28",
-        "iShares": "2026-12-28",
-        "Schwab": "2026-12-28",
         "VanEck": "2026-12-28",
+        "Schwab": "2026-12-28",
+        "iShares": "2026-12-28",
+        "JPMorgan": "2026-12-28",
         "SSGA": "2026-12-28"
       },
       "largest_contributor": {
@@ -2222,14 +2222,6 @@
         "weight_date": "2026-12-24"
       },
       {
-        "ticker": "SPMB",
-        "flow_date": "2026-12-28",
-        "implied_mbs_flow_usd": 0.0,
-        "flow_usd": 0.0,
-        "mbs_weight_pct": 99.0789,
-        "weight_date": "2026-12-24"
-      },
-      {
         "ticker": "SPAB",
         "flow_date": "2026-12-28",
         "implied_mbs_flow_usd": 0.0,
@@ -2243,6 +2235,14 @@
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
         "mbs_weight_pct": 94.56,
+        "weight_date": "2026-12-24"
+      },
+      {
+        "ticker": "SPMB",
+        "flow_date": "2026-12-28",
+        "implied_mbs_flow_usd": 0.0,
+        "flow_usd": 0.0,
+        "mbs_weight_pct": 99.0789,
         "weight_date": "2026-12-24"
       }
     ],
@@ -2615,9 +2615,9 @@
   "mbs_weights": [
     {
       "ticker": "GNMA",
-      "asof_date": "2026-12-24",
+      "asof_date": "2026-12-28",
       "source": "iShares",
-      "mbs_weight_pct": 98.98
+      "mbs_weight_pct": 98.99
     },
     {
       "ticker": "SPMB",
@@ -2639,9 +2639,9 @@
     },
     {
       "ticker": "AGG",
-      "asof_date": "2026-12-24",
+      "asof_date": "2026-12-28",
       "source": "iShares",
-      "mbs_weight_pct": 21.9
+      "mbs_weight_pct": 21.89
     },
     {
       "ticker": "IUSB",
