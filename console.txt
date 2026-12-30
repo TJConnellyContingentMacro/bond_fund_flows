@@ -13,10 +13,9 @@
 Log written to /home/runner/work/bond_fund_flows/bond_fund_flows/logs/pipeline_20261230.log
 
 ALERTS:
-  - Coverage 74/124 (59.7%) is below the 90.0% threshold
+  - Coverage 75/124 (60.5%) is below the 90.0% threshold
   - ICI unavailable (fetch_ici_weekly, fetch_ici_bond_releases). Latest stored weeks: combined 2026-12-09, ETF 2026-12-09.
   - 22 funds have no loaded adapter
   - Invesco: 0/5 retrieved (HTTP 406)
   - PIMCO: 0/6 retrieved
-  - Schwab: 6/7 retrieved
   - Vanguard: 0/16 retrieved (HTTP 403)
