@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:50:45.960350+00:00",
+  "generated_at": "2026-12-31T22:01:18.373639+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-30",
-    "latest_fund_daily_retrieved_at": "2026-12-31T18:49:27.086871"
+    "latest_fund_daily_retrieved_at": "2026-12-31T22:00:19.480525"
   },
   "flows": {
     "available": true,
@@ -2074,10 +2074,10 @@
       ],
       "last_date_by_issuer": {
         "JPMorgan": "2026-12-30",
-        "Schwab": "2026-12-30",
-        "iShares": "2026-12-30",
         "SSGA": "2026-12-30",
-        "VanEck": "2026-12-30"
+        "VanEck": "2026-12-30",
+        "Schwab": "2026-12-30",
+        "iShares": "2026-12-30"
       },
       "largest_contributor": {
         "ticker": "MUB",
