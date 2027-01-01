@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:59:51.698383+00:00",
+  "generated_at": "2027-01-01T22:21:49.042127+00:00",
   "coverage": {
     "total_expected": 106,
     "total_covered": 92,
@@ -102,7 +102,7 @@
       }
     },
     "latest_fund_daily_asof_date": "2026-12-31",
-    "latest_fund_daily_retrieved_at": "2027-01-01T18:58:33.860341"
+    "latest_fund_daily_retrieved_at": "2027-01-01T22:20:42.401721"
   },
   "flows": {
     "available": true,
@@ -1131,8 +1131,8 @@
           "cut": "total",
           "flow_usd": 6563951669.67,
           "prior_week_flow_usd": 6632212664.39,
-          "dv01_usd_per_bp": 2776960.96,
-          "spread_dv01_usd_per_bp": 375703.56,
+          "dv01_usd_per_bp": 2776389.72,
+          "spread_dv01_usd_per_bp": 374413.44,
           "has_proxied_spread_dv01": true,
           "n_funds": 65,
           "starting_aum_usd": 1186314879352.53,
@@ -1146,8 +1146,8 @@
           "cut": "ex_bills",
           "flow_usd": 5131917386.79,
           "prior_week_flow_usd": 5894419470.8,
-          "dv01_usd_per_bp": 2761603.11,
-          "spread_dv01_usd_per_bp": 375703.56,
+          "dv01_usd_per_bp": 2761031.87,
+          "spread_dv01_usd_per_bp": 374413.44,
           "has_proxied_spread_dv01": true,
           "n_funds": 61,
           "starting_aum_usd": 977381863877.47,
@@ -1161,8 +1161,8 @@
           "cut": "ex_bills_ex_muni",
           "flow_usd": 2697103956.18,
           "prior_week_flow_usd": 3926906775.1,
-          "dv01_usd_per_bp": 1239543.6,
-          "spread_dv01_usd_per_bp": 375703.56,
+          "dv01_usd_per_bp": 1238972.36,
+          "spread_dv01_usd_per_bp": 374413.44,
           "has_proxied_spread_dv01": true,
           "n_funds": 54,
           "starting_aum_usd": 884822823899.95,
@@ -1176,8 +1176,8 @@
           "cut": "credit",
           "flow_usd": 3563368007.24,
           "prior_week_flow_usd": 4474672009.65,
-          "dv01_usd_per_bp": 1902011.68,
-          "spread_dv01_usd_per_bp": 375703.56,
+          "dv01_usd_per_bp": 1900721.56,
+          "spread_dv01_usd_per_bp": 374413.44,
           "has_proxied_spread_dv01": true,
           "n_funds": 33,
           "starting_aum_usd": 381247734322.13,
@@ -1191,7 +1191,7 @@
           "cut": "rates",
           "flow_usd": 1728691546.53,
           "prior_week_flow_usd": 1571928618.89,
-          "dv01_usd_per_bp": 160359.09,
+          "dv01_usd_per_bp": 160794.68,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
           "n_funds": 26,
@@ -1206,7 +1206,7 @@
           "cut": "mixed_other",
           "flow_usd": 1271892115.9,
           "prior_week_flow_usd": 585612035.85,
-          "dv01_usd_per_bp": 714590.19,
+          "dv01_usd_per_bp": 714873.48,
           "spread_dv01_usd_per_bp": 0.0,
           "has_proxied_spread_dv01": false,
           "n_funds": 6,
@@ -1987,8 +1987,8 @@
       "last_date_by_issuer": {
         "JPMorgan": "2026-12-31",
         "Schwab": "2026-12-31",
-        "iShares": "2026-12-31",
         "SSGA": "2026-12-30",
+        "iShares": "2026-12-31",
         "VanEck": "2026-12-31"
       },
       "largest_contributor": {
@@ -2143,6 +2143,22 @@
         "weight_date": "2026-12-29"
       },
       {
+        "ticker": "MBB",
+        "flow_date": "2026-12-31",
+        "implied_mbs_flow_usd": 0.0,
+        "flow_usd": 0.0,
+        "mbs_weight_pct": 94.52,
+        "weight_date": "2026-12-30"
+      },
+      {
+        "ticker": "IUSB",
+        "flow_date": "2026-12-31",
+        "implied_mbs_flow_usd": 0.0,
+        "flow_usd": 0.0,
+        "mbs_weight_pct": 19.17,
+        "weight_date": "2026-12-30"
+      },
+      {
         "ticker": "SPMB",
         "flow_date": "2026-12-30",
         "implied_mbs_flow_usd": 0.0,
@@ -2156,22 +2172,6 @@
         "implied_mbs_flow_usd": 0.0,
         "flow_usd": 0.0,
         "mbs_weight_pct": 98.98,
-        "weight_date": "2026-12-30"
-      },
-      {
-        "ticker": "IUSB",
-        "flow_date": "2026-12-31",
-        "implied_mbs_flow_usd": 0.0,
-        "flow_usd": 0.0,
-        "mbs_weight_pct": 19.17,
-        "weight_date": "2026-12-30"
-      },
-      {
-        "ticker": "MBB",
-        "flow_date": "2026-12-31",
-        "implied_mbs_flow_usd": 0.0,
-        "flow_usd": 0.0,
-        "mbs_weight_pct": 94.52,
         "weight_date": "2026-12-30"
       }
     ],
@@ -2529,9 +2529,9 @@
   "overlay_holdings": [
     {
       "ticker": "HYGW",
-      "asof_date": "2026-12-30",
+      "asof_date": "2026-12-31",
       "underlying_ticker": "HYG",
-      "weight_pct": 100.09
+      "weight_pct": 99.9
     },
     {
       "ticker": "LQDW",
@@ -2541,17 +2541,17 @@
     },
     {
       "ticker": "TLTW",
-      "asof_date": "2026-12-30",
+      "asof_date": "2026-12-31",
       "underlying_ticker": "TLT",
-      "weight_pct": 99.97
+      "weight_pct": 99.89
     }
   ],
   "mbs_weights": [
     {
       "ticker": "GNMA",
-      "asof_date": "2026-12-30",
+      "asof_date": "2026-12-31",
       "source": "iShares",
-      "mbs_weight_pct": 98.98
+      "mbs_weight_pct": 99.96
     },
     {
       "ticker": "SPMB",
@@ -2561,9 +2561,9 @@
     },
     {
       "ticker": "MBB",
-      "asof_date": "2026-12-30",
+      "asof_date": "2026-12-31",
       "source": "iShares",
-      "mbs_weight_pct": 94.52
+      "mbs_weight_pct": 95.47
     },
     {
       "ticker": "SPAB",
@@ -2579,9 +2579,9 @@
     },
     {
       "ticker": "IUSB",
-      "asof_date": "2026-12-30",
+      "asof_date": "2026-12-31",
       "source": "iShares",
-      "mbs_weight_pct": 19.17
+      "mbs_weight_pct": 19.47
     }
   ],
   "notable": [
